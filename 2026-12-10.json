@@ -12,15 +12,15 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which empire was centred on the Andean city of Cusco?",
+      "prompt": "Which queen of the Iceni led a revolt against Roman rule in Britain around AD 60?",
       "options": [
-        "The Moche",
-        "The Inca Empire",
-        "The Maya",
-        "The Olmec"
+        "Cartimandua",
+        "Boudica",
+        "Zenobia",
+        "Matilda"
       ],
       "answerIndex": 1,
-      "fact": "It ran on a vast road network and knotted cords called quipu, with no writing system as usually defined."
+      "fact": "Her forces burned Colchester, London and St Albans before their defeat, and a bronze statue of her in a chariot stands by Westminster Bridge."
     },
     {
       "category": "Science",

@@ -102,7 +102,7 @@
       ],
       "answerIndex": 0,
       "source": "curated",
-      "fact": "A foul ball cannot produce the final one, except when the batter is attempting a bunt."
+      "fact": "A foul ball cannot be the third one unless the batter is bunting, or the catcher cleanly catches a foul tip."
     },
     {
       "category": "Sports",
@@ -816,7 +816,7 @@
         "Blackburn Rovers"
       ],
       "answerIndex": 0,
-      "fact": "Bookmakers had offered the same odds that year on the Loch Ness monster being found, and paid out around 25 million pounds.",
+      "fact": "They had only narrowly escaped relegation the season before, and bookmakers rated them less likely to win than the Loch Ness monster was to be found.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1258,7 +1258,7 @@
         "Red Velvet"
       ],
       "answerIndex": 1,
-      "fact": "They became the first Korean girl group to headline Coachella, three years after the pandemic postponed their original slot.",
+      "fact": "They first played Coachella in 2019, and returned in 2023 as the first Asian act to headline the festival.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1981,8 +1981,8 @@
       "prompt": "Which term describes a group of lines forming a unit within a poem?",
       "options": [
         "A caesura",
-        "A canto",
-        "A quatrain",
+        "An enjambment",
+        "A metrical foot",
         "A stanza"
       ],
       "answerIndex": 3,
@@ -2077,7 +2077,7 @@
         "His Dark Materials"
       ],
       "answerIndex": 3,
-      "fact": "It was published in the United States under a different first title, taken from a line of Milton that also names the trilogy.",
+      "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
       "source": "sepoct2026-refresh"
     },
     {
