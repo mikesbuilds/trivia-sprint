@@ -36,15 +36,15 @@
     },
     {
       "category": "Sports",
-      "prompt": "The Copa America is contested by national teams from which continent?",
+      "prompt": "Which continental football championship, first held in 1916, is the oldest in the world?",
       "options": [
-        "South America",
-        "Asia",
-        "Africa",
-        "Europe"
+        "The Copa America",
+        "The European Championship",
+        "The Africa Cup of Nations",
+        "The Asian Cup"
       ],
       "answerIndex": 0,
-      "fact": "Launched in 1916, it is the oldest continental championship in international football."
+      "fact": "It is run by CONMEBOL, and guest teams from other continents, including Mexico, Japan and the United States, have been invited to take part."
     },
     {
       "category": "Pop Culture",

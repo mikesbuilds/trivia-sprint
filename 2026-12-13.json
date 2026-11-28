@@ -72,15 +72,15 @@
     },
     {
       "category": "Literature",
-      "prompt": "Which novel by Salman Rushdie follows children born at the moment of Indian independence?",
+      "prompt": "Which Bengali poet became the first non-European to win the Nobel Prize in Literature, in 1913?",
       "options": [
-        "Midnight's Children",
-        "Shame",
-        "The Moor's Last Sigh",
-        "Fury"
+        "Rabindranath Tagore",
+        "Kazi Nazrul Islam",
+        "Sarojini Naidu",
+        "Bankim Chandra Chatterjee"
       ],
       "answerIndex": 0,
-      "fact": "It won the Booker Prize and later two special awards naming it the best winner of its first decades."
+      "fact": "He wrote both the words and the music of the national anthems of India and Bangladesh."
     },
     {
       "category": "Technology",
