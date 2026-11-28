@@ -48,7 +48,7 @@
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which streaming series follows a Polish monster hunter named Geralt?",
+      "prompt": "Which streaming series follows a monster hunter named Geralt, adapted from Polish fantasy novels?",
       "options": [
         "Cursed",
         "The Witcher",
@@ -56,7 +56,7 @@
         "Shadow and Bone"
       ],
       "answerIndex": 1,
-      "fact": "It is adapted from a series of novels that had already spawned a hugely successful game franchise."
+      "fact": "The novels had already inspired a hugely successful game franchise, which drove much of the early interest in the show."
     },
     {
       "category": "Geography",

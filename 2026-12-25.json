@@ -36,15 +36,15 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which 1973 tennis match was billed as the Battle of the Sexes?",
+      "prompt": "Which player beat Bobby Riggs in the 1973 Battle of the Sexes match at the Houston Astrodome?",
       "options": [
-        "King versus Riggs",
-        "Navratilova versus Nastase",
-        "Evert versus Connors",
-        "Court versus Riggs"
+        "Billie Jean King",
+        "Margaret Court",
+        "Chris Evert",
+        "Martina Navratilova"
       ],
       "answerIndex": 0,
-      "fact": "Around 90 million people watched worldwide, and the winner used the platform to press for equal prize money at the US Open."
+      "fact": "Riggs had beaten Margaret Court four months earlier. Around 90 million people watched King win in straight sets."
     },
     {
       "category": "Pop Culture",
@@ -84,15 +84,15 @@
     },
     {
       "category": "Technology",
-      "prompt": "What does a firewall primarily control?",
+      "prompt": "In computer security, what is a zero-day vulnerability?",
       "options": [
-        "Network traffic",
-        "Battery usage",
-        "Screen brightness",
-        "Disk space"
+        "A flaw attackers exploit before a fix exists",
+        "A bug that triggers at midnight",
+        "A flaw found only in new devices",
+        "A password that has expired"
       ],
       "answerIndex": 0,
-      "fact": "The name comes from building construction, where such a wall is designed to stop fire spreading between sections."
+      "fact": "The name counts the days the vendor has had to fix it. Working ones are traded privately for hundreds of thousands of dollars or more."
     }
   ]
 }

@@ -12,15 +12,15 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1215 to 1400s period saw the Black Death kill much of Europe?",
+      "prompt": "Which American naval officer's 1853 arrival forced Japan to open its ports?",
       "options": [
-        "The Renaissance",
-        "The early Middle Ages",
-        "The Iron Age",
-        "The late Middle Ages"
+        "Oliver Hazard Perry",
+        "George Dewey",
+        "David Farragut",
+        "Matthew Perry"
       ],
       "answerIndex": 3,
-      "fact": "Labour scarcity afterwards pushed wages up sharply and helped erode the manorial system."
+      "fact": "His black ships returned the next year to sign a treaty, and within fifteen years the shogunate that had kept Japan closed had fallen."
     },
     {
       "category": "Science",
