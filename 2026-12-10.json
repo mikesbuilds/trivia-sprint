@@ -36,15 +36,15 @@
     },
     {
       "category": "Sports",
-      "prompt": "In volleyball, what is the libero restricted from doing?",
+      "prompt": "Which swimming stroke is the only one started in the water rather than from a dive?",
       "options": [
-        "Attacking the ball above net height",
-        "Passing the ball",
-        "Moving to the front row",
-        "Serving the ball"
+        "Backstroke",
+        "Butterfly",
+        "Breaststroke",
+        "Freestyle"
       ],
       "answerIndex": 0,
-      "fact": "The role was added in the late 1990s to reward defensive specialists who were otherwise too short to compete."
+      "fact": "Swimmers grip the block and push off backwards, and a footrest ledge was added in the 2010s to stop feet slipping down the wall."
     },
     {
       "category": "Pop Culture",

@@ -60,7 +60,7 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which strait separates mainland Asia from the island of Honshu's northern neighbour?",
+      "prompt": "Which strait separates Japan's main island of Honshu from Hokkaido?",
       "options": [
         "The Luzon Strait",
         "The Taiwan Strait",
@@ -84,15 +84,15 @@
     },
     {
       "category": "Technology",
-      "prompt": "What does the acronym HTTP stand for in a web address?",
+      "prompt": "Which 1988 program is often called the first internet worm to spread widely?",
       "options": [
-        "Hypertext Transfer Protocol",
-        "Host Transfer Traffic Protocol",
-        "High Throughput Transfer Protocol",
-        "Hyperlink Text Transport Process"
+        "The Morris worm",
+        "ILOVEYOU",
+        "Melissa",
+        "Stuxnet"
       ],
       "answerIndex": 0,
-      "fact": "Tim Berners-Lee wrote the first version as a single-page specification with just one command."
+      "fact": "A bug made it reinfect machines until they ground to a halt, and its author, a graduate student, became the first person convicted under the US computer fraud law."
     }
   ]
 }

@@ -60,15 +60,15 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which South American capital sits at the highest elevation?",
+      "prompt": "Ljubljana is the capital of which European country?",
       "options": [
-        "Bogota",
-        "La Paz",
-        "Quito",
-        "Asuncion"
+        "Slovakia",
+        "Slovenia",
+        "Croatia",
+        "Serbia"
       ],
       "answerIndex": 1,
-      "fact": "Visitors commonly need days to acclimatise, and aircraft require longer runways in the thin air."
+      "fact": "Its emblem is a dragon, from the legend that Jason and the Argonauts slew one in the marshes nearby on their way home."
     },
     {
       "category": "Literature",

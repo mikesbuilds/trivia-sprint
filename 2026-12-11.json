@@ -44,7 +44,7 @@
         "The Gold Cup"
       ],
       "answerIndex": 0,
-      "fact": "Its name was settled by a coin toss between two aristocrats, one of whom got the race and the other a nearby event."
+      "fact": "Its name was settled by a coin toss between Lord Derby and Sir Charles Bunbury, whose horse then won the first running in 1780."
     },
     {
       "category": "Pop Culture",
@@ -60,15 +60,15 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which island is divided between two sovereign states, Haiti and its neighbour?",
+      "prompt": "Which Canadian province is the only one that is officially bilingual?",
       "options": [
-        "Hispaniola",
-        "Timor",
-        "Cuba",
-        "Borneo"
+        "New Brunswick",
+        "Quebec",
+        "Ontario",
+        "Manitoba"
       ],
       "answerIndex": 0,
-      "fact": "The border was settled by treaty in 1929 after centuries of Spanish and French colonial division."
+      "fact": "Quebec, the usual guess, has French as its sole official language. New Brunswick gave English and French equal status in 1969."
     },
     {
       "category": "Literature",

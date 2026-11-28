@@ -12,15 +12,15 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1955 bus boycott began in Montgomery, Alabama?",
+      "prompt": "Whose arrest for refusing to give up her bus seat sparked the 1955 Montgomery bus boycott?",
       "options": [
-        "A labour strike",
-        "A civil rights protest",
-        "A fuel protest",
-        "A fare strike"
+        "Claudette Colvin",
+        "Rosa Parks",
+        "Coretta Scott King",
+        "Fannie Lou Hamer"
       ],
       "answerIndex": 1,
-      "fact": "It lasted over a year, and the city's buses were desegregated only after a Supreme Court ruling."
+      "fact": "Claudette Colvin, aged 15, had done the same nine months earlier. The boycott lasted 381 days and ended with a Supreme Court ruling."
     },
     {
       "category": "Science",

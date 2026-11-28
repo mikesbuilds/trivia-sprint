@@ -84,15 +84,15 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which storage technology has no moving parts and uses flash memory?",
+      "prompt": "Which company released the first commercial microprocessor, the 4004, in 1971?",
       "options": [
-        "A hard disk drive",
-        "An optical drive",
-        "A tape drive",
-        "A solid state drive"
+        "Texas Instruments",
+        "Motorola",
+        "IBM",
+        "Intel"
       ],
       "answerIndex": 3,
-      "fact": "Each cell tolerates a limited number of writes, so controllers spread wear evenly across the whole device."
+      "fact": "It was designed for a Japanese calculator maker, Busicom, and Intel bought back the rights so it could sell the chip to anyone else."
     }
   ]
 }

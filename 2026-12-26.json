@@ -24,15 +24,15 @@
     },
     {
       "category": "Science",
-      "prompt": "Which effect explains why a siren sounds higher as it approaches and lower as it leaves?",
+      "prompt": "Which Danish astronomer's naked-eye observations let Kepler work out the orbits of the planets?",
       "options": [
-        "The Casimir effect",
-        "The Venturi effect",
-        "The Doppler effect",
-        "The Coriolis effect"
+        "Ole Romer",
+        "Nicolaus Copernicus",
+        "Tycho Brahe",
+        "Johannes Hevelius"
       ],
       "answerIndex": 2,
-      "fact": "The same shift in light lets astronomers measure how fast a distant galaxy is moving away from us."
+      "fact": "He lost part of his nose in a duel as a student and wore a metal replacement for the rest of his life."
     },
     {
       "category": "Sports",

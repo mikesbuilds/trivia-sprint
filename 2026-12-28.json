@@ -24,15 +24,15 @@
     },
     {
       "category": "Science",
-      "prompt": "Which quantity always increases in an isolated system, according to the second law of thermodynamics?",
+      "prompt": "Which physicist measured the charge of the electron with an oil-drop experiment?",
       "options": [
-        "Enthalpy",
-        "Free energy",
-        "Entropy",
-        "Momentum"
+        "J. J. Thomson",
+        "Ernest Rutherford",
+        "Robert Millikan",
+        "Niels Bohr"
       ],
       "answerIndex": 2,
-      "fact": "It is the reason a broken cup never reassembles: the laws of motion allow it, but the number of disordered arrangements overwhelms the ordered ones."
+      "fact": "He balanced charged oil droplets against gravity between metal plates, and found every charge was a whole multiple of one value."
     },
     {
       "category": "Sports",
