@@ -1,0 +1,3040 @@
+{
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Byzantine empress urged Justinian not to flee the Nika riots of 532?",
+      "options": [
+        "Theodora",
+        "Irene",
+        "Zoe",
+        "Anna Komnene"
+      ],
+      "answerIndex": 0,
+      "fact": "She reportedly told him that royalty makes a fine burial shroud. The riot was crushed, and the Hagia Sophia was rebuilt on the ashes it left."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Polish king led the cavalry charge that lifted the 1683 siege of Vienna?",
+      "options": [
+        "John III Sobieski",
+        "Stephen Bathory",
+        "Sigismund III Vasa",
+        "Casimir the Great"
+      ],
+      "answerIndex": 0,
+      "fact": "The charge of the winged hussars is often called the largest cavalry charge in history, and it marked the high tide of Ottoman expansion into Europe."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Inca ruler was captured by Francisco Pizarro at Cajamarca in 1532?",
+      "options": [
+        "Atahualpa",
+        "Huascar",
+        "Manco Inca",
+        "Pachacuti"
+      ],
+      "answerIndex": 0,
+      "fact": "He filled a room with gold to buy his freedom. The Spanish took the ransom and executed him anyway the following year."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Aztec emperor was ruling when Hernan Cortes arrived in 1519?",
+      "options": [
+        "Moctezuma II",
+        "Cuauhtemoc",
+        "Itzcoatl",
+        "Ahuitzotl"
+      ],
+      "answerIndex": 0,
+      "fact": "He died in Spanish custody in 1520, and accounts still disagree over whether his own people's stones or Spanish blades killed him."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1905 naval battle saw Japan destroy most of Russia's Baltic Fleet?",
+      "options": [
+        "The Battle of Tsushima",
+        "The Battle of Jutland",
+        "The Battle of Lepanto",
+        "The Battle of Navarino"
+      ],
+      "answerIndex": 0,
+      "fact": "The Russian fleet had sailed for seven months, around Africa, to get there, and was largely sunk in under two days."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Roman emperor divided rule of the empire among four men in the Tetrarchy?",
+      "options": [
+        "Diocletian",
+        "Constantine",
+        "Hadrian",
+        "Aurelian"
+      ],
+      "answerIndex": 0,
+      "fact": "He later abdicated to his palace at Split, and refused pleas to return by saying they should come and see the cabbages he was growing."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Athenian statesman delivered the famous funeral oration of 431 BC?",
+      "options": [
+        "Pericles",
+        "Solon",
+        "Cleisthenes",
+        "Themistocles"
+      ],
+      "answerIndex": 0,
+      "fact": "It survives only as reconstructed by Thucydides, and within two years a plague in the crowded city had killed the speaker himself."
+    },
+    {
+      "category": "History",
+      "prompt": "Which ruler, known as the Tiger of Mysore, died fighting the British East India Company in 1799?",
+      "options": [
+        "Tipu Sultan",
+        "Hyder Ali",
+        "Shivaji",
+        "Ranjit Singh"
+      ],
+      "answerIndex": 0,
+      "fact": "His armies used iron-cased rockets that so impressed the British they studied captured ones, which led to the Congreve rocket."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Sikh ruler built an empire centred on Lahore in the early 1800s?",
+      "options": [
+        "Ranjit Singh",
+        "Tipu Sultan",
+        "Bahadur Shah Zafar",
+        "Shivaji"
+      ],
+      "answerIndex": 0,
+      "fact": "He owned the Koh-i-Noor diamond, which the British took from his young son after annexing the Punjab in 1849."
+    },
+    {
+      "category": "History",
+      "prompt": "Which queen of Ndongo and Matamba resisted Portuguese expansion in seventeenth-century Angola?",
+      "options": [
+        "Nzinga",
+        "Amina",
+        "Yaa Asantewaa",
+        "Makeda"
+      ],
+      "answerIndex": 0,
+      "fact": "Offered no chair at peace talks with the Portuguese governor, she reportedly had an attendant kneel to serve as her seat."
+    },
+    {
+      "category": "History",
+      "prompt": "Which king of Wessex defeated the Danes at the Battle of Edington in 878?",
+      "options": [
+        "Alfred the Great",
+        "Athelstan",
+        "Edward the Elder",
+        "Cnut"
+      ],
+      "answerIndex": 0,
+      "fact": "He and Cnut are the only English monarchs known as the Great, and the story of him burning a peasant woman's cakes was written down long after his death."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1720 London share crash followed frenzied speculation in a company holding Spain's slave-trade contract?",
+      "options": [
+        "The South Sea Bubble",
+        "Tulip mania",
+        "The Mississippi Bubble",
+        "Railway Mania"
+      ],
+      "answerIndex": 0,
+      "fact": "Isaac Newton lost a fortune in it, and is said to have remarked that he could calculate the motions of heavenly bodies but not the madness of people."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1825 revolt by Russian army officers is named after the month it took place?",
+      "options": [
+        "The Decembrist revolt",
+        "The Kronstadt rebellion",
+        "The October Revolution",
+        "The Streltsy revolt"
+      ],
+      "answerIndex": 0,
+      "fact": "It was crushed in a single afternoon, but the officers' exile to Siberia, where many of their wives followed them, made them heroes to later revolutionaries."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Cossack led a huge peasant uprising against Catherine the Great in 1773?",
+      "options": [
+        "Yemelyan Pugachev",
+        "Stenka Razin",
+        "Bohdan Khmelnytsky",
+        "Ivan Mazepa"
+      ],
+      "answerIndex": 0,
+      "fact": "He claimed to be her murdered husband, Peter III, and drew enormous support before being betrayed and executed in Moscow."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Mongol ruler's invasions of Japan were wrecked by storms in 1274 and 1281?",
+      "options": [
+        "Kublai Khan",
+        "Genghis Khan",
+        "Ogedei Khan",
+        "Mongke Khan"
+      ],
+      "answerIndex": 0,
+      "fact": "The Japanese called the storms kamikaze, the divine wind, a name revived for suicide pilots in 1944."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Korean admiral fought off Japanese fleets in the 1590s using armoured turtle ships?",
+      "options": [
+        "Yi Sun-sin",
+        "Gwanggaeto",
+        "Kim Yu-sin",
+        "Jang Bogo"
+      ],
+      "answerIndex": 0,
+      "fact": "He was killed by a stray bullet during his final battle, and ordered that his death be kept secret until the fighting was over."
+    },
+    {
+      "category": "History",
+      "prompt": "Which pair of sisters led a revolt against Chinese rule in Vietnam around AD 40?",
+      "options": [
+        "The Trung sisters",
+        "The Mirabal sisters",
+        "The Soong sisters",
+        "The Grimke sisters"
+      ],
+      "answerIndex": 0,
+      "fact": "They ruled for about three years before Han armies returned, and are still honoured with temples and street names across Vietnam."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Moroccan traveller journeyed across much of the Islamic world in the fourteenth century?",
+      "options": [
+        "Ibn Battuta",
+        "Ibn Khaldun",
+        "Al-Idrisi",
+        "Ibn Jubayr"
+      ],
+      "answerIndex": 0,
+      "fact": "His travels covered roughly three times the distance of Marco Polo's, and he dictated the account only after finally returning home."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Portuguese navigator first sailed round the Cape of Good Hope, in 1488?",
+      "options": [
+        "Bartolomeu Dias",
+        "Vasco da Gama",
+        "Pedro Alvares Cabral",
+        "Henry the Navigator"
+      ],
+      "answerIndex": 0,
+      "fact": "He reportedly named it the Cape of Storms. His king renamed it for the hope it offered of a sea route to India."
+    },
+    {
+      "category": "History",
+      "prompt": "In which city did British troops fire on a crowd in the Jallianwala Bagh in 1919?",
+      "options": [
+        "Amritsar",
+        "Lahore",
+        "Delhi",
+        "Calcutta"
+      ],
+      "answerIndex": 0,
+      "fact": "The walled garden had few exits, and the official count of around 400 dead is widely believed to be far too low."
+    },
+    {
+      "category": "History",
+      "prompt": "The 1848 Treaty of Guadalupe Hidalgo ended which war?",
+      "options": [
+        "The Mexican-American War",
+        "The Texas Revolution",
+        "The Spanish-American War",
+        "The War of 1812"
+      ],
+      "answerIndex": 0,
+      "fact": "Mexico gave up about half its territory, and gold had been found in California just days before the treaty was signed."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1898 war gave the United States Puerto Rico, Guam and the Philippines?",
+      "options": [
+        "The Spanish-American War",
+        "The Mexican-American War",
+        "The Philippine-American War",
+        "The War of 1812"
+      ],
+      "answerIndex": 0,
+      "fact": "It lasted under four months. The sinking of the USS Maine that helped start it is now thought most likely to have been an accident."
+    },
+    {
+      "category": "History",
+      "prompt": "Which abolitionist led the 1859 raid on the federal armoury at Harpers Ferry?",
+      "options": [
+        "John Brown",
+        "Nat Turner",
+        "Frederick Douglass",
+        "William Lloyd Garrison"
+      ],
+      "answerIndex": 0,
+      "fact": "He was hanged within two months, and Union soldiers soon marched to a song about his body mouldering in the grave."
+    },
+    {
+      "category": "History",
+      "prompt": "The Trail of Tears forced which nation from its southeastern homeland in the 1830s?",
+      "options": [
+        "The Cherokee",
+        "The Sioux",
+        "The Apache",
+        "The Comanche"
+      ],
+      "answerIndex": 0,
+      "fact": "The Supreme Court had ruled in their favour in 1832, but the federal government declined to enforce the decision."
+    },
+    {
+      "category": "History",
+      "prompt": "Which general led the liberation of Argentina, Chile and Peru from Spanish rule?",
+      "options": [
+        "Jose de San Martin",
+        "Simon Bolivar",
+        "Bernardo O'Higgins",
+        "Antonio Jose de Sucre"
+      ],
+      "answerIndex": 0,
+      "fact": "After a private meeting with Bolivar at Guayaquil in 1822, of which no record survives, he withdrew from public life and left for Europe."
+    },
+    {
+      "category": "History",
+      "prompt": "Which country became the last in the Americas to abolish slavery, in 1888?",
+      "options": [
+        "Brazil",
+        "Cuba",
+        "The United States",
+        "Puerto Rico"
+      ],
+      "answerIndex": 0,
+      "fact": "The law was signed by Princess Isabel, and the monarchy that issued it was overthrown the following year."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Mexican revolutionary commanded the Division of the North?",
+      "options": [
+        "Pancho Villa",
+        "Emiliano Zapata",
+        "Francisco Madero",
+        "Venustiano Carranza"
+      ],
+      "answerIndex": 0,
+      "fact": "He signed a contract with an American film company in 1914, and is said to have agreed to fight in daylight for the cameras."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Persian king's army was defeated by the Athenians at Marathon in 490 BC?",
+      "options": [
+        "Darius I",
+        "Xerxes I",
+        "Cyrus the Great",
+        "Cambyses II"
+      ],
+      "answerIndex": 0,
+      "fact": "Athens fought almost alone, because Sparta's troops were held back by a religious festival and arrived after the battle was over."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Assyrian king's library at Nineveh preserved the Epic of Gilgamesh?",
+      "options": [
+        "Ashurbanipal",
+        "Sennacherib",
+        "Sargon II",
+        "Nebuchadnezzar II"
+      ],
+      "answerIndex": 0,
+      "fact": "Its clay tablets survived because the palace burned when the city fell, baking them hard."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Holy Roman Emperor waited barefoot in the snow at Canossa in 1077 to be forgiven by the pope?",
+      "options": [
+        "Henry IV",
+        "Frederick Barbarossa",
+        "Otto I",
+        "Charles V"
+      ],
+      "answerIndex": 0,
+      "fact": "Pope Gregory VII lifted his excommunication after three days, and Henry later drove that same pope out of Rome."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1618 incident, in which officials were thrown from a castle window, helped spark the Thirty Years' War?",
+      "options": [
+        "The Defenestration of Prague",
+        "The Sack of Magdeburg",
+        "The Diet of Worms",
+        "The Hussite Rising"
+      ],
+      "answerIndex": 0,
+      "fact": "The officials survived a fall of about twenty metres. Catholics credited angels, while Protestants said they had landed in a dung heap."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Florentine friar organised the 1497 Bonfire of the Vanities?",
+      "options": [
+        "Girolamo Savonarola",
+        "Tomas de Torquemada",
+        "Jan Hus",
+        "Martin Luther"
+      ],
+      "answerIndex": 0,
+      "fact": "A year later he was himself hanged and burned in the same square, the Piazza della Signoria."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1917 message proposing a German alliance with Mexico helped draw the US into the First World War?",
+      "options": [
+        "The Zimmermann Telegram",
+        "The Ems Dispatch",
+        "The Kruger Telegram",
+        "The Long Telegram"
+      ],
+      "answerIndex": 0,
+      "fact": "British codebreakers intercepted it, then hid how they had read it by pretending a copy had been obtained in Mexico."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1955 meeting in Indonesia launched the idea of nations aligned with neither Cold War bloc?",
+      "options": [
+        "The Bandung Conference",
+        "The Yalta Conference",
+        "The Potsdam Conference",
+        "The Geneva Conference"
+      ],
+      "answerIndex": 0,
+      "fact": "Twenty-nine Asian and African states attended, together representing more than half the world's population."
+    },
+    {
+      "category": "History",
+      "prompt": "The 1986 People Power Revolution toppled the leader of which country?",
+      "options": [
+        "The Philippines",
+        "Indonesia",
+        "South Korea",
+        "Thailand"
+      ],
+      "answerIndex": 0,
+      "fact": "When the ruling family fled, the palace turned out to hold over a thousand pairs of shoes belonging to the first lady, which became the regime's emblem."
+    },
+    {
+      "category": "History",
+      "prompt": "Which dynasty built the Alhambra in Granada?",
+      "options": [
+        "The Nasrids",
+        "The Umayyads",
+        "The Almohads",
+        "The Abbasids"
+      ],
+      "answerIndex": 0,
+      "fact": "Theirs was the last Muslim kingdom in Iberia. It surrendered in 1492, the same year Columbus sailed for the monarchs who took it."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Chinese artisan is credited with inventing movable type around 1040?",
+      "options": [
+        "Bi Sheng",
+        "Cai Lun",
+        "Zhang Heng",
+        "Shen Kuo"
+      ],
+      "answerIndex": 0,
+      "fact": "He used characters made of fired clay, roughly four centuries before Gutenberg's metal type in Europe."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1854 rebellion by gold miners took place at Ballarat in Australia?",
+      "options": [
+        "The Eureka Stockade",
+        "The Rum Rebellion",
+        "The Castle Hill Rising",
+        "The Lambing Flat riots"
+      ],
+      "answerIndex": 0,
+      "fact": "The fighting lasted about fifteen minutes, but most of the miners' demands, including the vote, were met within a year."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Scottish king defeated a much larger English army at Bannockburn in 1314?",
+      "options": [
+        "Robert the Bruce",
+        "William Wallace",
+        "David I",
+        "James IV"
+      ],
+      "answerIndex": 0,
+      "fact": "The victory secured his throne, though England did not formally recognise Scottish independence until 1328."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1746 battle ended the last Jacobite rising?",
+      "options": [
+        "The Battle of Culloden",
+        "The Battle of Flodden",
+        "The Battle of Killiecrankie",
+        "The Battle of Prestonpans"
+      ],
+      "answerIndex": 0,
+      "fact": "It lasted under an hour, and is often called the last pitched battle fought on British soil."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Welsh leader began the last major revolt against English rule in 1400?",
+      "options": [
+        "Owain Glyndwr",
+        "Llywelyn the Great",
+        "Hywel Dda",
+        "Rhodri the Great"
+      ],
+      "answerIndex": 0,
+      "fact": "He vanished around 1415, never captured or betrayed, and his burial place remains unknown."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Dutch prince took the English throne with his wife Mary in 1689?",
+      "options": [
+        "William of Orange",
+        "Maurice of Nassau",
+        "Frederick Henry",
+        "William the Silent"
+      ],
+      "answerIndex": 0,
+      "fact": "His arrival was the last successful invasion of England, though it was presented as an invitation."
+    },
+    {
+      "category": "History",
+      "prompt": "Cardinal Richelieu served as chief minister to which French king?",
+      "options": [
+        "Louis XIII",
+        "Louis XIV",
+        "Henry IV",
+        "Louis XV"
+      ],
+      "answerIndex": 0,
+      "fact": "He founded the Academie francaise in 1635, which still rules on the French language nearly four centuries later."
+    },
+    {
+      "category": "History",
+      "prompt": "Which 1572 slaughter of French Protestants began in Paris on a saint's day?",
+      "options": [
+        "The St Bartholomew's Day massacre",
+        "The Sicilian Vespers",
+        "The Fronde",
+        "The Night of the Long Knives"
+      ],
+      "answerIndex": 0,
+      "fact": "It began days after a royal wedding meant to reconcile Catholics and Huguenots, and many victims were in the city as wedding guests."
+    },
+    {
+      "category": "History",
+      "prompt": "Which Swedish king was killed at the Battle of Lutzen in 1632?",
+      "options": [
+        "Gustavus Adolphus",
+        "Charles XII",
+        "Gustav Vasa",
+        "Charles X Gustav"
+      ],
+      "answerIndex": 0,
+      "fact": "His army won the battle, but he was shot after riding into fog and smoke and becoming separated from his troops."
+    },
+    {
+      "category": "History",
+      "prompt": "Which explorer reached Newfoundland under the English flag in 1497?",
+      "options": [
+        "John Cabot",
+        "Henry Hudson",
+        "Jacques Cartier",
+        "Martin Frobisher"
+      ],
+      "answerIndex": 0,
+      "fact": "He was Venetian by origin, sailing on a royal licence, and vanished on a second voyage the following year."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Yerevan is the capital of which country?",
+      "options": [
+        "Armenia",
+        "Georgia",
+        "Azerbaijan",
+        "Turkmenistan"
+      ],
+      "answerIndex": 0,
+      "fact": "It grew from a fortress founded in 782 BC, making it older than Rome, and Mount Ararat across the Turkish border dominates its skyline."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Ulaanbaatar is the capital of which country?",
+      "options": [
+        "Mongolia",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Bhutan"
+      ],
+      "answerIndex": 0,
+      "fact": "It is the coldest national capital on Earth by average annual temperature."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Ouagadougou is the capital of which country?",
+      "options": [
+        "Burkina Faso",
+        "Mali",
+        "Niger",
+        "Senegal"
+      ],
+      "answerIndex": 0,
+      "fact": "The country's name means land of upright people, adopted in 1984 to replace the colonial-era name Upper Volta."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Windhoek is the capital of which country?",
+      "options": [
+        "Namibia",
+        "Botswana",
+        "Zambia",
+        "Angola"
+      ],
+      "answerIndex": 0,
+      "fact": "The country's Skeleton Coast takes its name from the whale bones and shipwrecks scattered along its fog-bound shore."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which strait separates Sri Lanka from India?",
+      "options": [
+        "The Palk Strait",
+        "The Strait of Malacca",
+        "The Strait of Hormuz",
+        "The Bab-el-Mandeb"
+      ],
+      "answerIndex": 0,
+      "fact": "A chain of limestone shoals called Adam's Bridge almost spans it, and is reported to have been walkable until a cyclone in the fifteenth century."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which strait links the Red Sea to the Gulf of Aden?",
+      "options": [
+        "The Bab-el-Mandeb",
+        "The Strait of Hormuz",
+        "The Strait of Tiran",
+        "The Palk Strait"
+      ],
+      "answerIndex": 0,
+      "fact": "Its name translates as the gate of grief, usually explained by the dangers of navigating it."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which river flows through Warsaw?",
+      "options": [
+        "The Vistula",
+        "The Oder",
+        "The Elbe",
+        "The Bug"
+      ],
+      "answerIndex": 0,
+      "fact": "It is Poland's longest river, and long stretches are still unregulated, making it one of the wildest large rivers in Europe."
+    },
+    {
+      "category": "Geography",
+      "prompt": "The Azores archipelago belongs to which country?",
+      "options": [
+        "Portugal",
+        "Spain",
+        "France",
+        "Brazil"
+      ],
+      "answerIndex": 0,
+      "fact": "The islands sit near the meeting point of three tectonic plates, which is why the archipelago is still volcanically active."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Mount Kosciuszko is the highest peak in which country?",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Poland",
+        "Canada"
+      ],
+      "answerIndex": 0,
+      "fact": "A Polish explorer named it in 1840 after Tadeusz Kosciuszko, a hero of the fight for Polish independence."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Mount Olympus is the highest mountain in which country?",
+      "options": [
+        "Greece",
+        "Turkey",
+        "Albania",
+        "Bulgaria"
+      ],
+      "answerIndex": 0,
+      "fact": "Its summit was first reached in 1913, though in myth it had housed the gods for millennia."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which mountain range runs down the eastern side of Australia?",
+      "options": [
+        "The Great Dividing Range",
+        "The Flinders Ranges",
+        "The MacDonnell Ranges",
+        "The Hamersley Range"
+      ],
+      "answerIndex": 0,
+      "fact": "It stretches about 3,500 kilometres from Queensland to Victoria, and most Australians live on its wetter coastal side."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which is the longest river in Australia?",
+      "options": [
+        "The Murray",
+        "The Darling",
+        "The Murrumbidgee",
+        "The Lachlan"
+      ],
+      "answerIndex": 0,
+      "fact": "So much water is drawn off upstream that its mouth has had to be dredged for much of the time since 2002 to keep it open."
+    },
+    {
+      "category": "Geography",
+      "prompt": "The burning gas crater nicknamed the Door to Hell is in which country?",
+      "options": [
+        "Turkmenistan",
+        "Uzbekistan",
+        "Kazakhstan",
+        "Azerbaijan"
+      ],
+      "answerIndex": 0,
+      "fact": "Soviet geologists are said to have set it alight decades ago to burn off the gas, expecting it to go out within weeks."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Most of the Pamir Mountains lie in which country?",
+      "options": [
+        "Tajikistan",
+        "Kyrgyzstan",
+        "Afghanistan",
+        "Pakistan"
+      ],
+      "answerIndex": 0,
+      "fact": "Called the roof of the world, the range is a knot where several of Asia's great mountain systems meet."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Bishkek is the capital of which country?",
+      "options": [
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Uzbekistan",
+        "Turkmenistan"
+      ],
+      "answerIndex": 0,
+      "fact": "More than 90 percent of the country is mountainous, and the capital sits at the foot of the Tian Shan range."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Valletta is the capital of which country?",
+      "options": [
+        "Malta",
+        "Cyprus",
+        "Monaco",
+        "San Marino"
+      ],
+      "answerIndex": 0,
+      "fact": "The city was built by the Knights of St John after the Great Siege of 1565, and the whole of it is a UNESCO World Heritage Site."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which Mediterranean island is divided by a UN buffer zone?",
+      "options": [
+        "Cyprus",
+        "Crete",
+        "Sardinia",
+        "Corsica"
+      ],
+      "answerIndex": 0,
+      "fact": "The zone, known as the Green Line, runs straight through Nicosia, the last divided capital in Europe."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which gulf separates Finland from Sweden?",
+      "options": [
+        "The Gulf of Bothnia",
+        "The Gulf of Finland",
+        "The Gulf of Riga",
+        "The Skagerrak"
+      ],
+      "answerIndex": 0,
+      "fact": "Its water is so low in salt that the northern end freezes over in most winters."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which Indian Ocean island nation was the only home of the dodo?",
+      "options": [
+        "Mauritius",
+        "The Seychelles",
+        "The Maldives",
+        "The Comoros"
+      ],
+      "answerIndex": 0,
+      "fact": "The bird was extinct within a century of Dutch sailors arriving, and no stuffed specimen survives; the best remains are one skeleton in Port Louis and a dried head in Oxford."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Victoria Falls lies on the border between Zimbabwe and which country?",
+      "options": [
+        "Zambia",
+        "Botswana",
+        "Mozambique",
+        "Malawi"
+      ],
+      "answerIndex": 0,
+      "fact": "Its local name translates as the smoke that thunders, after the spray that can be seen from many kilometres away."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Sanaa is the capital of which country?",
+      "options": [
+        "Yemen",
+        "Oman",
+        "Jordan",
+        "Saudi Arabia"
+      ],
+      "answerIndex": 0,
+      "fact": "Its old city of tall mud-brick tower houses has been continuously inhabited for more than 2,500 years."
+    },
+    {
+      "category": "Geography",
+      "prompt": "The ruins of Persepolis stand in which modern country?",
+      "options": [
+        "Iran",
+        "Iraq",
+        "Turkey",
+        "Afghanistan"
+      ],
+      "answerIndex": 0,
+      "fact": "Alexander the Great burned its palaces in 330 BC, possibly as revenge for the Persian burning of Athens."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Tallinn is the capital of which country?",
+      "options": [
+        "Estonia",
+        "Latvia",
+        "Lithuania",
+        "Finland"
+      ],
+      "answerIndex": 0,
+      "fact": "Its walled old town, built largely by German merchants of the Hanseatic League, is one of the best preserved in northern Europe."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Chisinau is the capital of which country?",
+      "options": [
+        "Moldova",
+        "Romania",
+        "Ukraine",
+        "Belarus"
+      ],
+      "answerIndex": 0,
+      "fact": "The country's Milestii Mici cellars hold the largest wine collection in the world, in tunnels stretching some 200 kilometres."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Skopje is the capital of which country?",
+      "options": [
+        "North Macedonia",
+        "Albania",
+        "Kosovo",
+        "Montenegro"
+      ],
+      "answerIndex": 0,
+      "fact": "An earthquake in 1963 destroyed much of the city, which was rebuilt partly to a master plan by the Japanese architect Kenzo Tange."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Paramaribo is the capital of which country?",
+      "options": [
+        "Suriname",
+        "Guyana",
+        "French Guiana",
+        "Belize"
+      ],
+      "answerIndex": 0,
+      "fact": "It is the smallest independent country in South America, and Dutch remains its official language."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which British overseas territory lies about 1,000 kilometres off North Carolina?",
+      "options": [
+        "Bermuda",
+        "The Cayman Islands",
+        "Anguilla",
+        "Montserrat"
+      ],
+      "answerIndex": 0,
+      "fact": "Despite its reputation, the triangle named after it has no higher rate of disappearances than other busy stretches of ocean."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which South Korean island holds the country's highest mountain, the volcano Hallasan?",
+      "options": [
+        "Jeju",
+        "Ulleungdo",
+        "Geoje",
+        "Ganghwa"
+      ],
+      "answerIndex": 0,
+      "fact": "Its women free-divers, the haenyeo, harvest shellfish without breathing gear, many of them well into their seventies."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which is India's largest state by area?",
+      "options": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 0,
+      "fact": "Much of it is covered by the Thar Desert, and its capital, Jaipur, is known as the Pink City."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which Pacific nation moved the International Date Line in 1995 so all its islands share one date?",
+      "options": [
+        "Kiribati",
+        "Tonga",
+        "Samoa",
+        "Tuvalu"
+      ],
+      "answerIndex": 0,
+      "fact": "Before the change its eastern and western islands were a full day apart, sharing only four working days a week."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Viti Levu is the main island of which country?",
+      "options": [
+        "Fiji",
+        "Samoa",
+        "Tonga",
+        "Vanuatu"
+      ],
+      "answerIndex": 0,
+      "fact": "More than 300 islands make up the country, but most of its people live on this one."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which is the largest city north of the Arctic Circle?",
+      "options": [
+        "Murmansk",
+        "Norilsk",
+        "Tromso",
+        "Arkhangelsk"
+      ],
+      "answerIndex": 0,
+      "fact": "Warm Atlantic water keeps its port free of ice all year, which made it a destination for Arctic convoys in the Second World War."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Abuja is the capital of which country?",
+      "options": [
+        "Nigeria",
+        "Ghana",
+        "Cameroon",
+        "Niger"
+      ],
+      "answerIndex": 0,
+      "fact": "It replaced Lagos as capital in 1991, chosen partly because its central site belonged to none of the country's major ethnic groups."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Dakar is the capital of which country?",
+      "options": [
+        "Senegal",
+        "Mali",
+        "Guinea",
+        "The Gambia"
+      ],
+      "answerIndex": 0,
+      "fact": "It sits on the westernmost point of mainland Africa, and was long the finishing line of the Paris-Dakar rally."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which city is Germany's largest seaport?",
+      "options": [
+        "Hamburg",
+        "Bremen",
+        "Kiel",
+        "Rostock"
+      ],
+      "answerIndex": 0,
+      "fact": "It lies about 100 kilometres up the Elbe from the North Sea, and is often said to have more bridges than Venice and Amsterdam combined."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which river flows through Florence?",
+      "options": [
+        "The Arno",
+        "The Tiber",
+        "The Po",
+        "The Adige"
+      ],
+      "answerIndex": 0,
+      "fact": "A flood in 1966 put parts of the city under several metres of water and damaged thousands of artworks and rare books."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Juneau, reachable only by sea or air, is the capital of which US state?",
+      "options": [
+        "Alaska",
+        "Hawaii",
+        "Montana",
+        "Washington"
+      ],
+      "answerIndex": 0,
+      "fact": "The city's limits cover more area than the whole state of Rhode Island or Delaware."
+    },
+    {
+      "category": "Geography",
+      "prompt": "The resort city of Cancun lies on which peninsula?",
+      "options": [
+        "The Yucatan",
+        "Baja California",
+        "The Osa Peninsula",
+        "The Azuero Peninsula"
+      ],
+      "answerIndex": 0,
+      "fact": "The asteroid that wiped out the dinosaurs struck at its northern edge, leaving the buried Chicxulub crater."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Vientiane is the capital of which country?",
+      "options": [
+        "Laos",
+        "Cambodia",
+        "Thailand",
+        "Myanmar"
+      ],
+      "answerIndex": 0,
+      "fact": "It is the only landlocked country in Southeast Asia, and per person the most heavily bombed country in history."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Podgorica is the capital of which country?",
+      "options": [
+        "Montenegro",
+        "Albania",
+        "Kosovo",
+        "Bosnia and Herzegovina"
+      ],
+      "answerIndex": 0,
+      "fact": "The country uses the euro without ever having joined the eurozone, having adopted the Deutsche Mark before it."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Asmara is the capital of which country?",
+      "options": [
+        "Eritrea",
+        "Djibouti",
+        "Somalia",
+        "Ethiopia"
+      ],
+      "answerIndex": 0,
+      "fact": "Its centre is so full of 1930s Italian modernist buildings that the whole city became a UNESCO World Heritage Site in 2017."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Thimphu is the capital of which country?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "Mongolia",
+        "Laos"
+      ],
+      "answerIndex": 0,
+      "fact": "It is one of the very few capitals with no traffic lights. Police direct the traffic at its busiest junctions by hand."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which river flows through Madrid?",
+      "options": [
+        "The Manzanares",
+        "The Tagus",
+        "The Ebro",
+        "The Guadalquivir"
+      ],
+      "answerIndex": 0,
+      "fact": "It is so modest that Golden Age writers mocked it as an apprentice river, and a grand bridge over it as wasted on so little water."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which bowler took all ten wickets in a Test innings against Pakistan in 1999?",
+      "options": [
+        "Anil Kumble",
+        "Jim Laker",
+        "Muttiah Muralitharan",
+        "Shane Warne"
+      ],
+      "answerIndex": 0,
+      "fact": "Only Jim Laker had done it before in Test cricket, in 1956, and Ajaz Patel became the third in 2021."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which tennis player won all four majors and Olympic gold in the same year, 1988?",
+      "options": [
+        "Steffi Graf",
+        "Martina Navratilova",
+        "Monica Seles",
+        "Chris Evert"
+      ],
+      "answerIndex": 0,
+      "fact": "It is known as the Golden Slam, and she remains the only player on the main tours to complete it within a single calendar year."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which player won the Wimbledon men's singles five years in a row, from 1976 to 1980?",
+      "options": [
+        "Bjorn Borg",
+        "John McEnroe",
+        "Jimmy Connors",
+        "Ivan Lendl"
+      ],
+      "answerIndex": 0,
+      "fact": "He retired at 26, and a comeback attempt years later with a wooden racket was quickly abandoned."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which golfer won the 1997 Masters by a record twelve strokes?",
+      "options": [
+        "Tiger Woods",
+        "Phil Mickelson",
+        "Ernie Els",
+        "Nick Faldo"
+      ],
+      "answerIndex": 0,
+      "fact": "He was 21, and remains the youngest champion in the tournament's history."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which amateur golfer won all four of the era's major championships in 1930?",
+      "options": [
+        "Bobby Jones",
+        "Walter Hagen",
+        "Ben Hogan",
+        "Gene Sarazen"
+      ],
+      "answerIndex": 0,
+      "fact": "He retired at 28 that same year, and later co-founded Augusta National, where the Masters is played."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which forward captained Hungary's Magical Magyars of the early 1950s?",
+      "options": [
+        "Ferenc Puskas",
+        "Sandor Kocsis",
+        "Nandor Hidegkuti",
+        "Gyula Grosics"
+      ],
+      "answerIndex": 0,
+      "fact": "FIFA's award for the year's best goal is named after him, though his greatest club years came at Real Madrid after he left Hungary."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which club won the first five European Cups, from 1956 to 1960?",
+      "options": [
+        "Real Madrid",
+        "Benfica",
+        "AC Milan",
+        "Barcelona"
+      ],
+      "answerIndex": 0,
+      "fact": "The 1960 final, a 7-3 win over Eintracht Frankfurt at Hampden Park, is still often called the finest club match ever played."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Who is the only goalkeeper to have won the Ballon d'Or?",
+      "options": [
+        "Lev Yashin",
+        "Gianluigi Buffon",
+        "Manuel Neuer",
+        "Dino Zoff"
+      ],
+      "answerIndex": 0,
+      "fact": "He won it in 1963, and the award for the year's best goalkeeper now carries his name."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which baseball player broke Lou Gehrig's record for consecutive games played?",
+      "options": [
+        "Cal Ripken Jr.",
+        "Pete Rose",
+        "Derek Jeter",
+        "Mike Schmidt"
+      ],
+      "answerIndex": 0,
+      "fact": "He finished on 2,632 games in a row, and Gehrig's mark had stood for 56 years and been considered unbreakable."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which pitcher threw a record seven no-hitters in Major League Baseball?",
+      "options": [
+        "Nolan Ryan",
+        "Sandy Koufax",
+        "Randy Johnson",
+        "Cy Young"
+      ],
+      "answerIndex": 0,
+      "fact": "His last came at the age of 44, and he also holds the career strikeout record by a wide margin."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which player won a record eleven NBA championships with the Boston Celtics?",
+      "options": [
+        "Bill Russell",
+        "Michael Jordan",
+        "Robert Horry",
+        "Kareem Abdul-Jabbar"
+      ],
+      "answerIndex": 0,
+      "fact": "He won his last two as player-coach, making him the NBA's first Black head coach."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which NBA team set the regular-season record of 73 wins in 2015-16?",
+      "options": [
+        "The Golden State Warriors",
+        "The Chicago Bulls",
+        "The Los Angeles Lakers",
+        "The Boston Celtics"
+      ],
+      "answerIndex": 0,
+      "fact": "They broke the Chicago Bulls' record of 72, then lost the final after leading three games to one."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which racehorse won the 1973 Belmont Stakes by 31 lengths to take the US Triple Crown?",
+      "options": [
+        "Secretariat",
+        "Seattle Slew",
+        "Affirmed",
+        "Man o' War"
+      ],
+      "answerIndex": 0,
+      "fact": "His time remains the race record, and an autopsy later found his heart roughly twice the normal size."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which horse won the Grand National three times in the 1970s?",
+      "options": [
+        "Red Rum",
+        "Arkle",
+        "Desert Orchid",
+        "Tiger Roll"
+      ],
+      "answerIndex": 0,
+      "fact": "He was trained on the sands at Southport, and is buried beside the winning post at Aintree."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which runner won the 5,000 metres, 10,000 metres and marathon at the 1952 Olympics?",
+      "options": [
+        "Emil Zatopek",
+        "Paavo Nurmi",
+        "Lasse Viren",
+        "Abebe Bikila"
+      ],
+      "answerIndex": 0,
+      "fact": "He had never raced a marathon before, and reportedly chatted with rivals during it to check whether the pace was fast enough."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which Ethiopian won the 1960 Olympic marathon running barefoot?",
+      "options": [
+        "Abebe Bikila",
+        "Mamo Wolde",
+        "Haile Gebrselassie",
+        "Miruts Yifter"
+      ],
+      "answerIndex": 0,
+      "fact": "He won through the streets of Rome, whose army had occupied his country, and set a world best on the way."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which athlete was stripped of his 1912 Olympic decathlon and pentathlon titles over amateur rules?",
+      "options": [
+        "Jim Thorpe",
+        "Jesse Owens",
+        "Bob Mathias",
+        "Avery Brundage"
+      ],
+      "answerIndex": 0,
+      "fact": "His medals were restored in 1983, thirty years after his death, and in 2022 he was reinstated as sole champion."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which swimmer won seven gold medals at the 1972 Olympics, each in world-record time?",
+      "options": [
+        "Mark Spitz",
+        "Johnny Weissmuller",
+        "Matt Biondi",
+        "Don Schollander"
+      ],
+      "answerIndex": 0,
+      "fact": "The record of seven golds at one Games stood for 36 years."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which country won the 1995 Rugby World Cup on home soil?",
+      "options": [
+        "South Africa",
+        "New Zealand",
+        "Australia",
+        "England"
+      ],
+      "answerIndex": 0,
+      "fact": "Nelson Mandela presented the trophy wearing a Springbok jersey, a symbol many Black South Africans had long associated with apartheid."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which Formula One team has raced in every world championship season since 1950?",
+      "options": [
+        "Ferrari",
+        "McLaren",
+        "Williams",
+        "Mercedes"
+      ],
+      "answerIndex": 0,
+      "fact": "Its founder began as a racing driver for Alfa Romeo and later ran its racing team, selling road cars chiefly to pay for the racing."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which Norwegian player gave up the world chess title in 2023 by declining to defend it?",
+      "options": [
+        "Magnus Carlsen",
+        "Viswanathan Anand",
+        "Vladimir Kramnik",
+        "Hikaru Nakamura"
+      ],
+      "answerIndex": 0,
+      "fact": "He said the championship match format no longer motivated him, though he remained the world's top-rated player."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which heavyweight retired as champion in 1956 with a perfect 49-0 record?",
+      "options": [
+        "Rocky Marciano",
+        "Joe Louis",
+        "Jack Dempsey",
+        "Joe Frazier"
+      ],
+      "answerIndex": 0,
+      "fact": "He is the only heavyweight champion to retire with a perfect record and never return, and died in a light aircraft crash at the age of 45."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which darts player won a record sixteen world championships?",
+      "options": [
+        "Phil Taylor",
+        "Raymond van Barneveld",
+        "Michael van Gerwen",
+        "Eric Bristow"
+      ],
+      "answerIndex": 0,
+      "fact": "His mentor Eric Bristow lent him the money to start his career, then lost to him in the 1990 world final."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which snooker player made a 147 maximum break in 5 minutes 8 seconds in 1997?",
+      "options": [
+        "Ronnie O'Sullivan",
+        "Stephen Hendry",
+        "Steve Davis",
+        "John Higgins"
+      ],
+      "answerIndex": 0,
+      "fact": "He was 21, and the record for the fastest competitive maximum has stood ever since."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which pole vaulter broke the world record 35 times between 1984 and 1994?",
+      "options": [
+        "Sergey Bubka",
+        "Armand Duplantis",
+        "Renaud Lavillenie",
+        "Bob Seagren"
+      ],
+      "answerIndex": 0,
+      "fact": "He was paid a bonus for each new record, so he often raised it by just a centimetre at a time."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Who became the first British rider to win the Tour de France, in 2012?",
+      "options": [
+        "Bradley Wiggins",
+        "Chris Froome",
+        "Mark Cavendish",
+        "Geraint Thomas"
+      ],
+      "answerIndex": 0,
+      "fact": "Days later he won Olympic time-trial gold in London, and he was knighted the following year."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which rower won gold at five consecutive Olympic Games from 1984 to 2000?",
+      "options": [
+        "Steve Redgrave",
+        "Matthew Pinsent",
+        "Pertti Karppinen",
+        "Jack Beresford"
+      ],
+      "answerIndex": 0,
+      "fact": "After his fourth he said anyone who saw him in a boat again could shoot him, then won a fifth four years later."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which French resort hosted the first Winter Olympics, in 1924?",
+      "options": [
+        "Chamonix",
+        "Grenoble",
+        "Albertville",
+        "Val d'Isere"
+      ],
+      "answerIndex": 0,
+      "fact": "It was billed at the time as an International Winter Sports Week, and only recognised as the first Winter Games afterwards."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which team beat the United States in the disputed 1972 Olympic basketball final?",
+      "options": [
+        "The Soviet Union",
+        "Yugoslavia",
+        "Italy",
+        "Cuba"
+      ],
+      "answerIndex": 0,
+      "fact": "The final three seconds were replayed twice, and the American players refused their silver medals, which remain unclaimed."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which city's marathon, first run in 1897, is the oldest held every year?",
+      "options": [
+        "Boston",
+        "New York",
+        "London",
+        "Chicago"
+      ],
+      "answerIndex": 0,
+      "fact": "Women were officially barred until 1972, though Bobbi Gibb ran it unofficially from 1966."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which Australian swimmer was nicknamed the Thorpedo?",
+      "options": [
+        "Ian Thorpe",
+        "Grant Hackett",
+        "Kieren Perkins",
+        "Michael Klim"
+      ],
+      "answerIndex": 0,
+      "fact": "He won his first world title at fifteen, the youngest male individual world champion in swimming at the time."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Who has held the women's 100 metres world record since 1988?",
+      "options": [
+        "Florence Griffith-Joyner",
+        "Marion Jones",
+        "Shelly-Ann Fraser-Pryce",
+        "Elaine Thompson-Herah"
+      ],
+      "answerIndex": 0,
+      "fact": "Her 10.49 seconds has stood for more than 35 years, and some statisticians still doubt the wind reading that day."
+    },
+    {
+      "category": "Sports",
+      "prompt": "In which sport would a competitor perform a Biellmann spin?",
+      "options": [
+        "Figure skating",
+        "Gymnastics",
+        "Diving",
+        "Ballet"
+      ],
+      "answerIndex": 0,
+      "fact": "It is named after the Swiss skater Denise Biellmann, though she was not the first to perform it."
+    },
+    {
+      "category": "Sports",
+      "prompt": "What is the most clubs a golfer may carry during a competitive round?",
+      "options": [
+        "Fourteen",
+        "Twelve",
+        "Sixteen",
+        "Ten"
+      ],
+      "answerIndex": 0,
+      "fact": "The limit was introduced in the 1930s, after some players had begun carrying more than twenty."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which NFL team completed the league's only perfect season, in 1972?",
+      "options": [
+        "The Miami Dolphins",
+        "The Dallas Cowboys",
+        "The Pittsburgh Steelers",
+        "The New England Patriots"
+      ],
+      "answerIndex": 0,
+      "fact": "Surviving players reportedly toast with champagne each year when the last unbeaten team of the new season loses."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which baseball team ended an 86-year wait for a World Series title in 2004?",
+      "options": [
+        "The Boston Red Sox",
+        "The Chicago Cubs",
+        "The Cleveland Guardians",
+        "The San Francisco Giants"
+      ],
+      "answerIndex": 0,
+      "fact": "Along the way they beat the Yankees from three games down, the first team in baseball history to win a series from that position."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Who was the first person to swim the English Channel, in 1875?",
+      "options": [
+        "Matthew Webb",
+        "Gertrude Ederle",
+        "Jabez Wolffe",
+        "Thomas Burgess"
+      ],
+      "answerIndex": 0,
+      "fact": "He took nearly 22 hours coated in porpoise oil, and died eight years later trying to swim the rapids below Niagara Falls."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which nation has won the Davis Cup more times than any other?",
+      "options": [
+        "The United States",
+        "Australia",
+        "France",
+        "Great Britain"
+      ],
+      "answerIndex": 0,
+      "fact": "It began in 1900 as a challenge between the US and Britain, devised by a Harvard student who paid for the trophy himself."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which element gives fireworks a deep red colour?",
+      "options": [
+        "Strontium",
+        "Sodium",
+        "Copper",
+        "Barium"
+      ],
+      "answerIndex": 0,
+      "fact": "Barium gives green, copper blue, and sodium a strong yellow that can drown out every other colour in a mixture."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which planet spins in the opposite direction to most others?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "answerIndex": 0,
+      "fact": "A day there is longer than its year, and the Sun rises in the west."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which dwarf planet is the largest object in the asteroid belt?",
+      "options": [
+        "Ceres",
+        "Vesta",
+        "Pallas",
+        "Eris"
+      ],
+      "answerIndex": 0,
+      "fact": "It holds about a third of the belt's entire mass, and the Dawn probe found bright salt deposits in its craters."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which spacecraft, launched in 1977, is the most distant human-made object?",
+      "options": [
+        "Voyager 1",
+        "Voyager 2",
+        "Pioneer 10",
+        "New Horizons"
+      ],
+      "answerIndex": 0,
+      "fact": "It crossed into interstellar space in 2012 and still sends data home on a transmitter of roughly twenty watts."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which unit of astronomical distance equals about 3.26 light years?",
+      "options": [
+        "The parsec",
+        "The astronomical unit",
+        "The light minute",
+        "The megametre"
+      ],
+      "answerIndex": 0,
+      "fact": "It is the distance at which a star shows a parallax of one arcsecond as Earth orbits the Sun."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which astronomer showed in 1929 that galaxies recede at speeds proportional to their distance?",
+      "options": [
+        "Edwin Hubble",
+        "Harlow Shapley",
+        "Arthur Eddington",
+        "Carl Sagan"
+      ],
+      "answerIndex": 0,
+      "fact": "He had already shown that the Andromeda nebula was a separate galaxy, which multiplied the known size of the universe."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which astronomer discovered pulsars as a graduate student in 1967?",
+      "options": [
+        "Jocelyn Bell Burnell",
+        "Vera Rubin",
+        "Henrietta Leavitt",
+        "Cecilia Payne"
+      ],
+      "answerIndex": 0,
+      "fact": "The signal was so regular it was briefly labelled LGM-1, for little green men. Her supervisor shared a Nobel Prize for it, and she did not."
+    },
+    {
+      "category": "Science",
+      "prompt": "Whose 1925 thesis showed that stars are made mostly of hydrogen and helium?",
+      "options": [
+        "Cecilia Payne",
+        "Jocelyn Bell Burnell",
+        "Vera Rubin",
+        "Henrietta Leavitt"
+      ],
+      "answerIndex": 0,
+      "fact": "A senior astronomer persuaded her to call the result almost certainly not real. He reached the same conclusion himself four years later."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which is the only bone in the human body not joined to any other bone?",
+      "options": [
+        "The hyoid",
+        "The patella",
+        "The stapes",
+        "The coccyx"
+      ],
+      "answerIndex": 0,
+      "fact": "It anchors the tongue, and pathologists check it closely because it is often broken in strangulation."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which vitamin is made only by bacteria and found almost entirely in animal foods?",
+      "options": [
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "answerIndex": 0,
+      "fact": "Neither plants nor animals make it themselves, which is why people on vegan diets need fortified food or supplements."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which doctor urged physicians to wash their hands after showing in 1847 that it prevented childbed fever?",
+      "options": [
+        "Ignaz Semmelweis",
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "answerIndex": 0,
+      "fact": "Most colleagues rejected the idea, and he died in an asylum in 1865 of an infected wound, the kind of infection he had tried to prevent."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which physician published the first full account of the circulation of the blood, in 1628?",
+      "options": [
+        "William Harvey",
+        "Andreas Vesalius",
+        "Galen",
+        "Hippocrates"
+      ],
+      "answerIndex": 0,
+      "fact": "Part of his argument was arithmetic: the heart pumps far more blood in an hour than the body could possibly produce."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which white blood cells produce antibodies?",
+      "options": [
+        "B cells",
+        "T cells",
+        "Neutrophils",
+        "Macrophages"
+      ],
+      "answerIndex": 0,
+      "fact": "Each one makes a single kind of antibody, and after an infection some survive for decades as memory cells."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which enzyme copies a cell's DNA before it divides?",
+      "options": [
+        "DNA polymerase",
+        "Helicase",
+        "Ligase",
+        "Amylase"
+      ],
+      "answerIndex": 0,
+      "fact": "With its built-in proofreading, plus the cell's repair systems, copying makes roughly one mistake in every billion letters."
+    },
+    {
+      "category": "Science",
+      "prompt": "Whose X-ray image known as Photo 51 was key to revealing the structure of DNA?",
+      "options": [
+        "Rosalind Franklin",
+        "Dorothy Hodgkin",
+        "Barbara McClintock",
+        "Lise Meitner"
+      ],
+      "answerIndex": 0,
+      "fact": "She died in 1958 aged 37, four years before a Nobel Prize went to the three men whose model her data had informed."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which egg-laying mammal hunts underwater by sensing electric fields with its bill?",
+      "options": [
+        "The platypus",
+        "The echidna",
+        "The otter",
+        "The water vole"
+      ],
+      "answerIndex": 0,
+      "fact": "Males also carry venomous spurs on their hind legs, a rare trait among mammals."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which animals are the closest living relatives of the hippopotamus?",
+      "options": [
+        "Whales",
+        "Pigs",
+        "Rhinoceroses",
+        "Elephants"
+      ],
+      "answerIndex": 0,
+      "fact": "The two lines split around 55 million years ago, and both descend from land-dwelling hoofed mammals."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which tree species includes the tallest known living tree, nicknamed Hyperion?",
+      "options": [
+        "The coast redwood",
+        "The giant sequoia",
+        "The Douglas fir",
+        "The mountain ash"
+      ],
+      "answerIndex": 0,
+      "fact": "It stands more than 115 metres tall, and its exact location in California is kept secret to protect it from visitors."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which plant hormone, a gas, triggers fruit to ripen?",
+      "options": [
+        "Ethylene",
+        "Auxin",
+        "Gibberellin",
+        "Cytokinin"
+      ],
+      "answerIndex": 0,
+      "fact": "Because it is a gas, one ripe banana in a closed bag speeds up the ripening of all the fruit around it."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which astronomer first estimated the speed of light, in 1676, by timing the moons of Jupiter?",
+      "options": [
+        "Ole Romer",
+        "Galileo Galilei",
+        "Christiaan Huygens",
+        "Edmond Halley"
+      ],
+      "answerIndex": 0,
+      "fact": "His figure was about a quarter too low, but it proved that light does not travel instantly."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which unit of power is named after a Scottish engineer?",
+      "options": [
+        "The watt",
+        "The joule",
+        "The newton",
+        "The volt"
+      ],
+      "answerIndex": 0,
+      "fact": "James Watt coined the term horsepower himself, to sell his steam engines to mine owners who were used to horses."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which discovery won Albert Einstein his Nobel Prize?",
+      "options": [
+        "The law of the photoelectric effect",
+        "Special relativity",
+        "General relativity",
+        "The equation E equals mc squared"
+      ],
+      "answerIndex": 0,
+      "fact": "The committee avoided relativity, which was still controversial, and cited his explanation of how light knocks electrons from metal."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which mineral is the softest on the Mohs hardness scale?",
+      "options": [
+        "Talc",
+        "Gypsum",
+        "Calcite",
+        "Quartz"
+      ],
+      "answerIndex": 0,
+      "fact": "It sits at 1 on a scale where diamond is 10, and is ground up to make talcum powder."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which broad, gently sloping kind of volcanic mountain forms the islands of Hawaii?",
+      "options": [
+        "A shield volcano",
+        "A stratovolcano",
+        "A cinder cone",
+        "A lava dome"
+      ],
+      "answerIndex": 0,
+      "fact": "Mauna Loa is one, and measured from its base on the sea floor it is among the largest single mountains on Earth."
+    },
+    {
+      "category": "Science",
+      "prompt": "What is the atomic number of carbon?",
+      "options": [
+        "Six",
+        "Four",
+        "Eight",
+        "Twelve"
+      ],
+      "answerIndex": 0,
+      "fact": "Its ability to form four bonds at once, building chains and rings, is why it sits at the centre of all known life."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which gland in the neck sets the body's metabolic rate?",
+      "options": [
+        "The thyroid",
+        "The pituitary",
+        "The adrenal gland",
+        "The pancreas"
+      ],
+      "answerIndex": 0,
+      "fact": "It needs iodine to make its hormones, which is why table salt is iodised in many countries."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which scientist coined the word cell after looking at cork under a microscope in 1665?",
+      "options": [
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek",
+        "Robert Brown",
+        "Matthias Schleiden"
+      ],
+      "answerIndex": 0,
+      "fact": "The empty boxes reminded him of the small rooms that monks lived in."
+    },
+    {
+      "category": "Science",
+      "prompt": "What is the name for the point on Earth's surface directly above an earthquake's origin?",
+      "options": [
+        "The epicentre",
+        "The hypocentre",
+        "The fault line",
+        "The seismic zone"
+      ],
+      "answerIndex": 0,
+      "fact": "The origin itself lies underground, sometimes hundreds of kilometres down, and is called the focus or hypocentre."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which physicist discovered the neutron in 1932?",
+      "options": [
+        "James Chadwick",
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "Enrico Fermi"
+      ],
+      "answerIndex": 0,
+      "fact": "Having no charge, it slips into atomic nuclei unopposed, which is what made nuclear fission possible within a decade."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which viruses that infect bacteria are being studied as an alternative to antibiotics?",
+      "options": [
+        "Bacteriophages",
+        "Retroviruses",
+        "Prions",
+        "Plasmids"
+      ],
+      "answerIndex": 0,
+      "fact": "They were widely used in the Soviet Union while the West turned to antibiotics, and Georgia still runs a phage institute founded in 1923."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which chemist's 1828 synthesis of urea undermined the belief that organic compounds needed a living force?",
+      "options": [
+        "Friedrich Wohler",
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Michael Faraday"
+      ],
+      "answerIndex": 0,
+      "fact": "He made it from inorganic chemicals, and wrote that he could now make urea without needing a kidney."
+    },
+    {
+      "category": "Science",
+      "prompt": "Whose equations unified electricity, magnetism and light in the 1860s?",
+      "options": [
+        "James Clerk Maxwell",
+        "Michael Faraday",
+        "Andre-Marie Ampere",
+        "Heinrich Hertz"
+      ],
+      "answerIndex": 0,
+      "fact": "He calculated that electromagnetic waves should travel at the speed of light, and concluded that light must be one."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which moon of Saturn sprays plumes of water ice from its south pole?",
+      "options": [
+        "Enceladus",
+        "Titan",
+        "Mimas",
+        "Iapetus"
+      ],
+      "answerIndex": 0,
+      "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which director made the Three Colours trilogy of the 1990s?",
+      "options": [
+        "Krzysztof Kieslowski",
+        "Andrzej Wajda",
+        "Roman Polanski",
+        "Michael Haneke"
+      ],
+      "answerIndex": 0,
+      "fact": "The films take their names from the French flag and loosely follow its ideals of liberty, equality and fraternity."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which silent comedian dangled from a clock face high above the street in Safety Last!?",
+      "options": [
+        "Harold Lloyd",
+        "Buster Keaton",
+        "Charlie Chaplin",
+        "Stan Laurel"
+      ],
+      "answerIndex": 0,
+      "fact": "He did it after losing a thumb and finger to a prop bomb a few years earlier, hiding the hand in a special glove."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which actress won a record four Academy Awards for acting?",
+      "options": [
+        "Katharine Hepburn",
+        "Meryl Streep",
+        "Bette Davis",
+        "Ingrid Bergman"
+      ],
+      "answerIndex": 0,
+      "fact": "She never attended a ceremony to collect any of them, appearing only once, in 1974, to present an award to a friend."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Japanese director made Rashomon and Seven Samurai?",
+      "options": [
+        "Akira Kurosawa",
+        "Yasujiro Ozu",
+        "Kenji Mizoguchi",
+        "Hayao Miyazaki"
+      ],
+      "answerIndex": 0,
+      "fact": "Seven Samurai was remade in Hollywood as the western The Magnificent Seven."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Indian director made the Apu Trilogy?",
+      "options": [
+        "Satyajit Ray",
+        "Raj Kapoor",
+        "Guru Dutt",
+        "Ritwik Ghatak"
+      ],
+      "answerIndex": 0,
+      "fact": "He received an honorary Oscar in 1992, accepting it by video from a hospital bed in Calcutta weeks before he died."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Stephen Sondheim musical follows a murderous barber on Fleet Street?",
+      "options": [
+        "Sweeney Todd",
+        "Into the Woods",
+        "Company",
+        "Assassins"
+      ],
+      "answerIndex": 0,
+      "fact": "Almost all of it is sung, with very little spoken dialogue, and Sondheim thought of it as a kind of black operetta."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which artist submitted a signed porcelain urinal titled Fountain to a 1917 exhibition?",
+      "options": [
+        "Marcel Duchamp",
+        "Man Ray",
+        "Rene Magritte",
+        "Salvador Dali"
+      ],
+      "answerIndex": 0,
+      "fact": "The original was lost, and the versions in museums are replicas he authorised decades later."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
+      "options": [
+        "Hokusai",
+        "Hiroshige",
+        "Utamaro",
+        "Kuniyoshi"
+      ],
+      "answerIndex": 0,
+      "fact": "He made it in his early seventies, and signed some of his late work as an old man mad about painting."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which architect designed the Guggenheim Museum in Bilbao?",
+      "options": [
+        "Frank Gehry",
+        "Zaha Hadid",
+        "Renzo Piano",
+        "Norman Foster"
+      ],
+      "answerIndex": 0,
+      "fact": "Its success gave rise to the term Bilbao effect, for cities hoping a single striking building could revive their economy."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Danish architect designed the Sydney Opera House?",
+      "options": [
+        "Jorn Utzon",
+        "Arne Jacobsen",
+        "Bjarke Ingels",
+        "Alvar Aalto"
+      ],
+      "answerIndex": 0,
+      "fact": "He resigned during construction in 1966 and never returned to see the finished building."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which British designer popularised the miniskirt in the 1960s?",
+      "options": [
+        "Mary Quant",
+        "Vivienne Westwood",
+        "Barbara Hulanicki",
+        "Ossie Clark"
+      ],
+      "answerIndex": 0,
+      "fact": "She said she named it after her favourite car, the Mini."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which series follows a family who run a funeral home in Los Angeles?",
+      "options": [
+        "Six Feet Under",
+        "Dead Like Me",
+        "Pushing Daisies",
+        "Big Love"
+      ],
+      "answerIndex": 0,
+      "fact": "Almost every episode opens with a death, and the finale flashes forward to show how each main character dies."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Danish political drama follows the country's first female prime minister?",
+      "options": [
+        "Borgen",
+        "The Killing",
+        "The Bridge",
+        "Ragnarok"
+      ],
+      "answerIndex": 0,
+      "fact": "Its fictional prime minister took office on screen a year before Denmark elected its first real female leader."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Nintendo designer created both Super Mario and The Legend of Zelda?",
+      "options": [
+        "Shigeru Miyamoto",
+        "Satoru Iwata",
+        "Hideo Kojima",
+        "Gunpei Yokoi"
+      ],
+      "answerIndex": 0,
+      "fact": "He has said Zelda grew out of his childhood exploring the caves and fields around his home near Kyoto."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which is the best-selling home games console of all time?",
+      "options": [
+        "The PlayStation 2",
+        "The Nintendo DS",
+        "The Game Boy",
+        "The Wii"
+      ],
+      "answerIndex": 0,
+      "fact": "Sony made it for thirteen years, finally stopping in 2013 after selling more than 155 million units."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which video game company began in 1889 as a maker of playing cards?",
+      "options": [
+        "Nintendo",
+        "Sega",
+        "Konami",
+        "Bandai"
+      ],
+      "answerIndex": 0,
+      "fact": "Its early hanafuda cards were so successful with gambling parlours that the company kept making them long after the consoles arrived."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which cartoonist drew every Peanuts strip for nearly fifty years?",
+      "options": [
+        "Charles Schulz",
+        "Bill Watterson",
+        "Jim Davis",
+        "Garry Trudeau"
+      ],
+      "answerIndex": 0,
+      "fact": "His final original strip ran the day after he died, in February 2000."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Belgian cartoonist created Tintin?",
+      "options": [
+        "Herge",
+        "Peyo",
+        "Morris",
+        "Franquin"
+      ],
+      "answerIndex": 0,
+      "fact": "The pen name is a French rendering of his initials reversed, R.G., for Georges Remi."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which comic follows a small Gaulish village holding out against Roman occupation?",
+      "options": [
+        "Asterix",
+        "Lucky Luke",
+        "The Smurfs",
+        "Spirou"
+      ],
+      "answerIndex": 0,
+      "fact": "Launched in 1959, it has been translated into more than a hundred languages and dialects, including Latin."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which superhero debuted in 1962 in the last issue of a cancelled anthology comic?",
+      "options": [
+        "Spider-Man",
+        "The Hulk",
+        "Iron Man",
+        "Thor"
+      ],
+      "answerIndex": 0,
+      "fact": "The publisher doubted a teenage hero with everyday problems would sell, so he was slipped into a title that was ending anyway."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which composer's ballet The Rite of Spring caused uproar at its 1913 Paris premiere?",
+      "options": [
+        "Igor Stravinsky",
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Sergei Prokofiev"
+      ],
+      "answerIndex": 0,
+      "fact": "Jeering reportedly began within minutes, though later accounts of a full riot were probably exaggerated."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Italian city is the home of the Margherita pizza?",
+      "options": [
+        "Naples",
+        "Rome",
+        "Milan",
+        "Bologna"
+      ],
+      "answerIndex": 0,
+      "fact": "Legend says it was named in 1889 for Queen Margherita, its tomato, mozzarella and basil matching the Italian flag."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which French luxury house began as a maker of trunks for travellers?",
+      "options": [
+        "Louis Vuitton",
+        "Hermes",
+        "Chanel",
+        "Christian Dior"
+      ],
+      "answerIndex": 0,
+      "fact": "Its founder had worked as a trunk packer for Empress Eugenie, and introduced the flat-topped trunk so luggage could be stacked."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which French electronic duo performed in robot helmets?",
+      "options": [
+        "Daft Punk",
+        "Justice",
+        "Air",
+        "Cassius"
+      ],
+      "answerIndex": 0,
+      "fact": "They announced their split in 2021 with a video in which one of the two robots self-destructs."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which 1952 musical features Gene Kelly dancing through a downpour?",
+      "options": [
+        "Singin' in the Rain",
+        "An American in Paris",
+        "On the Town",
+        "Brigadoon"
+      ],
+      "answerIndex": 0,
+      "fact": "It is set during Hollywood's chaotic switch to sound, which supplies most of the film's jokes."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which actor starred in Rebel Without a Cause but died before its release?",
+      "options": [
+        "James Dean",
+        "Montgomery Clift",
+        "Marlon Brando",
+        "Paul Newman"
+      ],
+      "answerIndex": 0,
+      "fact": "He made only three major films, and two of them came out after his death in a car crash at 24."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which photographer took the 1985 National Geographic cover photo known as Afghan Girl?",
+      "options": [
+        "Steve McCurry",
+        "Annie Leibovitz",
+        "Robert Capa",
+        "Dorothea Lange"
+      ],
+      "answerIndex": 0,
+      "fact": "The girl, Sharbat Gula, was identified only in 2002, when the photographer tracked her down again."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which artist made the Angel of the North sculpture near Gateshead?",
+      "options": [
+        "Antony Gormley",
+        "Anish Kapoor",
+        "Henry Moore",
+        "Barbara Hepworth"
+      ],
+      "answerIndex": 0,
+      "fact": "It stands 20 metres tall with a 54-metre wingspan, and was engineered to withstand winds of over 160 kilometres per hour."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which sculptor made Cloud Gate, the mirrored sculpture in Chicago nicknamed the Bean?",
+      "options": [
+        "Anish Kapoor",
+        "Jeff Koons",
+        "Richard Serra",
+        "Claes Oldenburg"
+      ],
+      "answerIndex": 0,
+      "fact": "Its 168 stainless steel plates were welded and polished so smoothly that no seams are visible."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which singer fronted the band Blondie?",
+      "options": [
+        "Debbie Harry",
+        "Chrissie Hynde",
+        "Patti Smith",
+        "Siouxsie Sioux"
+      ],
+      "answerIndex": 0,
+      "fact": "The band's name came from the catcalls she used to get from passing truck drivers."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Whose peel-off banana print appeared on the cover of The Velvet Underground and Nico?",
+      "options": [
+        "Andy Warhol",
+        "Roy Lichtenstein",
+        "Keith Haring",
+        "Peter Blake"
+      ],
+      "answerIndex": 0,
+      "fact": "Early copies invited listeners to peel slowly and see, with a sticker that lifted off to reveal a pink banana underneath."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which actor is widely known as the King of Bollywood?",
+      "options": [
+        "Shah Rukh Khan",
+        "Amitabh Bachchan",
+        "Salman Khan",
+        "Aamir Khan"
+      ],
+      "answerIndex": 0,
+      "fact": "Fans gather outside his Mumbai home, Mannat, every year on his birthday, hoping he will wave from the balcony."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Colombian singer co-headlined the 2020 Super Bowl halftime show with Jennifer Lopez?",
+      "options": [
+        "Shakira",
+        "Karol G",
+        "Selena Gomez",
+        "Gloria Estefan"
+      ],
+      "answerIndex": 0,
+      "fact": "Her tongue trill during the show became a meme, and was widely explained as a zaghrouta, a traditional Arab expression of joy and a nod to her Lebanese roots."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Who directed and narrated the 1938 radio broadcast of The War of the Worlds?",
+      "options": [
+        "Orson Welles",
+        "H. G. Wells",
+        "Alfred Hitchcock",
+        "Rod Serling"
+      ],
+      "answerIndex": 0,
+      "fact": "Reports of nationwide panic were largely exaggerated by newspapers that were keen to discredit radio as a rival."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Russian poet was killed in a duel in 1837?",
+      "options": [
+        "Alexander Pushkin",
+        "Mikhail Lermontov",
+        "Sergei Yesenin",
+        "Vladimir Mayakovsky"
+      ],
+      "answerIndex": 0,
+      "fact": "Lermontov wrote a furious poem blaming high society for the death, and was himself killed in a duel four years later."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Greek comic playwright wrote Lysistrata?",
+      "options": [
+        "Aristophanes",
+        "Menander",
+        "Sophocles",
+        "Euripides"
+      ],
+      "answerIndex": 0,
+      "fact": "Its women end a war by refusing their husbands until the men agree to make peace."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Roman poet wrote the Metamorphoses?",
+      "options": [
+        "Ovid",
+        "Virgil",
+        "Horace",
+        "Catullus"
+      ],
+      "answerIndex": 0,
+      "fact": "Augustus exiled him to the Black Sea coast, for reasons he described only as a poem and a mistake."
+    },
+    {
+      "category": "Literature",
+      "prompt": "In Dante's Inferno, which poet guides Dante through Hell?",
+      "options": [
+        "Virgil",
+        "Homer",
+        "Ovid",
+        "Petrarch"
+      ],
+      "answerIndex": 0,
+      "fact": "As a pagan he cannot enter Paradise, so Beatrice takes over as his guide through Heaven."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which knight of the Round Table faces the Green Knight in the medieval poem?",
+      "options": [
+        "Sir Gawain",
+        "Sir Lancelot",
+        "Sir Galahad",
+        "Sir Percival"
+      ],
+      "answerIndex": 0,
+      "fact": "He agrees to receive a return blow a year later, and the poem's author remains unknown."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Shakespeare play opens with the line Now is the winter of our discontent?",
+      "options": [
+        "Richard III",
+        "Henry V",
+        "King Lear",
+        "Richard II"
+      ],
+      "answerIndex": 0,
+      "fact": "The line goes on to call it made glorious summer by this sun of York, a pun on the badge of Edward IV."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Shakespeare play contains the stage direction Exit, pursued by a bear?",
+      "options": [
+        "The Winter's Tale",
+        "The Tempest",
+        "Cymbeline",
+        "Pericles"
+      ],
+      "answerIndex": 0,
+      "fact": "Whether the first bear was an actor in costume or a real animal from a nearby bear-baiting pit is still argued over."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which character delivers the All the world's a stage speech in As You Like It?",
+      "options": [
+        "Jaques",
+        "Touchstone",
+        "Orlando",
+        "Rosalind"
+      ],
+      "answerIndex": 0,
+      "fact": "The speech divides a human life into seven ages, from the infant to second childishness."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Shakespeare heroine disguises herself as a young man called Cesario?",
+      "options": [
+        "Viola",
+        "Rosalind",
+        "Portia",
+        "Imogen"
+      ],
+      "answerIndex": 0,
+      "fact": "She is shipwrecked in Illyria in Twelfth Night, and her twin brother's arrival untangles the confusion."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Beat poet wrote Howl?",
+      "options": [
+        "Allen Ginsberg",
+        "Jack Kerouac",
+        "Lawrence Ferlinghetti",
+        "Gregory Corso"
+      ],
+      "answerIndex": 0,
+      "fact": "Its publisher was put on trial for obscenity in 1957, and the judge ruled the poem had redeeming social importance."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Jack Kerouac novel follows Sal Paradise across America?",
+      "options": [
+        "On the Road",
+        "The Dharma Bums",
+        "Big Sur",
+        "Desolation Angels"
+      ],
+      "answerIndex": 0,
+      "fact": "He typed one draft on a single scroll of taped-together paper some 36 metres long."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Ralph Ellison novel has a narrator who is never named?",
+      "options": [
+        "Invisible Man",
+        "Native Son",
+        "Go Tell It on the Mountain",
+        "Their Eyes Were Watching God"
+      ],
+      "answerIndex": 0,
+      "fact": "It won the National Book Award in 1953, and Ellison spent the rest of his life failing to finish a second novel."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which James Baldwin novel draws on his Harlem boyhood as a preacher's stepson?",
+      "options": [
+        "Go Tell It on the Mountain",
+        "Giovanni's Room",
+        "Another Country",
+        "If Beale Street Could Talk"
+      ],
+      "answerIndex": 0,
+      "fact": "Baldwin preached in a Pentecostal church as a teenager, and later said he left the pulpit to write."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Cormac McCarthy novel follows a father and son across a ruined America?",
+      "options": [
+        "The Road",
+        "Blood Meridian",
+        "No Country for Old Men",
+        "All the Pretty Horses"
+      ],
+      "answerIndex": 0,
+      "fact": "It won the Pulitzer Prize for Fiction, and McCarthy dedicated it to his young son."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Ursula K. Le Guin novel is set on a planet whose people have no fixed sex?",
+      "options": [
+        "The Left Hand of Darkness",
+        "The Dispossessed",
+        "A Wizard of Earthsea",
+        "The Lathe of Heaven"
+      ],
+      "answerIndex": 0,
+      "fact": "It won both the Hugo and the Nebula awards, the two leading prizes in science fiction."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Octavia Butler novel pulls a modern woman back to a Maryland plantation?",
+      "options": [
+        "Kindred",
+        "Parable of the Sower",
+        "Dawn",
+        "Wild Seed"
+      ],
+      "answerIndex": 0,
+      "fact": "Butler said she wrote it partly to answer young activists who dismissed earlier generations as too accepting."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Wilkie Collins novel is often called the first full-length English detective novel?",
+      "options": [
+        "The Moonstone",
+        "The Woman in White",
+        "Bleak House",
+        "The Mystery of Edwin Drood"
+      ],
+      "answerIndex": 0,
+      "fact": "T. S. Eliot called it the first, the longest and the best of modern English detective novels."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Thomas Hardy novel opens with a drunken man selling his wife at a country fair?",
+      "options": [
+        "The Mayor of Casterbridge",
+        "Far from the Madding Crowd",
+        "Jude the Obscure",
+        "The Return of the Native"
+      ],
+      "answerIndex": 0,
+      "fact": "Wife sales were a real if rare custom in rural England, and Hardy drew on newspaper reports of them."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Bronte sister wrote The Tenant of Wildfell Hall?",
+      "options": [
+        "Anne",
+        "Charlotte",
+        "Emily",
+        "Branwell"
+      ],
+      "answerIndex": 0,
+      "fact": "Its heroine locks her bedroom door against her drunken husband, and after Anne's death Charlotte prevented it being reprinted."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Italo Calvino novel addresses the reader as you and keeps starting new stories?",
+      "options": [
+        "If on a Winter's Night a Traveller",
+        "Invisible Cities",
+        "The Baron in the Trees",
+        "Cosmicomics"
+      ],
+      "answerIndex": 0,
+      "fact": "Its chapters alternate between the reader's own story and the openings of ten different novels, none of which is ever finished."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Borges story imagines an endless archive of hexagonal rooms holding every possible book?",
+      "options": [
+        "The Library of Babel",
+        "The Aleph",
+        "Funes the Memorious",
+        "The Garden of Forking Paths"
+      ],
+      "answerIndex": 0,
+      "fact": "Borges became director of Argentina's National Library just as he lost his sight, which he called God's irony."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Sudanese author wrote Season of Migration to the North?",
+      "options": [
+        "Tayeb Salih",
+        "Naguib Mahfouz",
+        "Nawal El Saadawi",
+        "Ngugi wa Thiong'o"
+      ],
+      "answerIndex": 0,
+      "fact": "In 2001 a panel of Arab writers and critics named it the most important Arabic novel of the twentieth century."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Egyptian writer won the Nobel Prize in Literature in 1988?",
+      "options": [
+        "Naguib Mahfouz",
+        "Taha Hussein",
+        "Tawfiq al-Hakim",
+        "Alaa Al Aswany"
+      ],
+      "answerIndex": 0,
+      "fact": "He survived being stabbed in the neck in 1994, and wrote far less afterwards because his writing hand was weakened."
+    },
+    {
+      "category": "Literature",
+      "prompt": "What is a roman a clef?",
+      "options": [
+        "A novel about real people disguised under invented names",
+        "A novel told entirely in letters",
+        "A novel that ends where it began",
+        "A novel left deliberately unfinished"
+      ],
+      "answerIndex": 0,
+      "fact": "The French means novel with a key, the key being the list of real identities that readers try to match."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Swedish author created Pippi Longstocking?",
+      "options": [
+        "Astrid Lindgren",
+        "Tove Jansson",
+        "Selma Lagerlof",
+        "Hans Christian Andersen"
+      ],
+      "answerIndex": 0,
+      "fact": "She began the stories for her daughter, who was ill in bed and asked for a tale about a girl called Pippi."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Roald Dahl book features a dream-catching giant?",
+      "options": [
+        "The BFG",
+        "James and the Giant Peach",
+        "The Twits",
+        "Danny, the Champion of the World"
+      ],
+      "answerIndex": 0,
+      "fact": "The giant speaks a jumbled language Dahl called gobblefunk, and some of its words are now in the Oxford English Dictionary."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Narnia book was the first to be published?",
+      "options": [
+        "The Lion, the Witch and the Wardrobe",
+        "The Magician's Nephew",
+        "Prince Caspian",
+        "The Horse and His Boy"
+      ],
+      "answerIndex": 0,
+      "fact": "Later editions renumbered the series in story order, so it is now often labelled book two."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Gabriel Garcia Marquez novella reconstructs a killing the whole town knew was coming?",
+      "options": [
+        "Chronicle of a Death Foretold",
+        "Love in the Time of Cholera",
+        "No One Writes to the Colonel",
+        "The Autumn of the Patriarch"
+      ],
+      "answerIndex": 0,
+      "fact": "It is based on a real murder in 1951 in the Colombian town where his family was living."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Nikolai Gogol novel follows a con man buying up the names of deceased serfs?",
+      "options": [
+        "Dead Souls",
+        "The Overcoat",
+        "Taras Bulba",
+        "The Government Inspector"
+      ],
+      "answerIndex": 0,
+      "fact": "Gogol burned most of the manuscript of its second part shortly before his death in 1852."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Gunter Grass novel follows Oskar Matzerath, who decides to stop growing at the age of three?",
+      "options": [
+        "The Tin Drum",
+        "Cat and Mouse",
+        "Dog Years",
+        "Crabwalk"
+      ],
+      "answerIndex": 0,
+      "fact": "Grass won the Nobel Prize in 1999, and the film adaptation shared the Palme d'Or in 1979."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which American crime-writing award takes the form of a small bust of Poe?",
+      "options": [
+        "The Edgar Award",
+        "The Gold Dagger",
+        "The Agatha Award",
+        "The Hugo Award"
+      ],
+      "answerIndex": 0,
+      "fact": "The Mystery Writers of America have presented it every year since 1946."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which genre term for Victorian-flavoured retro-futuristic fantasy was coined as a joke in 1987?",
+      "options": [
+        "Steampunk",
+        "Cyberpunk",
+        "Dieselpunk",
+        "Gaslamp"
+      ],
+      "answerIndex": 0,
+      "fact": "The writer K. W. Jeter suggested it in a letter to a science fiction magazine, as a tongue-in-cheek label for himself and two friends."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Persian epic by Ferdowsi recounts the history of Iran's kings?",
+      "options": [
+        "The Shahnameh",
+        "The Rubaiyat",
+        "The Masnavi",
+        "The Conference of the Birds"
+      ],
+      "answerIndex": 0,
+      "fact": "It runs to around 50,000 couplets, and Ferdowsi spent some thirty years writing it."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which West African epic tells of the founder of the Mali Empire?",
+      "options": [
+        "The Epic of Sundiata",
+        "The Mwindo Epic",
+        "The Kebra Nagast",
+        "The Ozidi Saga"
+      ],
+      "answerIndex": 0,
+      "fact": "It has been handed down for centuries by griots, hereditary oral historians who still perform it."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which language did Brendan Eich create in about ten days in 1995?",
+      "options": [
+        "JavaScript",
+        "Python",
+        "Ruby",
+        "PHP"
+      ],
+      "answerIndex": 0,
+      "fact": "It was first called Mocha, and renamed to borrow Java's popularity despite having little in common with it."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which programming language did Apple introduce in 2014 as a successor to Objective-C?",
+      "options": [
+        "Swift",
+        "Kotlin",
+        "Rust",
+        "Go"
+      ],
+      "answerIndex": 0,
+      "fact": "It was made open source the following year, and now runs on Linux and Windows as well as Apple's own platforms."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which question-and-answer site for programmers launched in 2008?",
+      "options": [
+        "Stack Overflow",
+        "GitHub",
+        "Quora",
+        "Experts Exchange"
+      ],
+      "answerIndex": 0,
+      "fact": "Its founders built it partly in reaction to a rival that hid its answers behind a paywall."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What was Google's search engine called in its early days at Stanford?",
+      "options": [
+        "BackRub",
+        "AltaVista",
+        "Archie",
+        "Jeeves"
+      ],
+      "answerIndex": 0,
+      "fact": "It ranked pages by how many other pages linked to them, treating each link as a vote."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which 1994 web browser dominated the early web before losing the browser wars to Internet Explorer?",
+      "options": [
+        "Netscape Navigator",
+        "Mosaic",
+        "Opera",
+        "Lynx"
+      ],
+      "answerIndex": 0,
+      "fact": "Its code was released as open source in 1998, and the project eventually produced Mozilla Firefox."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What is a CAPTCHA designed to tell apart?",
+      "options": [
+        "Humans and computers",
+        "Spam and genuine email",
+        "Safe and malicious links",
+        "Old and new passwords"
+      ],
+      "answerIndex": 0,
+      "fact": "The name stands for Completely Automated Public Turing test to tell Computers and Humans Apart."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which pioneering programmer popularised the story of a moth found in the Harvard Mark II, the first actual bug?",
+      "options": [
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Margaret Hamilton",
+        "Katherine Johnson"
+      ],
+      "answerIndex": 0,
+      "fact": "The moth was taped into the machine's logbook in 1947, and the page is now held by the Smithsonian."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which character encoding, from 1963, uses seven bits to represent 128 characters?",
+      "options": [
+        "ASCII",
+        "Unicode",
+        "EBCDIC",
+        "UTF-16"
+      ],
+      "answerIndex": 0,
+      "fact": "The delete character is all ones, because on punched paper tape punching every hole was the way to erase a mistake."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which image format, introduced by CompuServe in 1987, is used for short looping animations?",
+      "options": [
+        "GIF",
+        "PNG",
+        "TIFF",
+        "BMP"
+      ],
+      "answerIndex": 0,
+      "fact": "Its creator insisted it is pronounced with a soft g, like the peanut butter brand Jif."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What does the S in HTTPS stand for?",
+      "options": [
+        "Secure",
+        "Server",
+        "Session",
+        "Standard"
+      ],
+      "answerIndex": 0,
+      "fact": "The padlock means the connection is encrypted, not that the site at the other end can be trusted."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which free software project did Richard Stallman announce in 1983?",
+      "options": [
+        "GNU",
+        "Linux",
+        "Apache",
+        "FreeBSD"
+      ],
+      "answerIndex": 0,
+      "fact": "Its name is a recursive acronym, standing for GNU's Not Unix."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which Canadian company made the BlackBerry?",
+      "options": [
+        "Research In Motion",
+        "Nortel",
+        "Palm",
+        "Nokia"
+      ],
+      "answerIndex": 0,
+      "fact": "Its devices were so habit-forming that users called them CrackBerries, and President Obama fought to keep his after taking office."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which Finnish company was the world's largest mobile phone maker for more than a decade?",
+      "options": [
+        "Nokia",
+        "Ericsson",
+        "Siemens",
+        "Alcatel"
+      ],
+      "answerIndex": 0,
+      "fact": "It began in 1865 as a paper mill, and made rubber boots and cables long before it made phones."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which programming style treats computation as evaluating mathematical functions without changing state?",
+      "options": [
+        "Functional programming",
+        "Object-oriented programming",
+        "Procedural programming",
+        "Event-driven programming"
+      ],
+      "answerIndex": 0,
+      "fact": "Lisp, created in 1958, was an early example, and its ideas now appear in most mainstream languages."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What is the Unix term for a background process such as a web server?",
+      "options": [
+        "A daemon",
+        "A kernel",
+        "A shell",
+        "A socket"
+      ],
+      "answerIndex": 0,
+      "fact": "The name was borrowed from Maxwell's demon, a thought experiment about an unseen helper quietly sorting molecules."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which simple sorting algorithm repeatedly swaps neighbouring items that are out of order?",
+      "options": [
+        "Bubble sort",
+        "Quicksort",
+        "Merge sort",
+        "Heap sort"
+      ],
+      "answerIndex": 0,
+      "fact": "It is easy to explain but very slow on large lists, and is mostly taught as an example of what not to use."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which home computer, sold under a BBC brand from 1981, reached most British schools?",
+      "options": [
+        "The BBC Micro",
+        "The ZX Spectrum",
+        "The Commodore 64",
+        "The Amstrad CPC"
+      ],
+      "answerIndex": 0,
+      "fact": "Acorn, the company that built it, went on to design the ARM processor now found inside almost every smartphone."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which public-key encryption system, published in 1977, is named after its three inventors?",
+      "options": [
+        "RSA",
+        "AES",
+        "DES",
+        "SHA"
+      ],
+      "answerIndex": 0,
+      "fact": "The letters stand for Rivest, Shamir and Adleman, though a British government codebreaker had found an equivalent method years earlier in secret."
+    },
+    {
+      "category": "Technology",
+      "prompt": "In programming, what is rubber duck debugging?",
+      "options": [
+        "Explaining code line by line to an object",
+        "Testing code on the oldest hardware available",
+        "Deleting code until the bug disappears",
+        "Asking a colleague to guess the bug"
+      ],
+      "answerIndex": 0,
+      "fact": "The name comes from the 1999 book The Pragmatic Programmer, in which a developer explains code to a rubber duck."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which 1962 video game was written at MIT for the PDP-1 computer?",
+      "options": [
+        "Spacewar!",
+        "Pong",
+        "Tennis for Two",
+        "Computer Space"
+      ],
+      "answerIndex": 0,
+      "fact": "Its authors never patented it, and copies spread to almost every research computer of the era."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which file format, created by Adobe in 1993, is designed to look the same on any device?",
+      "options": [
+        "PDF",
+        "DOCX",
+        "RTF",
+        "ODT"
+      ],
+      "answerIndex": 0,
+      "fact": "It became an open international standard in 2008, and anyone may now implement it without paying royalties."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which small chip keeps a PC's clock and firmware settings alive using a coin battery?",
+      "options": [
+        "The CMOS",
+        "The GPU",
+        "The northbridge",
+        "The cache"
+      ],
+      "answerIndex": 0,
+      "fact": "When that battery dies, the computer forgets the date and time every time it is switched off."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which short-range wireless technology lets a phone pay at a card reader?",
+      "options": [
+        "NFC",
+        "Wi-Fi",
+        "Zigbee",
+        "Infrared"
+      ],
+      "answerIndex": 0,
+      "fact": "It works only within a few centimetres, which is part of what makes it hard to eavesdrop on."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What is the term for malicious software that secretly records every key a user presses?",
+      "options": [
+        "A keylogger",
+        "A rootkit",
+        "A worm",
+        "Adware"
+      ],
+      "answerIndex": 0,
+      "fact": "Hardware versions exist too: small plugs that sit unnoticed between a keyboard cable and the computer."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which film director made Apple's famous 1984 Super Bowl advert?",
+      "options": [
+        "Ridley Scott",
+        "Steven Spielberg",
+        "David Fincher",
+        "Stanley Kubrick"
+      ],
+      "answerIndex": 0,
+      "fact": "Apple's board reportedly disliked it and asked for the airtime to be sold, but the agency said it could only offload part of the slot."
+    }
+  ]
+}
