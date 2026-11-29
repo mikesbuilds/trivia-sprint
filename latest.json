@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which early Mesoamerican culture carved colossal stone heads from basalt?",
+      "prompt": "The Kalmar Union of 1397 joined Denmark, Sweden and which other kingdom under one monarch?",
       "options": [
-        "The Mixtec",
-        "The Olmec",
-        "The Toltec",
-        "The Zapotec"
+        "Poland",
+        "Lithuania",
+        "Norway",
+        "Scotland"
       ],
-      "answerIndex": 1,
-      "fact": "The basalt was hauled dozens of miles from volcanic highlands with no wheels and no draught animals."
+      "answerIndex": 2,
+      "fact": "It was assembled by Margaret I, who ruled all three kingdoms in practice while her young great-nephew Eric wore the crown."
     },
     {
       "category": "Science",
-      "prompt": "Which quantity always increases in an isolated system, according to the second law of thermodynamics?",
+      "prompt": "What name is given to the supercontinent that joined nearly all of Earth's land about 300 million years ago?",
       "options": [
-        "Enthalpy",
-        "Free energy",
-        "Entropy",
-        "Momentum"
+        "Rodinia",
+        "Laurasia",
+        "Gondwana",
+        "Pangaea"
       ],
-      "answerIndex": 2,
-      "fact": "It is the reason a broken cup never reassembles: the laws of motion allow it, but the number of disordered arrangements overwhelms the ordered ones."
+      "answerIndex": 3,
+      "fact": "Matching rock formations and fossils on facing Atlantic coastlines were the first clues, decades before anyone could explain what moved them."
     },
     {
       "category": "Sports",
-      "prompt": "Which footballer scored both the Hand of God and the Goal of the Century in the same 1986 match?",
+      "prompt": "Which club won the Premier League in 2016 having begun the season at 5000 to 1?",
       "options": [
-        "Pele",
-        "Zico",
-        "Diego Maradona",
-        "Michel Platini"
+        "Southampton",
+        "Leicester City",
+        "Blackburn Rovers",
+        "Everton"
       ],
-      "answerIndex": 2,
-      "fact": "The two goals came four minutes apart in the same quarter-final, one an undetected handball and the other a run past five defenders."
+      "answerIndex": 1,
+      "fact": "They had only narrowly escaped relegation the season before, and bookmakers rated them less likely to win than the Loch Ness monster was to be found."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which manga and anime series is set in a walled city besieged by giant humanoids?",
+      "prompt": "Which video game is the best-selling of all time, with over 300 million copies sold?",
       "options": [
-        "Naruto",
-        "Death Note",
-        "One Piece",
-        "Attack on Titan"
+        "Tetris",
+        "Wii Sports",
+        "Minecraft",
+        "Grand Theft Auto V"
       ],
-      "answerIndex": 3,
-      "fact": "Its author drew the first chapter after a customer at the internet cafe where he worked cornered him, and he could not get away."
+      "answerIndex": 2,
+      "fact": "It was bought by Microsoft for 2.5 billion dollars from a studio that had fewer than fifty employees at the time."
     },
     {
       "category": "Geography",
-      "prompt": "Which territory's capital is Iqaluit?",
+      "prompt": "Which Australian state has Brisbane as its capital?",
       "options": [
-        "Nunavut",
-        "Northwest Territories",
-        "Yukon",
-        "Labrador"
+        "Queensland",
+        "Western Australia",
+        "South Australia",
+        "Victoria"
       ],
       "answerIndex": 0,
-      "fact": "It was carved out of the Northwest Territories in 1999, and no road connects its capital to the rest of the country."
+      "fact": "It does not observe daylight saving time, having rejected it in a referendum in 1992."
     },
     {
       "category": "Literature",
-      "prompt": "Which crime novel introduced the hacker Lisbeth Salander?",
+      "prompt": "Which novel is set around a Barcelona library called the Cemetery of Forgotten Books?",
       "options": [
-        "The Girl with the Dragon Tattoo",
-        "Snowman",
-        "The Redbreast",
-        "Faceless Killers"
+        "Captains of the Sands",
+        "The Shadow of the Wind",
+        "Soldiers of Salamis",
+        "The Time of the Doves"
       ],
-      "answerIndex": 0,
-      "fact": "Its author delivered three manuscripts and died of a heart attack before the first was published, never seeing a single copy sell."
+      "answerIndex": 1,
+      "fact": "It has sold more than 15 million copies, making its author the most widely read Spanish novelist after Cervantes."
     },
     {
       "category": "Technology",
-      "prompt": "Which markup language structures the content of web pages?",
+      "prompt": "What does an operating system's kernel primarily manage?",
       "options": [
-        "SQL",
-        "HTML",
-        "JSON",
-        "YAML"
+        "Web browsing",
+        "Window decoration",
+        "Font rendering",
+        "Hardware resources"
       ],
-      "answerIndex": 1,
-      "fact": "Browsers are deliberately forgiving of malformed markup, which is why broken pages usually still render something."
+      "answerIndex": 3,
+      "fact": "It runs in a privileged mode with direct hardware access, which is why a fault there can take down the whole machine."
     }
   ]
 }
