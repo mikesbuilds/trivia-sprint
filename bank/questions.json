@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which term describes unsolicited bulk electronic messages?",
-      "options": [
-        "Spam",
-        "Phishing",
-        "Spoofing",
-        "Sniffing"
-      ],
-      "answerIndex": 0,
-      "fact": "The name comes from a Monty Python sketch in which the word is repeated until it drowns out all conversation.",
-      "source": "curated"
-    },
-    {
-      "category": "Technology",
       "prompt": "Which type of machine learning trains a model on labelled examples?",
       "options": [
         "Supervised learning",
@@ -181,19 +168,6 @@
       "answerIndex": 0,
       "fact": "The same demonstration introduced hypertext, video conferencing and collaborative editing in one ninety-minute session.",
       "source": "curated"
-    },
-    {
-      "category": "History",
-      "prompt": "Which trading company is generally credited with issuing the world's first publicly traded shares?",
-      "options": [
-        "The Royal African Company",
-        "The Hudson's Bay Company",
-        "The Muscovy Company",
-        "The Dutch East India Company"
-      ],
-      "answerIndex": 3,
-      "fact": "It also sold bonds to the general public, and Amsterdam's exchange grew up around people reselling both second-hand.",
-      "source": "sepoct2026-refresh"
     },
     {
       "category": "History",
@@ -427,19 +401,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which layer of the Earth lies directly beneath the crust?",
-      "options": [
-        "The inner core",
-        "The lithosphere",
-        "The mantle",
-        "The outer core"
-      ],
-      "answerIndex": 2,
-      "fact": "It is solid rock, but over geological timescales it flows slowly enough to drag the plates above it.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -769,19 +730,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which basketball player scored 100 points in a single NBA game in 1962?",
-      "options": [
-        "Elgin Baylor",
-        "Wilt Chamberlain",
-        "Bill Russell",
-        "Oscar Robertson"
-      ],
-      "answerIndex": 1,
-      "fact": "No footage of the game survives and only 4,124 people attended, so the record exists almost entirely through newspaper accounts.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which player broke Babe Ruth's career home run record in 1974?",
       "options": [
         "Willie Mays",
@@ -1038,19 +986,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which studio developed the video game series about the monster hunter Geralt of Rivia?",
-      "options": [
-        "FromSoftware",
-        "CD Projekt Red",
-        "Bethesda",
-        "BioWare"
-      ],
-      "answerIndex": 1,
-      "fact": "The studio began as a company importing and translating foreign games for the Polish market, because piracy made selling them any other way impossible.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1380,19 +1315,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which US state has Frankfort as its capital?",
-      "options": [
-        "Tennessee",
-        "Missouri",
-        "Indiana",
-        "Kentucky"
-      ],
-      "answerIndex": 3,
-      "fact": "It is one of the smallest state capitals by population, and was chosen as a compromise between Louisville and Lexington.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which strait separates the northern tip of Australia from Papua New Guinea?",
       "options": [
         "Torres Strait",
@@ -1636,19 +1558,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which eleventh-century Japanese work is often called the world's first novel?",
-      "options": [
-        "The Tale of Genji",
-        "Essays in Idleness",
-        "The Tale of the Heike",
-        "The Pillow Book"
-      ],
-      "answerIndex": 0,
-      "fact": "It was written by a lady of the imperial court, in a script then considered women's writing because men wrote in Chinese.",
       "source": "sepoct2026-refresh"
     },
     {

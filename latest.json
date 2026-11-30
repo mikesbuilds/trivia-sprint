@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "The Kalmar Union of 1397 joined Denmark, Sweden and which other kingdom under one monarch?",
+      "prompt": "Which trading company is generally credited with issuing the world's first publicly traded shares?",
       "options": [
-        "Poland",
-        "Lithuania",
-        "Norway",
-        "Scotland"
+        "The Hudson's Bay Company",
+        "The Muscovy Company",
+        "The Dutch East India Company",
+        "The Royal African Company"
       ],
       "answerIndex": 2,
-      "fact": "It was assembled by Margaret I, who ruled all three kingdoms in practice while her young great-nephew Eric wore the crown."
+      "fact": "It also sold bonds to the general public, and Amsterdam's exchange grew up around people reselling both second-hand."
     },
     {
       "category": "Science",
-      "prompt": "What name is given to the supercontinent that joined nearly all of Earth's land about 300 million years ago?",
+      "prompt": "Which layer of the Earth lies directly beneath the crust?",
       "options": [
-        "Rodinia",
-        "Laurasia",
-        "Gondwana",
-        "Pangaea"
+        "The mantle",
+        "The inner core",
+        "The lithosphere",
+        "The outer core"
       ],
-      "answerIndex": 3,
-      "fact": "Matching rock formations and fossils on facing Atlantic coastlines were the first clues, decades before anyone could explain what moved them."
+      "answerIndex": 0,
+      "fact": "It is solid rock, but over geological timescales it flows slowly enough to drag the plates above it."
     },
     {
       "category": "Sports",
-      "prompt": "Which club won the Premier League in 2016 having begun the season at 5000 to 1?",
+      "prompt": "Which basketball player scored 100 points in a single NBA game in 1962?",
       "options": [
-        "Southampton",
-        "Leicester City",
-        "Blackburn Rovers",
-        "Everton"
+        "Oscar Robertson",
+        "Bill Russell",
+        "Wilt Chamberlain",
+        "Elgin Baylor"
       ],
-      "answerIndex": 1,
-      "fact": "They had only narrowly escaped relegation the season before, and bookmakers rated them less likely to win than the Loch Ness monster was to be found."
+      "answerIndex": 2,
+      "fact": "No footage of the game survives and only 4,124 people attended, so the record exists almost entirely through newspaper accounts."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which video game is the best-selling of all time, with over 300 million copies sold?",
+      "prompt": "Which studio developed the video game series about the monster hunter Geralt of Rivia?",
       "options": [
-        "Tetris",
-        "Wii Sports",
-        "Minecraft",
-        "Grand Theft Auto V"
+        "FromSoftware",
+        "BioWare",
+        "Bethesda",
+        "CD Projekt Red"
       ],
-      "answerIndex": 2,
-      "fact": "It was bought by Microsoft for 2.5 billion dollars from a studio that had fewer than fifty employees at the time."
+      "answerIndex": 3,
+      "fact": "The studio began as a company importing and translating foreign games for the Polish market, because piracy made selling them any other way impossible."
     },
     {
       "category": "Geography",
-      "prompt": "Which Australian state has Brisbane as its capital?",
+      "prompt": "Which US state has Frankfort as its capital?",
       "options": [
-        "Queensland",
-        "Western Australia",
-        "South Australia",
-        "Victoria"
+        "Indiana",
+        "Kentucky",
+        "Missouri",
+        "Tennessee"
       ],
-      "answerIndex": 0,
-      "fact": "It does not observe daylight saving time, having rejected it in a referendum in 1992."
+      "answerIndex": 1,
+      "fact": "It is one of the smallest state capitals by population, and was chosen as a compromise between Louisville and Lexington."
     },
     {
       "category": "Literature",
-      "prompt": "Which novel is set around a Barcelona library called the Cemetery of Forgotten Books?",
+      "prompt": "Which eleventh-century Japanese work is often called the world's first novel?",
       "options": [
-        "Captains of the Sands",
-        "The Shadow of the Wind",
-        "Soldiers of Salamis",
-        "The Time of the Doves"
+        "The Tale of Genji",
+        "The Pillow Book",
+        "The Tale of the Heike",
+        "Essays in Idleness"
       ],
-      "answerIndex": 1,
-      "fact": "It has sold more than 15 million copies, making its author the most widely read Spanish novelist after Cervantes."
+      "answerIndex": 0,
+      "fact": "It was written by a lady of the imperial court, in a script then considered women's writing because men wrote in Chinese."
     },
     {
       "category": "Technology",
-      "prompt": "What does an operating system's kernel primarily manage?",
+      "prompt": "Which term describes unsolicited bulk electronic messages?",
       "options": [
-        "Web browsing",
-        "Window decoration",
-        "Font rendering",
-        "Hardware resources"
+        "Spoofing",
+        "Sniffing",
+        "Phishing",
+        "Spam"
       ],
       "answerIndex": 3,
-      "fact": "It runs in a privileged mode with direct hardware access, which is why a fault there can take down the whole machine."
+      "fact": "The name comes from a Monty Python sketch in which the word is repeated until it drowns out all conversation."
     }
   ]
 }

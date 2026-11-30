@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-30",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which trading company is generally credited with issuing the world's first publicly traded shares?",
+      "options": [
+        "The Hudson's Bay Company",
+        "The Muscovy Company",
+        "The Dutch East India Company",
+        "The Royal African Company"
+      ],
+      "answerIndex": 2,
+      "fact": "It also sold bonds to the general public, and Amsterdam's exchange grew up around people reselling both second-hand."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which layer of the Earth lies directly beneath the crust?",
+      "options": [
+        "The mantle",
+        "The inner core",
+        "The lithosphere",
+        "The outer core"
+      ],
+      "answerIndex": 0,
+      "fact": "It is solid rock, but over geological timescales it flows slowly enough to drag the plates above it."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which basketball player scored 100 points in a single NBA game in 1962?",
+      "options": [
+        "Oscar Robertson",
+        "Bill Russell",
+        "Wilt Chamberlain",
+        "Elgin Baylor"
+      ],
+      "answerIndex": 2,
+      "fact": "No footage of the game survives and only 4,124 people attended, so the record exists almost entirely through newspaper accounts."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which studio developed the video game series about the monster hunter Geralt of Rivia?",
+      "options": [
+        "FromSoftware",
+        "BioWare",
+        "Bethesda",
+        "CD Projekt Red"
+      ],
+      "answerIndex": 3,
+      "fact": "The studio began as a company importing and translating foreign games for the Polish market, because piracy made selling them any other way impossible."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which US state has Frankfort as its capital?",
+      "options": [
+        "Indiana",
+        "Kentucky",
+        "Missouri",
+        "Tennessee"
+      ],
+      "answerIndex": 1,
+      "fact": "It is one of the smallest state capitals by population, and was chosen as a compromise between Louisville and Lexington."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which eleventh-century Japanese work is often called the world's first novel?",
+      "options": [
+        "The Tale of Genji",
+        "The Pillow Book",
+        "The Tale of the Heike",
+        "Essays in Idleness"
+      ],
+      "answerIndex": 0,
+      "fact": "It was written by a lady of the imperial court, in a script then considered women's writing because men wrote in Chinese."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which term describes unsolicited bulk electronic messages?",
+      "options": [
+        "Spoofing",
+        "Sniffing",
+        "Phishing",
+        "Spam"
+      ],
+      "answerIndex": 3,
+      "fact": "The name comes from a Monty Python sketch in which the word is repeated until it drowns out all conversation."
+    }
+  ]
+}
