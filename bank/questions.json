@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which type of machine learning trains a model on labelled examples?",
-      "options": [
-        "Supervised learning",
-        "Unsupervised learning",
-        "Reinforcement learning",
-        "Transfer learning"
-      ],
-      "answerIndex": 0,
-      "fact": "Gathering and labelling the examples is usually far more expensive than training the model itself.",
-      "source": "curated"
-    },
-    {
-      "category": "Technology",
       "prompt": "What does an IP address identify on a network?",
       "options": [
         "A device",
@@ -168,19 +155,6 @@
       "answerIndex": 0,
       "fact": "The same demonstration introduced hypertext, video conferencing and collaborative editing in one ninety-minute session.",
       "source": "curated"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Russian ruler was the first to be crowned tsar of all Russia, in 1547?",
-      "options": [
-        "Ivan IV",
-        "Alexei I",
-        "Boris Godunov",
-        "Peter the Great"
-      ],
-      "answerIndex": 0,
-      "fact": "The epithet attached to him translates closer to formidable or awe-inspiring than to wicked, though his later reign earned the harsher reading.",
-      "source": "sepoct2026-refresh"
     },
     {
       "category": "History",
@@ -401,19 +375,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which region beyond Neptune contains Pluto and many other icy bodies?",
-      "options": [
-        "The heliopause",
-        "The asteroid belt",
-        "The Oort cloud",
-        "The Kuiper belt"
-      ],
-      "answerIndex": 3,
-      "fact": "Finding other objects of similar size there is what led astronomers to redefine what counts as a planet.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -730,19 +691,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which player broke Babe Ruth's career home run record in 1974?",
-      "options": [
-        "Willie Mays",
-        "Roger Maris",
-        "Hank Aaron",
-        "Barry Bonds"
-      ],
-      "answerIndex": 2,
-      "fact": "He received sacks of hate mail and death threats through the chase, and kept the letters for the rest of his life.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which player broke Major League Baseball's colour barrier in 1947?",
       "options": [
         "Roy Campanella",
@@ -986,19 +934,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which pink spherical Nintendo character copies the abilities of enemies he swallows?",
-      "options": [
-        "Waddle Dee",
-        "Toad",
-        "Kirby",
-        "Yoshi"
-      ],
-      "answerIndex": 2,
-      "fact": "He was originally a placeholder shape the designer intended to replace, and the team liked him enough to keep him.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1315,19 +1250,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which strait separates the northern tip of Australia from Papua New Guinea?",
-      "options": [
-        "Torres Strait",
-        "Sunda Strait",
-        "Bass Strait",
-        "Makassar Strait"
-      ],
-      "answerIndex": 0,
-      "fact": "At its narrowest the gap is about 150 kilometres, and it was a land bridge as recently as 8,000 years ago.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which waterway is the narrowest crossing of the English Channel?",
       "options": [
         "The Minch",
@@ -1558,19 +1480,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Chinese classical novel follows a monk and a rebellious monkey on a pilgrimage?",
-      "options": [
-        "Water Margin",
-        "Journey to the West",
-        "Dream of the Red Chamber",
-        "Romance of the Three Kingdoms"
-      ],
-      "answerIndex": 1,
-      "fact": "The monkey's story has been adapted so often that he is probably the most filmed character in the world.",
       "source": "sepoct2026-refresh"
     },
     {
