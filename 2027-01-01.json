@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which empress expanded Russia to the Black Sea after taking power from her own husband?",
+      "options": [
+        "Elizabeth of Russia",
+        "Catherine II",
+        "Maria Theresa",
+        "Anna Ioannovna"
+      ],
+      "answerIndex": 1,
+      "fact": "She was German by birth with no Romanov blood, which made her lavish patronage of Russian art and law a deliberate act of legitimacy."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which technique finds exoplanets by measuring a star's slight dimming?",
+      "options": [
+        "Gravitational microlensing",
+        "Direct imaging",
+        "Astrometry",
+        "The transit method"
+      ],
+      "answerIndex": 3,
+      "fact": "The dip is often less than one percent of the star's light, which is why the most productive searches have used space telescopes."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which player broke Major League Baseball's colour barrier in 1947?",
+      "options": [
+        "Satchel Paige",
+        "Larry Doby",
+        "Jackie Robinson",
+        "Roy Campanella"
+      ],
+      "answerIndex": 2,
+      "fact": "His number is retired across every team in the league, the only player honoured that way."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which film won seven Academy Awards in 2023 including Best Picture?",
+      "options": [
+        "Everything Everywhere All at Once",
+        "Tar",
+        "The Banshees of Inisherin",
+        "Top Gun: Maverick"
+      ],
+      "answerIndex": 0,
+      "fact": "Its lead actress became the first Asian woman to win Best Actress, forty years into a career that Hollywood had mostly cast as scenery."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which waterway is the narrowest crossing of the English Channel?",
+      "options": [
+        "The Strait of Dover",
+        "The Minch",
+        "The Solent",
+        "The Pentland Firth"
+      ],
+      "answerIndex": 0,
+      "fact": "It is about 33 kilometres across, which is why the Channel Tunnel and every swimming record follow the same line."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Sanskrit epic follows a prince's exile and the rescue of his abducted wife?",
+      "options": [
+        "The Bhagavata Purana",
+        "The Rigveda",
+        "The Mahabharata",
+        "The Ramayana"
+      ],
+      "answerIndex": 3,
+      "fact": "It is still performed annually across South and Southeast Asia, in shadow puppetry, dance and now television serials."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What does an IP address identify on a network?",
+      "options": [
+        "A file",
+        "A folder",
+        "A device",
+        "A password"
+      ],
+      "answerIndex": 2,
+      "fact": "The older scheme allows about 4.3 billion of them, a limit its replacement expands to an almost unimaginable figure."
+    }
+  ]
+}

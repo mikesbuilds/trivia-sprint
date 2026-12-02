@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "What does an IP address identify on a network?",
-      "options": [
-        "A device",
-        "A file",
-        "A password",
-        "A folder"
-      ],
-      "answerIndex": 0,
-      "fact": "The older scheme allows about 4.3 billion of them, a limit its replacement expands to an almost unimaginable figure.",
-      "source": "curated"
-    },
-    {
-      "category": "Technology",
       "prompt": "Which input device was originally demonstrated in 1968 as part of the Mother of All Demos?",
       "options": [
         "The mouse",
@@ -155,19 +142,6 @@
       "answerIndex": 0,
       "fact": "The same demonstration introduced hypertext, video conferencing and collaborative editing in one ninety-minute session.",
       "source": "curated"
-    },
-    {
-      "category": "History",
-      "prompt": "Which empress expanded Russia to the Black Sea after taking power from her own husband?",
-      "options": [
-        "Elizabeth of Russia",
-        "Catherine II",
-        "Maria Theresa",
-        "Anna Ioannovna"
-      ],
-      "answerIndex": 1,
-      "fact": "She was German by birth with no Romanov blood, which made her lavish patronage of Russian art and law a deliberate act of legitimacy.",
-      "source": "sepoct2026-refresh"
     },
     {
       "category": "History",
@@ -375,19 +349,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which technique finds exoplanets by measuring a star's slight dimming?",
-      "options": [
-        "The transit method",
-        "Direct imaging",
-        "Gravitational microlensing",
-        "Astrometry"
-      ],
-      "answerIndex": 0,
-      "fact": "The dip is often less than one percent of the star's light, which is why the most productive searches have used space telescopes.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -691,19 +652,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which player broke Major League Baseball's colour barrier in 1947?",
-      "options": [
-        "Roy Campanella",
-        "Larry Doby",
-        "Satchel Paige",
-        "Jackie Robinson"
-      ],
-      "answerIndex": 3,
-      "fact": "His number is retired across every team in the league, the only player honoured that way.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which cricketer finished a Test career with a batting average of 99.94?",
       "options": [
         "Don Bradman",
@@ -934,19 +882,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which film won seven Academy Awards in 2023 including Best Picture?",
-      "options": [
-        "The Banshees of Inisherin",
-        "Top Gun: Maverick",
-        "Tar",
-        "Everything Everywhere All at Once"
-      ],
-      "answerIndex": 3,
-      "fact": "Its lead actress became the first Asian woman to win Best Actress, forty years into a career that Hollywood had mostly cast as scenery.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1250,19 +1185,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which waterway is the narrowest crossing of the English Channel?",
-      "options": [
-        "The Minch",
-        "The Strait of Dover",
-        "The Pentland Firth",
-        "The Solent"
-      ],
-      "answerIndex": 1,
-      "fact": "It is about 33 kilometres across, which is why the Channel Tunnel and every swimming record follow the same line.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which inland sea shrank drastically after Soviet irrigation diverted its feeder rivers?",
       "options": [
         "The Caspian Sea",
@@ -1480,19 +1402,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Sanskrit epic follows a prince's exile and the rescue of his abducted wife?",
-      "options": [
-        "The Bhagavata Purana",
-        "The Rigveda",
-        "The Ramayana",
-        "The Mahabharata"
-      ],
-      "answerIndex": 2,
-      "fact": "It is still performed annually across South and Southeast Asia, in shadow puppetry, dance and now television serials.",
       "source": "sepoct2026-refresh"
     },
     {
