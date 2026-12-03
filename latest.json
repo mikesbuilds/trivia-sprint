@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which empress expanded Russia to the Black Sea after taking power from her own husband?",
+      "prompt": "A potato blight beginning in 1845 caused mass death and emigration in which country?",
       "options": [
-        "Elizabeth of Russia",
-        "Catherine II",
-        "Maria Theresa",
-        "Anna Ioannovna"
+        "Ireland",
+        "Portugal",
+        "Scotland",
+        "Norway"
       ],
-      "answerIndex": 1,
-      "fact": "She was German by birth with no Romanov blood, which made her lavish patronage of Russian art and law a deliberate act of legitimacy."
+      "answerIndex": 0,
+      "fact": "Food kept being exported throughout, which is why the period is remembered less as a crop failure than as a political one."
     },
     {
       "category": "Science",
-      "prompt": "Which technique finds exoplanets by measuring a star's slight dimming?",
+      "prompt": "Which faint radiation left over from the early universe was detected accidentally in 1965?",
       "options": [
-        "Gravitational microlensing",
-        "Direct imaging",
-        "Astrometry",
-        "The transit method"
+        "Hawking radiation",
+        "Gamma-ray bursts",
+        "The cosmic microwave background",
+        "Solar wind"
       ],
-      "answerIndex": 3,
-      "fact": "The dip is often less than one percent of the star's light, which is why the most productive searches have used space telescopes."
+      "answerIndex": 2,
+      "fact": "The two engineers who found it first blamed pigeon droppings in their antenna, and cleaned it out before accepting the signal was real."
     },
     {
       "category": "Sports",
-      "prompt": "Which player broke Major League Baseball's colour barrier in 1947?",
+      "prompt": "Which cricketer finished a Test career with a batting average of 99.94?",
       "options": [
-        "Satchel Paige",
-        "Larry Doby",
-        "Jackie Robinson",
-        "Roy Campanella"
+        "Jack Hobbs",
+        "Garfield Sobers",
+        "Wally Hammond",
+        "Don Bradman"
       ],
-      "answerIndex": 2,
-      "fact": "His number is retired across every team in the league, the only player honoured that way."
+      "answerIndex": 3,
+      "fact": "Four runs in his final innings would have carried him to 100. He was bowled second ball for nothing."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which film won seven Academy Awards in 2023 including Best Picture?",
+      "prompt": "Which comedian wrote and directed the 2017 horror film Get Out?",
       "options": [
-        "Everything Everywhere All at Once",
-        "Tar",
-        "The Banshees of Inisherin",
-        "Top Gun: Maverick"
+        "Donald Glover",
+        "Keegan-Michael Key",
+        "Bo Burnham",
+        "Jordan Peele"
       ],
-      "answerIndex": 0,
-      "fact": "Its lead actress became the first Asian woman to win Best Actress, forty years into a career that Hollywood had mostly cast as scenery."
+      "answerIndex": 3,
+      "fact": "He wrote it partly to argue that racism had not ended, and shelved it repeatedly believing nobody would finance it."
     },
     {
       "category": "Geography",
-      "prompt": "Which waterway is the narrowest crossing of the English Channel?",
+      "prompt": "Which inland sea shrank drastically after Soviet irrigation diverted its feeder rivers?",
       "options": [
-        "The Strait of Dover",
-        "The Minch",
-        "The Solent",
-        "The Pentland Firth"
+        "The Caspian Sea",
+        "Lake Balkhash",
+        "The Aral Sea",
+        "The Dead Sea"
       ],
-      "answerIndex": 0,
-      "fact": "It is about 33 kilometres across, which is why the Channel Tunnel and every swimming record follow the same line."
+      "answerIndex": 2,
+      "fact": "Fishing boats now sit on dry salt flats dozens of kilometres from any water, and the exposed seabed generates toxic dust storms."
     },
     {
       "category": "Literature",
-      "prompt": "Which Sanskrit epic follows a prince's exile and the rescue of his abducted wife?",
+      "prompt": "Which Persian mathematician and poet is credited with the Rubaiyat?",
       "options": [
-        "The Bhagavata Purana",
-        "The Rigveda",
-        "The Mahabharata",
-        "The Ramayana"
+        "Rumi",
+        "Omar Khayyam",
+        "Hafez",
+        "Saadi"
       ],
-      "answerIndex": 3,
-      "fact": "It is still performed annually across South and Southeast Asia, in shadow puppetry, dance and now television serials."
+      "answerIndex": 1,
+      "fact": "He was better known in his lifetime for reforming the calendar and solving cubic equations than for any verse."
     },
     {
       "category": "Technology",
-      "prompt": "What does an IP address identify on a network?",
+      "prompt": "Which input device was originally demonstrated in 1968 as part of the Mother of All Demos?",
       "options": [
-        "A file",
-        "A folder",
-        "A device",
-        "A password"
+        "The mouse",
+        "The light pen",
+        "The joystick",
+        "The trackball"
       ],
-      "answerIndex": 2,
-      "fact": "The older scheme allows about 4.3 billion of them, a limit its replacement expands to an almost unimaginable figure."
+      "answerIndex": 0,
+      "fact": "The same demonstration introduced hypertext, video conferencing and collaborative editing in one ninety-minute session."
     }
   ]
 }

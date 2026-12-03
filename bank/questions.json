@@ -131,32 +131,6 @@
       "fact": "The term was coined for a 1956 workshop whose organisers expected significant progress over a single summer."
     },
     {
-      "category": "Technology",
-      "prompt": "Which input device was originally demonstrated in 1968 as part of the Mother of All Demos?",
-      "options": [
-        "The mouse",
-        "The trackball",
-        "The joystick",
-        "The light pen"
-      ],
-      "answerIndex": 0,
-      "fact": "The same demonstration introduced hypertext, video conferencing and collaborative editing in one ninety-minute session.",
-      "source": "curated"
-    },
-    {
-      "category": "History",
-      "prompt": "A potato blight beginning in 1845 caused mass death and emigration in which country?",
-      "options": [
-        "Scotland",
-        "Portugal",
-        "Ireland",
-        "Norway"
-      ],
-      "answerIndex": 2,
-      "fact": "Food kept being exported throughout, which is why the period is remembered less as a crop failure than as a political one.",
-      "source": "sepoct2026-refresh"
-    },
-    {
       "category": "History",
       "prompt": "Which 1916 rebellion was launched from the General Post Office in Dublin?",
       "options": [
@@ -349,19 +323,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which faint radiation left over from the early universe was detected accidentally in 1965?",
-      "options": [
-        "Gamma-ray bursts",
-        "The cosmic microwave background",
-        "Hawking radiation",
-        "Solar wind"
-      ],
-      "answerIndex": 1,
-      "fact": "The two engineers who found it first blamed pigeon droppings in their antenna, and cleaned it out before accepting the signal was real.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -652,19 +613,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which cricketer finished a Test career with a batting average of 99.94?",
-      "options": [
-        "Don Bradman",
-        "Jack Hobbs",
-        "Garfield Sobers",
-        "Wally Hammond"
-      ],
-      "answerIndex": 0,
-      "fact": "Four runs in his final innings would have carried him to 100. He was bowled second ball for nothing.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which batter scored one hundred international centuries across a career ending in 2013?",
       "options": [
         "Brian Lara",
@@ -882,19 +830,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which comedian wrote and directed the 2017 horror film Get Out?",
-      "options": [
-        "Jordan Peele",
-        "Donald Glover",
-        "Keegan-Michael Key",
-        "Bo Burnham"
-      ],
-      "answerIndex": 0,
-      "fact": "He wrote it partly to argue that racism had not ended, and shelved it repeatedly believing nobody would finance it.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1185,19 +1120,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which inland sea shrank drastically after Soviet irrigation diverted its feeder rivers?",
-      "options": [
-        "The Caspian Sea",
-        "Lake Balkhash",
-        "The Aral Sea",
-        "The Dead Sea"
-      ],
-      "answerIndex": 2,
-      "fact": "Fishing boats now sit on dry salt flats dozens of kilometres from any water, and the exposed seabed generates toxic dust storms.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which African lake bordered by four countries has lost most of its surface area since the 1960s?",
       "options": [
         "Lake Malawi",
@@ -1402,19 +1324,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Persian mathematician and poet is credited with the Rubaiyat?",
-      "options": [
-        "Hafez",
-        "Saadi",
-        "Rumi",
-        "Omar Khayyam"
-      ],
-      "answerIndex": 3,
-      "fact": "He was better known in his lifetime for reforming the calendar and solving cubic equations than for any verse.",
       "source": "sepoct2026-refresh"
     },
     {

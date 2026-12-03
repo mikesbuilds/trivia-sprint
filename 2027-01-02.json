@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-02",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "A potato blight beginning in 1845 caused mass death and emigration in which country?",
+      "options": [
+        "Ireland",
+        "Portugal",
+        "Scotland",
+        "Norway"
+      ],
+      "answerIndex": 0,
+      "fact": "Food kept being exported throughout, which is why the period is remembered less as a crop failure than as a political one."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which faint radiation left over from the early universe was detected accidentally in 1965?",
+      "options": [
+        "Hawking radiation",
+        "Gamma-ray bursts",
+        "The cosmic microwave background",
+        "Solar wind"
+      ],
+      "answerIndex": 2,
+      "fact": "The two engineers who found it first blamed pigeon droppings in their antenna, and cleaned it out before accepting the signal was real."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which cricketer finished a Test career with a batting average of 99.94?",
+      "options": [
+        "Jack Hobbs",
+        "Garfield Sobers",
+        "Wally Hammond",
+        "Don Bradman"
+      ],
+      "answerIndex": 3,
+      "fact": "Four runs in his final innings would have carried him to 100. He was bowled second ball for nothing."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which comedian wrote and directed the 2017 horror film Get Out?",
+      "options": [
+        "Donald Glover",
+        "Keegan-Michael Key",
+        "Bo Burnham",
+        "Jordan Peele"
+      ],
+      "answerIndex": 3,
+      "fact": "He wrote it partly to argue that racism had not ended, and shelved it repeatedly believing nobody would finance it."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which inland sea shrank drastically after Soviet irrigation diverted its feeder rivers?",
+      "options": [
+        "The Caspian Sea",
+        "Lake Balkhash",
+        "The Aral Sea",
+        "The Dead Sea"
+      ],
+      "answerIndex": 2,
+      "fact": "Fishing boats now sit on dry salt flats dozens of kilometres from any water, and the exposed seabed generates toxic dust storms."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Persian mathematician and poet is credited with the Rubaiyat?",
+      "options": [
+        "Rumi",
+        "Omar Khayyam",
+        "Hafez",
+        "Saadi"
+      ],
+      "answerIndex": 1,
+      "fact": "He was better known in his lifetime for reforming the calendar and solving cubic equations than for any verse."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which input device was originally demonstrated in 1968 as part of the Mother of All Demos?",
+      "options": [
+        "The mouse",
+        "The light pen",
+        "The joystick",
+        "The trackball"
+      ],
+      "answerIndex": 0,
+      "fact": "The same demonstration introduced hypertext, video conferencing and collaborative editing in one ninety-minute session."
+    }
+  ]
+}
