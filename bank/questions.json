@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which 1916 rebellion was launched from the General Post Office in Dublin?",
-      "options": [
-        "The Land War",
-        "The Home Rule Crisis",
-        "The Fenian Rising",
-        "The Easter Rising"
-      ],
-      "answerIndex": 3,
-      "fact": "It was unpopular while it happened. The executions of its leaders over the following weeks did far more for the cause than the rebellion itself.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which 1860 volunteer campaign advanced Italian unification by landing in Sicily?",
       "options": [
         "The Expedition of the Thousand",
@@ -323,19 +310,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which group of the periodic table is famously almost unreactive?",
-      "options": [
-        "The alkali metals",
-        "The transition metals",
-        "The noble gases",
-        "The halogens"
-      ],
-      "answerIndex": 2,
-      "fact": "Their outer electron shells are already full, so there is nothing to gain by bonding. A few heavier ones can be forced into compounds anyway.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -613,19 +587,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which batter scored one hundred international centuries across a career ending in 2013?",
-      "options": [
-        "Brian Lara",
-        "Sachin Tendulkar",
-        "Kumar Sangakkara",
-        "Ricky Ponting"
-      ],
-      "answerIndex": 1,
-      "fact": "He made his Test debut at sixteen against Pakistan, and batted on after a bouncer bloodied his nose.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which fly-half kicked the drop goal that won the 2003 Rugby World Cup final?",
       "options": [
         "Stephen Larkham",
@@ -830,19 +791,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which South Korean director made the first non-English film to win Best Picture?",
-      "options": [
-        "Lee Chang-dong",
-        "Bong Joon-ho",
-        "Kim Ki-duk",
-        "Park Chan-wook"
-      ],
-      "answerIndex": 1,
-      "fact": "He told the audience at an earlier ceremony that subtitles are a one-inch barrier, and won four Oscars weeks later.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1120,19 +1068,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which African lake bordered by four countries has lost most of its surface area since the 1960s?",
-      "options": [
-        "Lake Malawi",
-        "Lake Victoria",
-        "Lake Turkana",
-        "Lake Chad"
-      ],
-      "answerIndex": 3,
-      "fact": "It has shrunk by around 90 percent, and the resulting competition for water is a driver of conflict across the Sahel.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which peninsula makes up the mainland of Denmark?",
       "options": [
         "Jutland",
@@ -1324,19 +1259,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which novel by Isabel Allende follows the Trueba family across generations in Chile?",
-      "options": [
-        "The House of the Spirits",
-        "Love in the Time of Cholera",
-        "Like Water for Chocolate",
-        "The Feast of the Goat"
-      ],
-      "answerIndex": 0,
-      "fact": "It began as a letter to her dying grandfather that she never sent, and grew past 500 pages.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1623,19 +1545,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which Charles Babbage design would have been programmed with punched cards, had it ever been built?",
-      "options": [
-        "The Analytical Engine",
-        "The Tabulating Machine",
-        "The Jacquard Loom",
-        "The Difference Engine"
-      ],
-      "answerIndex": 0,
-      "fact": "It had a store, a mill and punched-card input, which map almost exactly onto memory, a processor and a program.",
       "source": "sepoct2026-refresh"
     },
     {

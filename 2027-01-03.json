@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-03",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which 1916 rebellion was launched from the General Post Office in Dublin?",
+      "options": [
+        "The Fenian Rising",
+        "The Land War",
+        "The Home Rule Crisis",
+        "The Easter Rising"
+      ],
+      "answerIndex": 3,
+      "fact": "It was unpopular while it happened. The executions of its leaders over the following weeks did far more for the cause than the rebellion itself."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which group of the periodic table is famously almost unreactive?",
+      "options": [
+        "The noble gases",
+        "The alkali metals",
+        "The halogens",
+        "The transition metals"
+      ],
+      "answerIndex": 0,
+      "fact": "Their outer electron shells are already full, so there is nothing to gain by bonding. A few heavier ones can be forced into compounds anyway."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which batter scored one hundred international centuries across a career ending in 2013?",
+      "options": [
+        "Brian Lara",
+        "Kumar Sangakkara",
+        "Sachin Tendulkar",
+        "Ricky Ponting"
+      ],
+      "answerIndex": 2,
+      "fact": "He made his Test debut at sixteen against Pakistan, and batted on after a bouncer bloodied his nose."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which South Korean director made the first non-English film to win Best Picture?",
+      "options": [
+        "Kim Ki-duk",
+        "Park Chan-wook",
+        "Lee Chang-dong",
+        "Bong Joon-ho"
+      ],
+      "answerIndex": 3,
+      "fact": "He told the audience at an earlier ceremony that subtitles are a one-inch barrier, and won four Oscars weeks later."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which African lake bordered by four countries has lost most of its surface area since the 1960s?",
+      "options": [
+        "Lake Turkana",
+        "Lake Chad",
+        "Lake Victoria",
+        "Lake Malawi"
+      ],
+      "answerIndex": 1,
+      "fact": "It has shrunk by around 90 percent, and the resulting competition for water is a driver of conflict across the Sahel."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which novel by Isabel Allende follows the Trueba family across generations in Chile?",
+      "options": [
+        "Love in the Time of Cholera",
+        "The Feast of the Goat",
+        "The House of the Spirits",
+        "Like Water for Chocolate"
+      ],
+      "answerIndex": 2,
+      "fact": "It began as a letter to her dying grandfather that she never sent, and grew past 500 pages."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which Charles Babbage design would have been programmed with punched cards, had it ever been built?",
+      "options": [
+        "The Analytical Engine",
+        "The Difference Engine",
+        "The Jacquard Loom",
+        "The Tabulating Machine"
+      ],
+      "answerIndex": 0,
+      "fact": "It had a store, a mill and punched-card input, which map almost exactly onto memory, a processor and a program."
+    }
+  ]
+}
