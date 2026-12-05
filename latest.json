@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1916 rebellion was launched from the General Post Office in Dublin?",
+      "prompt": "Which 1860 volunteer campaign advanced Italian unification by landing in Sicily?",
       "options": [
-        "The Fenian Rising",
-        "The Land War",
-        "The Home Rule Crisis",
-        "The Easter Rising"
+        "The Carbonari Revolt",
+        "The Expedition of the Thousand",
+        "The Risorgimento Legion",
+        "The March on Rome"
       ],
-      "answerIndex": 3,
-      "fact": "It was unpopular while it happened. The executions of its leaders over the following weeks did far more for the cause than the rebellion itself."
+      "answerIndex": 1,
+      "fact": "Giuseppe Garibaldi handed the conquered south to a king he did not much admire, then retired to farm a small island."
     },
     {
       "category": "Science",
-      "prompt": "Which group of the periodic table is famously almost unreactive?",
+      "prompt": "Which single-layer form of carbon was isolated in 2004 using adhesive tape?",
       "options": [
-        "The noble gases",
-        "The alkali metals",
-        "The halogens",
-        "The transition metals"
+        "Carbon nanotube",
+        "Graphene",
+        "Fullerene",
+        "Lonsdaleite"
       ],
-      "answerIndex": 0,
-      "fact": "Their outer electron shells are already full, so there is nothing to gain by bonding. A few heavier ones can be forced into compounds anyway."
+      "answerIndex": 1,
+      "fact": "It is about two hundred times stronger than steel by weight, and the isolation technique was simple enough to repeat in a school lab."
     },
     {
       "category": "Sports",
-      "prompt": "Which batter scored one hundred international centuries across a career ending in 2013?",
+      "prompt": "Which fly-half kicked the drop goal that won the 2003 Rugby World Cup final?",
       "options": [
-        "Brian Lara",
-        "Kumar Sangakkara",
-        "Sachin Tendulkar",
-        "Ricky Ponting"
+        "Stephen Larkham",
+        "Ronan O'Gara",
+        "Dan Carter",
+        "Jonny Wilkinson"
       ],
-      "answerIndex": 2,
-      "fact": "He made his Test debut at sixteen against Pakistan, and batted on after a bouncer bloodied his nose."
+      "answerIndex": 3,
+      "fact": "He kicked it with his weaker foot, 26 seconds from the end of extra time, having missed three earlier attempts in the same match."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which South Korean director made the first non-English film to win Best Picture?",
+      "prompt": "Which actor played the title role in the 2018 film Black Panther?",
       "options": [
-        "Kim Ki-duk",
-        "Park Chan-wook",
-        "Lee Chang-dong",
-        "Bong Joon-ho"
+        "Winston Duke",
+        "Michael B. Jordan",
+        "Chadwick Boseman",
+        "Daniel Kaluuya"
       ],
-      "answerIndex": 3,
-      "fact": "He told the audience at an earlier ceremony that subtitles are a one-inch barrier, and won four Oscars weeks later."
+      "answerIndex": 2,
+      "fact": "He filmed the role while undergoing treatment for an illness he told almost nobody about, including most of the cast."
     },
     {
       "category": "Geography",
-      "prompt": "Which African lake bordered by four countries has lost most of its surface area since the 1960s?",
+      "prompt": "Which peninsula makes up the mainland of Denmark?",
       "options": [
-        "Lake Turkana",
-        "Lake Chad",
-        "Lake Victoria",
-        "Lake Malawi"
+        "Scania",
+        "Karelia",
+        "Jutland",
+        "Kola"
       ],
-      "answerIndex": 1,
-      "fact": "It has shrunk by around 90 percent, and the resulting competition for water is a driver of conflict across the Sahel."
+      "answerIndex": 2,
+      "fact": "It is the only part of the country attached to continental Europe. The rest is more than 400 islands."
     },
     {
       "category": "Literature",
-      "prompt": "Which novel by Isabel Allende follows the Trueba family across generations in Chile?",
+      "prompt": "Which poet wrote the lines beginning Hope is the thing with feathers?",
       "options": [
-        "Love in the Time of Cholera",
-        "The Feast of the Goat",
-        "The House of the Spirits",
-        "Like Water for Chocolate"
+        "Emily Dickinson",
+        "Elizabeth Barrett Browning",
+        "Christina Rossetti",
+        "Marianne Moore"
       ],
-      "answerIndex": 2,
-      "fact": "It began as a letter to her dying grandfather that she never sent, and grew past 500 pages."
+      "answerIndex": 0,
+      "fact": "Fewer than a dozen of her roughly 1,800 poems were published in her lifetime, most of them edited without her consent."
     },
     {
       "category": "Technology",
-      "prompt": "Which Charles Babbage design would have been programmed with punched cards, had it ever been built?",
+      "prompt": "Which 1946 machine is generally called the first general-purpose electronic computer?",
       "options": [
-        "The Analytical Engine",
-        "The Difference Engine",
-        "The Jacquard Loom",
-        "The Tabulating Machine"
+        "ENIAC",
+        "Z3",
+        "EDSAC",
+        "UNIVAC"
       ],
       "answerIndex": 0,
-      "fact": "It had a store, a mill and punched-card input, which map almost exactly onto memory, a processor and a program."
+      "fact": "It was programmed by physically rewiring it, a job done by six women mathematicians who went uncredited for decades."
     }
   ]
 }

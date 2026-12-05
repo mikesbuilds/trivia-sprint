@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-04",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which 1860 volunteer campaign advanced Italian unification by landing in Sicily?",
+      "options": [
+        "The Carbonari Revolt",
+        "The Expedition of the Thousand",
+        "The Risorgimento Legion",
+        "The March on Rome"
+      ],
+      "answerIndex": 1,
+      "fact": "Giuseppe Garibaldi handed the conquered south to a king he did not much admire, then retired to farm a small island."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which single-layer form of carbon was isolated in 2004 using adhesive tape?",
+      "options": [
+        "Carbon nanotube",
+        "Graphene",
+        "Fullerene",
+        "Lonsdaleite"
+      ],
+      "answerIndex": 1,
+      "fact": "It is about two hundred times stronger than steel by weight, and the isolation technique was simple enough to repeat in a school lab."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which fly-half kicked the drop goal that won the 2003 Rugby World Cup final?",
+      "options": [
+        "Stephen Larkham",
+        "Ronan O'Gara",
+        "Dan Carter",
+        "Jonny Wilkinson"
+      ],
+      "answerIndex": 3,
+      "fact": "He kicked it with his weaker foot, 26 seconds from the end of extra time, having missed three earlier attempts in the same match."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which actor played the title role in the 2018 film Black Panther?",
+      "options": [
+        "Winston Duke",
+        "Michael B. Jordan",
+        "Chadwick Boseman",
+        "Daniel Kaluuya"
+      ],
+      "answerIndex": 2,
+      "fact": "He filmed the role while undergoing treatment for an illness he told almost nobody about, including most of the cast."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which peninsula makes up the mainland of Denmark?",
+      "options": [
+        "Scania",
+        "Karelia",
+        "Jutland",
+        "Kola"
+      ],
+      "answerIndex": 2,
+      "fact": "It is the only part of the country attached to continental Europe. The rest is more than 400 islands."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which poet wrote the lines beginning Hope is the thing with feathers?",
+      "options": [
+        "Emily Dickinson",
+        "Elizabeth Barrett Browning",
+        "Christina Rossetti",
+        "Marianne Moore"
+      ],
+      "answerIndex": 0,
+      "fact": "Fewer than a dozen of her roughly 1,800 poems were published in her lifetime, most of them edited without her consent."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which 1946 machine is generally called the first general-purpose electronic computer?",
+      "options": [
+        "ENIAC",
+        "Z3",
+        "EDSAC",
+        "UNIVAC"
+      ],
+      "answerIndex": 0,
+      "fact": "It was programmed by physically rewiring it, a job done by six women mathematicians who went uncredited for decades."
+    }
+  ]
+}
