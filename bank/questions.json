@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which 1381 English uprising was triggered by a poll tax and led in part by Wat Tyler?",
-      "options": [
-        "Jack Cade's Rebellion",
-        "The Peasants' Revolt",
-        "The Pilgrimage of Grace",
-        "The Cornish Rising"
-      ],
-      "answerIndex": 1,
-      "fact": "The rebels reached London and met the fourteen-year-old king in person. He promised reforms and revoked every one of them within weeks.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "For most of the 14th century the popes resided not in Rome but in which French city?",
       "options": [
         "Lyon",
@@ -297,19 +284,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which type of cell division produces sex cells with half the usual chromosome count?",
-      "options": [
-        "Meiosis",
-        "Binary fission",
-        "Budding",
-        "Mitosis"
-      ],
-      "answerIndex": 0,
-      "fact": "Chromosomes swap segments part-way through, which is why siblings differ despite drawing from the same two parents.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -561,19 +535,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which Formula One driver died at Imola in 1994, prompting a sweeping safety overhaul?",
-      "options": [
-        "Gilles Villeneuve",
-        "Jochen Rindt",
-        "Jim Clark",
-        "Ayrton Senna"
-      ],
-      "answerIndex": 3,
-      "fact": "No driver died at a Formula One race weekend for the next twenty years, and his own foundation has since funded schooling for millions of children.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which cyclist won the Giro d'Italia, the Tour de France and the world road title all in 1974?",
       "options": [
         "Eddy Merckx",
@@ -752,19 +713,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which musical set among struggling New York artists features the song Seasons of Love?",
-      "options": [
-        "Hair",
-        "Chicago",
-        "Cabaret",
-        "Rent"
-      ],
-      "answerIndex": 3,
-      "fact": "Its writer died of an aortic aneurysm the night before the first public performance, aged 35.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1016,19 +964,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which is the largest island in Europe?",
-      "options": [
-        "Sicily",
-        "Great Britain",
-        "Ireland",
-        "Iceland"
-      ],
-      "answerIndex": 1,
-      "fact": "It is the ninth-largest island in the world. The Great in its name was originally to tell it apart from Brittany across the Channel.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which is the largest island in the world?",
       "options": [
         "Borneo",
@@ -1194,19 +1129,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which American poet wrote Still I Rise?",
-      "options": [
-        "Nikki Giovanni",
-        "Audre Lorde",
-        "Maya Angelou",
-        "Gwendolyn Brooks"
-      ],
-      "answerIndex": 2,
-      "fact": "She stopped speaking for around five years as a child, and later credited that silence with teaching her to listen to how language sounds.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1467,19 +1389,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which programming language, released in 1957, was built for scientific and numerical work?",
-      "options": [
-        "ALGOL",
-        "COBOL",
-        "Fortran",
-        "LISP"
-      ],
-      "answerIndex": 2,
-      "fact": "It is still used for weather and climate models, because decades of validated numerical code is not worth rewriting.",
       "source": "sepoct2026-refresh"
     },
     {
