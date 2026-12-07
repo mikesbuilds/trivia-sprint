@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "For most of the 14th century the popes resided not in Rome but in which French city?",
-      "options": [
-        "Lyon",
-        "Orleans",
-        "Avignon",
-        "Poitiers"
-      ],
-      "answerIndex": 2,
-      "fact": "Seven popes ruled from there in succession, and the eventual return to Rome triggered a schism with rival claimants for another forty years.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which US constitutional amendment banned the manufacture and sale of alcohol?",
       "options": [
         "The Twenty-first",
@@ -284,19 +271,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which gene-editing tool is adapted from a bacterial defence against viruses?",
-      "options": [
-        "PCR",
-        "CRISPR",
-        "Chromatography",
-        "Electrophoresis"
-      ],
-      "answerIndex": 1,
-      "fact": "Bacteria store snippets of viral DNA as a memory of past infections, and the editing tool borrows the enzyme that acts on those snippets.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -535,19 +509,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which cyclist won the Giro d'Italia, the Tour de France and the world road title all in 1974?",
-      "options": [
-        "Eddy Merckx",
-        "Jacques Anquetil",
-        "Bernard Hinault",
-        "Fausto Coppi"
-      ],
-      "answerIndex": 0,
-      "fact": "His nickname was the Cannibal, given to him by a rival's daughter because he left nothing for anyone else.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which runner covered the marathon distance in under two hours at a 2019 exhibition event in Vienna?",
       "options": [
         "Wilson Kipsang",
@@ -713,19 +674,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which artist painted the 1937 mural protesting the bombing of a Basque town?",
-      "options": [
-        "Pablo Picasso",
-        "Diego Rivera",
-        "Joan Miro",
-        "Francisco Goya"
-      ],
-      "answerIndex": 0,
-      "fact": "A tapestry copy hangs at the United Nations, and was covered over in 2003 during a press conference about invading Iraq.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -964,19 +912,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which is the largest island in the world?",
-      "options": [
-        "Borneo",
-        "New Guinea",
-        "Greenland",
-        "Madagascar"
-      ],
-      "answerIndex": 2,
-      "fact": "Australia is bigger but counts as a continental landmass, which is the only reason this one holds the title.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which mountain range runs along the border of Norway and Sweden?",
       "options": [
         "The Sudetes",
@@ -1129,19 +1064,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Romantic poet wrote Ode to a Nightingale?",
-      "options": [
-        "Robert Southey",
-        "Samuel Taylor Coleridge",
-        "Lord Byron",
-        "John Keats"
-      ],
-      "answerIndex": 3,
-      "fact": "He died at 25 having published three volumes to hostile reviews, and asked for a gravestone bearing no name.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1389,19 +1311,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which language was designed in 1959 so business data processing could be read by non-programmers?",
-      "options": [
-        "BASIC",
-        "RPG",
-        "PL/I",
-        "COBOL"
-      ],
-      "answerIndex": 3,
-      "fact": "Billions of lines still run in banking and government, which is why a 60-year-old language periodically causes hiring panics.",
       "source": "sepoct2026-refresh"
     },
     {

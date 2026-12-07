@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-06",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "For most of the 14th century the popes resided not in Rome but in which French city?",
+      "options": [
+        "Avignon",
+        "Lyon",
+        "Orleans",
+        "Poitiers"
+      ],
+      "answerIndex": 0,
+      "fact": "Seven popes ruled from there in succession, and the eventual return to Rome triggered a schism with rival claimants for another forty years."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which gene-editing tool is adapted from a bacterial defence against viruses?",
+      "options": [
+        "Chromatography",
+        "Electrophoresis",
+        "PCR",
+        "CRISPR"
+      ],
+      "answerIndex": 3,
+      "fact": "Bacteria store snippets of viral DNA as a memory of past infections, and the editing tool borrows the enzyme that acts on those snippets."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which cyclist won the Giro d'Italia, the Tour de France and the world road title all in 1974?",
+      "options": [
+        "Fausto Coppi",
+        "Eddy Merckx",
+        "Jacques Anquetil",
+        "Bernard Hinault"
+      ],
+      "answerIndex": 1,
+      "fact": "His nickname was the Cannibal, given to him by a rival's daughter because he left nothing for anyone else."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which artist painted the 1937 mural protesting the bombing of a Basque town?",
+      "options": [
+        "Francisco Goya",
+        "Diego Rivera",
+        "Pablo Picasso",
+        "Joan Miro"
+      ],
+      "answerIndex": 2,
+      "fact": "A tapestry copy hangs at the United Nations, and was covered over in 2003 during a press conference about invading Iraq."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which is the largest island in the world?",
+      "options": [
+        "Greenland",
+        "Borneo",
+        "Madagascar",
+        "New Guinea"
+      ],
+      "answerIndex": 0,
+      "fact": "Australia is bigger but counts as a continental landmass, which is the only reason this one holds the title."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Romantic poet wrote Ode to a Nightingale?",
+      "options": [
+        "Robert Southey",
+        "Lord Byron",
+        "Samuel Taylor Coleridge",
+        "John Keats"
+      ],
+      "answerIndex": 3,
+      "fact": "He died at 25 having published three volumes to hostile reviews, and asked for a gravestone bearing no name."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which language was designed in 1959 so business data processing could be read by non-programmers?",
+      "options": [
+        "RPG",
+        "COBOL",
+        "PL/I",
+        "BASIC"
+      ],
+      "answerIndex": 1,
+      "fact": "Billions of lines still run in banking and government, which is why a 60-year-old language periodically causes hiring panics."
+    }
+  ]
+}

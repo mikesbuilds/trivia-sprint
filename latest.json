@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1381 English uprising was triggered by a poll tax and led in part by Wat Tyler?",
+      "prompt": "For most of the 14th century the popes resided not in Rome but in which French city?",
       "options": [
-        "The Peasants' Revolt",
-        "The Pilgrimage of Grace",
-        "Jack Cade's Rebellion",
-        "The Cornish Rising"
+        "Avignon",
+        "Lyon",
+        "Orleans",
+        "Poitiers"
       ],
       "answerIndex": 0,
-      "fact": "The rebels reached London and met the fourteen-year-old king in person. He promised reforms and revoked every one of them within weeks."
+      "fact": "Seven popes ruled from there in succession, and the eventual return to Rome triggered a schism with rival claimants for another forty years."
     },
     {
       "category": "Science",
-      "prompt": "Which type of cell division produces sex cells with half the usual chromosome count?",
+      "prompt": "Which gene-editing tool is adapted from a bacterial defence against viruses?",
       "options": [
-        "Binary fission",
-        "Budding",
-        "Meiosis",
-        "Mitosis"
+        "Chromatography",
+        "Electrophoresis",
+        "PCR",
+        "CRISPR"
       ],
-      "answerIndex": 2,
-      "fact": "Chromosomes swap segments part-way through, which is why siblings differ despite drawing from the same two parents."
+      "answerIndex": 3,
+      "fact": "Bacteria store snippets of viral DNA as a memory of past infections, and the editing tool borrows the enzyme that acts on those snippets."
     },
     {
       "category": "Sports",
-      "prompt": "Which Formula One driver died at Imola in 1994, prompting a sweeping safety overhaul?",
+      "prompt": "Which cyclist won the Giro d'Italia, the Tour de France and the world road title all in 1974?",
       "options": [
-        "Ayrton Senna",
-        "Gilles Villeneuve",
-        "Jochen Rindt",
-        "Jim Clark"
+        "Fausto Coppi",
+        "Eddy Merckx",
+        "Jacques Anquetil",
+        "Bernard Hinault"
       ],
-      "answerIndex": 0,
-      "fact": "No driver died at a Formula One race weekend for the next twenty years, and his own foundation has since funded schooling for millions of children."
+      "answerIndex": 1,
+      "fact": "His nickname was the Cannibal, given to him by a rival's daughter because he left nothing for anyone else."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which musical set among struggling New York artists features the song Seasons of Love?",
+      "prompt": "Which artist painted the 1937 mural protesting the bombing of a Basque town?",
       "options": [
-        "Cabaret",
-        "Hair",
-        "Chicago",
-        "Rent"
+        "Francisco Goya",
+        "Diego Rivera",
+        "Pablo Picasso",
+        "Joan Miro"
       ],
-      "answerIndex": 3,
-      "fact": "Its writer died of an aortic aneurysm the night before the first public performance, aged 35."
+      "answerIndex": 2,
+      "fact": "A tapestry copy hangs at the United Nations, and was covered over in 2003 during a press conference about invading Iraq."
     },
     {
       "category": "Geography",
-      "prompt": "Which is the largest island in Europe?",
+      "prompt": "Which is the largest island in the world?",
       "options": [
-        "Ireland",
-        "Great Britain",
-        "Sicily",
-        "Iceland"
+        "Greenland",
+        "Borneo",
+        "Madagascar",
+        "New Guinea"
       ],
-      "answerIndex": 1,
-      "fact": "It is the ninth-largest island in the world. The Great in its name was originally to tell it apart from Brittany across the Channel."
+      "answerIndex": 0,
+      "fact": "Australia is bigger but counts as a continental landmass, which is the only reason this one holds the title."
     },
     {
       "category": "Literature",
-      "prompt": "Which American poet wrote Still I Rise?",
+      "prompt": "Which Romantic poet wrote Ode to a Nightingale?",
       "options": [
-        "Nikki Giovanni",
-        "Gwendolyn Brooks",
-        "Maya Angelou",
-        "Audre Lorde"
+        "Robert Southey",
+        "Lord Byron",
+        "Samuel Taylor Coleridge",
+        "John Keats"
       ],
-      "answerIndex": 2,
-      "fact": "She stopped speaking for around five years as a child, and later credited that silence with teaching her to listen to how language sounds."
+      "answerIndex": 3,
+      "fact": "He died at 25 having published three volumes to hostile reviews, and asked for a gravestone bearing no name."
     },
     {
       "category": "Technology",
-      "prompt": "Which programming language, released in 1957, was built for scientific and numerical work?",
+      "prompt": "Which language was designed in 1959 so business data processing could be read by non-programmers?",
       "options": [
+        "RPG",
         "COBOL",
-        "ALGOL",
-        "LISP",
-        "Fortran"
+        "PL/I",
+        "BASIC"
       ],
-      "answerIndex": 3,
-      "fact": "It is still used for weather and climate models, because decades of validated numerical code is not worth rewriting."
+      "answerIndex": 1,
+      "fact": "Billions of lines still run in banking and government, which is why a 60-year-old language periodically causes hiring panics."
     }
   ]
 }
