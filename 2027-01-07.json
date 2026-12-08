@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-07",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which US constitutional amendment banned the manufacture and sale of alcohol?",
+      "options": [
+        "The Twenty-first",
+        "The Seventeenth",
+        "The Eighteenth",
+        "The Sixteenth"
+      ],
+      "answerIndex": 2,
+      "fact": "It is the only amendment ever repealed, undone in 1933 by the Twenty-first."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which misfolded protein causes diseases such as scrapie and BSE?",
+      "options": [
+        "A plasmid",
+        "A retrovirus",
+        "A prokaryote",
+        "A prion"
+      ],
+      "answerIndex": 3,
+      "fact": "It carries no genetic material at all. It spreads by forcing normal proteins to adopt its own shape, and survives the heat of ordinary sterilisation."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which runner covered the marathon distance in under two hours at a 2019 exhibition event in Vienna?",
+      "options": [
+        "Wilson Kipsang",
+        "Haile Gebrselassie",
+        "Kenenisa Bekele",
+        "Eliud Kipchoge"
+      ],
+      "answerIndex": 3,
+      "fact": "Pacemakers rotated in a V formation and the route was closed and flat, so the time stands as a feat rather than a record."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which anonymous street artist created the stencil work Girl with Balloon?",
+      "options": [
+        "Invader",
+        "Banksy",
+        "Shepard Fairey",
+        "JR"
+      ],
+      "answerIndex": 1,
+      "fact": "A framed copy shredded itself at auction seconds after selling. The half-destroyed version resold three years later for eighteen times the price."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which mountain range runs along the border of Norway and Sweden?",
+      "options": [
+        "The Scandinavian Mountains",
+        "The Urals",
+        "The Cantabrian Mountains",
+        "The Sudetes"
+      ],
+      "answerIndex": 0,
+      "fact": "The range is old and heavily eroded, which is why its peaks are modest but its glacial valleys are so deep they flooded into fjords."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which novel follows an eighteenth-century Parisian apprentice with a supernatural sense of smell?",
+      "options": [
+        "Chocolat",
+        "Perfume",
+        "The Elegance of the Hedgehog",
+        "The Name of the Rose"
+      ],
+      "answerIndex": 1,
+      "fact": "Its author gave almost no interviews and has lived out of public view for decades, despite the book selling over 20 million copies."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which language coined the term object-oriented programming at Xerox PARC?",
+      "options": [
+        "Modula-2",
+        "Eiffel",
+        "Smalltalk",
+        "Simula"
+      ],
+      "answerIndex": 2,
+      "fact": "Its designer later said he had coined the phrase and that most languages claiming the label missed the part he cared about, message passing."
+    }
+  ]
+}

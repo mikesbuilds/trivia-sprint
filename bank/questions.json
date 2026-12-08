@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which US constitutional amendment banned the manufacture and sale of alcohol?",
-      "options": [
-        "The Twenty-first",
-        "The Seventeenth",
-        "The Sixteenth",
-        "The Eighteenth"
-      ],
-      "answerIndex": 3,
-      "fact": "It is the only amendment ever repealed, undone in 1933 by the Twenty-first.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which New Deal programme put unemployed young men to work planting trees and building parks?",
       "options": [
         "The Civilian Conservation Corps",
@@ -271,19 +258,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which misfolded protein causes diseases such as scrapie and BSE?",
-      "options": [
-        "A retrovirus",
-        "A plasmid",
-        "A prion",
-        "A prokaryote"
-      ],
-      "answerIndex": 2,
-      "fact": "It carries no genetic material at all. It spreads by forcing normal proteins to adopt its own shape, and survives the heat of ordinary sterilisation.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -509,19 +483,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which runner covered the marathon distance in under two hours at a 2019 exhibition event in Vienna?",
-      "options": [
-        "Wilson Kipsang",
-        "Eliud Kipchoge",
-        "Kenenisa Bekele",
-        "Haile Gebrselassie"
-      ],
-      "answerIndex": 1,
-      "fact": "Pacemakers rotated in a V formation and the route was closed and flat, so the time stands as a feat rather than a record.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which golfer holds the record for most professional major championships won?",
       "options": [
         "Arnold Palmer",
@@ -674,19 +635,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which anonymous street artist created the stencil work Girl with Balloon?",
-      "options": [
-        "JR",
-        "Shepard Fairey",
-        "Banksy",
-        "Invader"
-      ],
-      "answerIndex": 2,
-      "fact": "A framed copy shredded itself at auction seconds after selling. The half-destroyed version resold three years later for eighteen times the price.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -912,19 +860,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which mountain range runs along the border of Norway and Sweden?",
-      "options": [
-        "The Sudetes",
-        "The Urals",
-        "The Cantabrian Mountains",
-        "The Scandinavian Mountains"
-      ],
-      "answerIndex": 3,
-      "fact": "The range is old and heavily eroded, which is why its peaks are modest but its glacial valleys are so deep they flooded into fjords.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which southern African country has Portuguese as its official language?",
       "options": [
         "Mozambique",
@@ -1064,19 +999,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which novel follows an eighteenth-century Parisian apprentice with a supernatural sense of smell?",
-      "options": [
-        "Perfume",
-        "The Name of the Rose",
-        "The Elegance of the Hedgehog",
-        "Chocolat"
-      ],
-      "answerIndex": 0,
-      "fact": "Its author gave almost no interviews and has lived out of public view for decades, despite the book selling over 20 million copies.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1311,19 +1233,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which language coined the term object-oriented programming at Xerox PARC?",
-      "options": [
-        "Smalltalk",
-        "Modula-2",
-        "Simula",
-        "Eiffel"
-      ],
-      "answerIndex": 0,
-      "fact": "Its designer later said he had coined the phrase and that most languages claiming the label missed the part he cared about, message passing.",
       "source": "sepoct2026-refresh"
     },
     {
