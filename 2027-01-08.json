@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-08",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which New Deal programme put unemployed young men to work planting trees and building parks?",
+      "options": [
+        "The National Recovery Administration",
+        "The Tennessee Valley Authority",
+        "The Civilian Conservation Corps",
+        "The Works Progress Administration"
+      ],
+      "answerIndex": 2,
+      "fact": "It planted roughly three billion trees in nine years, and much of the trail and shelter infrastructure in US national parks still dates from it."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which microscopic animal can survive vacuum, radiation and near-absolute-zero temperatures?",
+      "options": [
+        "The nematode",
+        "The copepod",
+        "The rotifer",
+        "The tardigrade"
+      ],
+      "answerIndex": 3,
+      "fact": "It survives by expelling almost all its water and suspending its metabolism, a state it can hold for years before rehydrating."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which golfer holds the record for most professional major championships won?",
+      "options": [
+        "Tiger Woods",
+        "Jack Nicklaus",
+        "Walter Hagen",
+        "Arnold Palmer"
+      ],
+      "answerIndex": 1,
+      "fact": "He also finished runner-up in majors nineteen times, more often than anyone else has won them."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which singer released the surprise pandemic album Folklore in 2020?",
+      "options": [
+        "Phoebe Bridgers",
+        "Lana Del Rey",
+        "Billie Eilish",
+        "Taylor Swift"
+      ],
+      "answerIndex": 3,
+      "fact": "It was announced sixteen hours before release, breaking an industry habit of months-long promotional campaigns."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which southern African country has Portuguese as its official language?",
+      "options": [
+        "Namibia",
+        "Mozambique",
+        "Zimbabwe",
+        "Zambia"
+      ],
+      "answerIndex": 1,
+      "fact": "It is the only country whose flag features a modern rifle, a relic of the independence war fought against the colonial power."
+    },
+    {
+      "category": "Literature",
+      "prompt": "What is the name of Sherlock Holmes's older and reputedly cleverer brother?",
+      "options": [
+        "Mycroft",
+        "Siger",
+        "Rupert",
+        "Sherrinford"
+      ],
+      "answerIndex": 0,
+      "fact": "He appears in only a handful of the original stories, and is described as too indolent to verify his own deductions."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which protocol retrieves email while leaving messages stored on the server?",
+      "options": [
+        "IMAP",
+        "MIME",
+        "POP3",
+        "SMTP"
+      ],
+      "answerIndex": 0,
+      "fact": "It is why the same mailbox looks identical on a phone and a laptop. The older alternative downloads and deletes."
+    }
+  ]
+}

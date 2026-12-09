@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which New Deal programme put unemployed young men to work planting trees and building parks?",
-      "options": [
-        "The Civilian Conservation Corps",
-        "The National Recovery Administration",
-        "The Works Progress Administration",
-        "The Tennessee Valley Authority"
-      ],
-      "answerIndex": 0,
-      "fact": "It planted roughly three billion trees in nine years, and much of the trail and shelter infrastructure in US national parks still dates from it.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which 1803 Supreme Court case established the power of US courts to strike down laws?",
       "options": [
         "McCulloch v. Maryland",
@@ -258,19 +245,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which microscopic animal can survive vacuum, radiation and near-absolute-zero temperatures?",
-      "options": [
-        "The rotifer",
-        "The nematode",
-        "The copepod",
-        "The tardigrade"
-      ],
-      "answerIndex": 3,
-      "fact": "It survives by expelling almost all its water and suspending its metabolism, a state it can hold for years before rehydrating.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -483,19 +457,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which golfer holds the record for most professional major championships won?",
-      "options": [
-        "Arnold Palmer",
-        "Tiger Woods",
-        "Jack Nicklaus",
-        "Walter Hagen"
-      ],
-      "answerIndex": 2,
-      "fact": "He also finished runner-up in majors nineteen times, more often than anyone else has won them.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which boxing match between Muhammad Ali and George Foreman took place in Kinshasa in 1974?",
       "options": [
         "The Long Count Fight",
@@ -635,19 +596,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which singer released the surprise pandemic album Folklore in 2020?",
-      "options": [
-        "Billie Eilish",
-        "Lana Del Rey",
-        "Phoebe Bridgers",
-        "Taylor Swift"
-      ],
-      "answerIndex": 3,
-      "fact": "It was announced sixteen hours before release, breaking an industry habit of months-long promotional campaigns.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -860,19 +808,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which southern African country has Portuguese as its official language?",
-      "options": [
-        "Mozambique",
-        "Zimbabwe",
-        "Namibia",
-        "Zambia"
-      ],
-      "answerIndex": 0,
-      "fact": "It is the only country whose flag features a modern rifle, a relic of the independence war fought against the colonial power.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which is the smallest sovereign state in the world by area?",
       "options": [
         "Nauru",
@@ -999,19 +934,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "What is the name of Sherlock Holmes's older and reputedly cleverer brother?",
-      "options": [
-        "Rupert",
-        "Mycroft",
-        "Sherrinford",
-        "Siger"
-      ],
-      "answerIndex": 1,
-      "fact": "He appears in only a handful of the original stories, and is described as too indolent to verify his own deductions.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1233,19 +1155,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which protocol retrieves email while leaving messages stored on the server?",
-      "options": [
-        "POP3",
-        "IMAP",
-        "SMTP",
-        "MIME"
-      ],
-      "answerIndex": 1,
-      "fact": "It is why the same mailbox looks identical on a phone and a laptop. The older alternative downloads and deletes.",
       "source": "sepoct2026-refresh"
     },
     {
