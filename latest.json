@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which New Deal programme put unemployed young men to work planting trees and building parks?",
+      "prompt": "Which 1803 Supreme Court case established the power of US courts to strike down laws?",
       "options": [
-        "The National Recovery Administration",
-        "The Tennessee Valley Authority",
-        "The Civilian Conservation Corps",
-        "The Works Progress Administration"
+        "Dred Scott v. Sandford",
+        "Gibbons v. Ogden",
+        "Marbury v. Madison",
+        "McCulloch v. Maryland"
       ],
       "answerIndex": 2,
-      "fact": "It planted roughly three billion trees in nine years, and much of the trail and shelter infrastructure in US national parks still dates from it."
+      "fact": "The court claimed the principle while ruling against the plaintiff, which left the Jefferson administration nothing to defy."
     },
     {
       "category": "Science",
-      "prompt": "Which microscopic animal can survive vacuum, radiation and near-absolute-zero temperatures?",
+      "prompt": "Which sense lets a shark find a fish buried in sand without seeing, smelling or hearing it?",
       "options": [
-        "The nematode",
-        "The copepod",
-        "The rotifer",
-        "The tardigrade"
+        "Electroreception",
+        "Echolocation",
+        "Thermoreception",
+        "Magnetoreception"
       ],
-      "answerIndex": 3,
-      "fact": "It survives by expelling almost all its water and suspending its metabolism, a state it can hold for years before rehydrating."
+      "answerIndex": 0,
+      "fact": "The sensing is done by jelly-filled pores clustered around the snout, called the ampullae of Lorenzini."
     },
     {
       "category": "Sports",
-      "prompt": "Which golfer holds the record for most professional major championships won?",
+      "prompt": "Which boxing match between Muhammad Ali and George Foreman took place in Kinshasa in 1974?",
       "options": [
-        "Tiger Woods",
-        "Jack Nicklaus",
-        "Walter Hagen",
-        "Arnold Palmer"
+        "The Long Count Fight",
+        "The Rumble in the Jungle",
+        "The Thrilla in Manila",
+        "The Fight of the Century"
       ],
       "answerIndex": 1,
-      "fact": "He also finished runner-up in majors nineteen times, more often than anyone else has won them."
+      "fact": "The challenger spent seven rounds absorbing punches against the ropes to drain his opponent, a tactic later called rope-a-dope."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which singer released the surprise pandemic album Folklore in 2020?",
+      "prompt": "Which rapper released the 2015 album To Pimp a Butterfly?",
       "options": [
-        "Phoebe Bridgers",
-        "Lana Del Rey",
-        "Billie Eilish",
-        "Taylor Swift"
+        "Tyler, the Creator",
+        "Kanye West",
+        "Kendrick Lamar",
+        "J. Cole"
       ],
-      "answerIndex": 3,
-      "fact": "It was announced sixteen hours before release, breaking an industry habit of months-long promotional campaigns."
+      "answerIndex": 2,
+      "fact": "He later became the first artist outside jazz or classical music to win the Pulitzer Prize for Music."
     },
     {
       "category": "Geography",
-      "prompt": "Which southern African country has Portuguese as its official language?",
+      "prompt": "Which is the smallest sovereign state in the world by area?",
       "options": [
-        "Namibia",
-        "Mozambique",
-        "Zimbabwe",
-        "Zambia"
+        "San Marino",
+        "Nauru",
+        "Monaco",
+        "Vatican City"
       ],
-      "answerIndex": 1,
-      "fact": "It is the only country whose flag features a modern rifle, a relic of the independence war fought against the colonial power."
+      "answerIndex": 3,
+      "fact": "At about 49 hectares it is smaller than many city parks, and it has no hospital, so nobody is officially born there."
     },
     {
       "category": "Literature",
-      "prompt": "What is the name of Sherlock Holmes's older and reputedly cleverer brother?",
+      "prompt": "Which author wrote the Wheel of Time fantasy series?",
       "options": [
-        "Mycroft",
-        "Siger",
-        "Rupert",
-        "Sherrinford"
+        "David Eddings",
+        "Terry Goodkind",
+        "Raymond E. Feist",
+        "Robert Jordan"
       ],
-      "answerIndex": 0,
-      "fact": "He appears in only a handful of the original stories, and is described as too indolent to verify his own deductions."
+      "answerIndex": 3,
+      "fact": "He died with the final volume unwritten, leaving notes and dictated recordings that another novelist used to finish it in three books."
     },
     {
       "category": "Technology",
-      "prompt": "Which protocol retrieves email while leaving messages stored on the server?",
+      "prompt": "Which DNS record type maps a hostname to an IPv4 address?",
       "options": [
-        "IMAP",
-        "MIME",
-        "POP3",
-        "SMTP"
+        "An MX record",
+        "An A record",
+        "A CNAME record",
+        "A TXT record"
       ],
-      "answerIndex": 0,
-      "fact": "It is why the same mailbox looks identical on a phone and a laptop. The older alternative downloads and deletes."
+      "answerIndex": 1,
+      "fact": "The equivalent for IPv6 is called a quad-A record, because the address is four times longer."
     }
   ]
 }

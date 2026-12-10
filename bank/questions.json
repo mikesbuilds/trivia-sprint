@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which 1803 Supreme Court case established the power of US courts to strike down laws?",
-      "options": [
-        "McCulloch v. Maryland",
-        "Marbury v. Madison",
-        "Gibbons v. Ogden",
-        "Dred Scott v. Sandford"
-      ],
-      "answerIndex": 1,
-      "fact": "The court claimed the principle while ruling against the plaintiff, which left the Jefferson administration nothing to defy.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "The first women's rights convention in the United States was held in 1848 in which state?",
       "options": [
         "Ohio",
@@ -245,19 +232,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which sense lets a shark find a fish buried in sand without seeing, smelling or hearing it?",
-      "options": [
-        "Electroreception",
-        "Thermoreception",
-        "Magnetoreception",
-        "Echolocation"
-      ],
-      "answerIndex": 0,
-      "fact": "The sensing is done by jelly-filled pores clustered around the snout, called the ampullae of Lorenzini.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -457,19 +431,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which boxing match between Muhammad Ali and George Foreman took place in Kinshasa in 1974?",
-      "options": [
-        "The Long Count Fight",
-        "The Thrilla in Manila",
-        "The Fight of the Century",
-        "The Rumble in the Jungle"
-      ],
-      "answerIndex": 3,
-      "fact": "The challenger spent seven rounds absorbing punches against the ropes to drain his opponent, a tactic later called rope-a-dope.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which American won the world chess championship in Reykjavik in 1972?",
       "options": [
         "Bobby Fischer",
@@ -596,19 +557,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which rapper released the 2015 album To Pimp a Butterfly?",
-      "options": [
-        "Kendrick Lamar",
-        "Tyler, the Creator",
-        "J. Cole",
-        "Kanye West"
-      ],
-      "answerIndex": 0,
-      "fact": "He later became the first artist outside jazz or classical music to win the Pulitzer Prize for Music.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -808,19 +756,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which is the smallest sovereign state in the world by area?",
-      "options": [
-        "Nauru",
-        "Monaco",
-        "Vatican City",
-        "San Marino"
-      ],
-      "answerIndex": 2,
-      "fact": "At about 49 hectares it is smaller than many city parks, and it has no hospital, so nobody is officially born there.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which US city is nicknamed the Motor City?",
       "options": [
         "Flint",
@@ -934,19 +869,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which author wrote the Wheel of Time fantasy series?",
-      "options": [
-        "Terry Goodkind",
-        "David Eddings",
-        "Robert Jordan",
-        "Raymond E. Feist"
-      ],
-      "answerIndex": 2,
-      "fact": "He died with the final volume unwritten, leaving notes and dictated recordings that another novelist used to finish it in three books.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1155,19 +1077,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which DNS record type maps a hostname to an IPv4 address?",
-      "options": [
-        "A TXT record",
-        "An MX record",
-        "An A record",
-        "A CNAME record"
-      ],
-      "answerIndex": 2,
-      "fact": "The equivalent for IPv6 is called a quad-A record, because the address is four times longer.",
       "source": "sepoct2026-refresh"
     },
     {

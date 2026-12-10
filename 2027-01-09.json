@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-09",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which 1803 Supreme Court case established the power of US courts to strike down laws?",
+      "options": [
+        "Dred Scott v. Sandford",
+        "Gibbons v. Ogden",
+        "Marbury v. Madison",
+        "McCulloch v. Maryland"
+      ],
+      "answerIndex": 2,
+      "fact": "The court claimed the principle while ruling against the plaintiff, which left the Jefferson administration nothing to defy."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which sense lets a shark find a fish buried in sand without seeing, smelling or hearing it?",
+      "options": [
+        "Electroreception",
+        "Echolocation",
+        "Thermoreception",
+        "Magnetoreception"
+      ],
+      "answerIndex": 0,
+      "fact": "The sensing is done by jelly-filled pores clustered around the snout, called the ampullae of Lorenzini."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which boxing match between Muhammad Ali and George Foreman took place in Kinshasa in 1974?",
+      "options": [
+        "The Long Count Fight",
+        "The Rumble in the Jungle",
+        "The Thrilla in Manila",
+        "The Fight of the Century"
+      ],
+      "answerIndex": 1,
+      "fact": "The challenger spent seven rounds absorbing punches against the ropes to drain his opponent, a tactic later called rope-a-dope."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which rapper released the 2015 album To Pimp a Butterfly?",
+      "options": [
+        "Tyler, the Creator",
+        "Kanye West",
+        "Kendrick Lamar",
+        "J. Cole"
+      ],
+      "answerIndex": 2,
+      "fact": "He later became the first artist outside jazz or classical music to win the Pulitzer Prize for Music."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which is the smallest sovereign state in the world by area?",
+      "options": [
+        "San Marino",
+        "Nauru",
+        "Monaco",
+        "Vatican City"
+      ],
+      "answerIndex": 3,
+      "fact": "At about 49 hectares it is smaller than many city parks, and it has no hospital, so nobody is officially born there."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which author wrote the Wheel of Time fantasy series?",
+      "options": [
+        "David Eddings",
+        "Terry Goodkind",
+        "Raymond E. Feist",
+        "Robert Jordan"
+      ],
+      "answerIndex": 3,
+      "fact": "He died with the final volume unwritten, leaving notes and dictated recordings that another novelist used to finish it in three books."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which DNS record type maps a hostname to an IPv4 address?",
+      "options": [
+        "An MX record",
+        "An A record",
+        "A CNAME record",
+        "A TXT record"
+      ],
+      "answerIndex": 1,
+      "fact": "The equivalent for IPv6 is called a quad-A record, because the address is four times longer."
+    }
+  ]
+}
