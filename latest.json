@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1803 Supreme Court case established the power of US courts to strike down laws?",
+      "prompt": "The first women's rights convention in the United States was held in 1848 in which state?",
       "options": [
-        "Dred Scott v. Sandford",
-        "Gibbons v. Ogden",
-        "Marbury v. Madison",
-        "McCulloch v. Maryland"
+        "Massachusetts",
+        "Pennsylvania",
+        "Ohio",
+        "New York"
       ],
-      "answerIndex": 2,
-      "fact": "The court claimed the principle while ruling against the plaintiff, which left the Jefferson administration nothing to defy."
+      "answerIndex": 3,
+      "fact": "Its declaration deliberately copied the wording of the Declaration of Independence, with two words added: and women."
     },
     {
       "category": "Science",
-      "prompt": "Which sense lets a shark find a fish buried in sand without seeing, smelling or hearing it?",
+      "prompt": "Which whale has a long spiral tusk that is in fact an overgrown tooth?",
       "options": [
-        "Electroreception",
-        "Echolocation",
-        "Thermoreception",
-        "Magnetoreception"
+        "The minke",
+        "The narwhal",
+        "The pilot whale",
+        "The beluga"
       ],
-      "answerIndex": 0,
-      "fact": "The sensing is done by jelly-filled pores clustered around the snout, called the ampullae of Lorenzini."
+      "answerIndex": 1,
+      "fact": "The tusk is packed with nerve endings and appears to sense water salinity, making it less a weapon than an instrument."
     },
     {
       "category": "Sports",
-      "prompt": "Which boxing match between Muhammad Ali and George Foreman took place in Kinshasa in 1974?",
+      "prompt": "Which American won the world chess championship in Reykjavik in 1972?",
       "options": [
-        "The Long Count Fight",
-        "The Rumble in the Jungle",
-        "The Thrilla in Manila",
-        "The Fight of the Century"
+        "Paul Morphy",
+        "Larry Evans",
+        "Samuel Reshevsky",
+        "Bobby Fischer"
       ],
-      "answerIndex": 1,
-      "fact": "The challenger spent seven rounds absorbing punches against the ropes to drain his opponent, a tactic later called rope-a-dope."
+      "answerIndex": 3,
+      "fact": "He forfeited the second game in a dispute over cameras, then won from two games down against an opponent his federation had prepared for years."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which rapper released the 2015 album To Pimp a Butterfly?",
+      "prompt": "Which South Korean girl group released the single How You Like That in 2020?",
       "options": [
-        "Tyler, the Creator",
-        "Kanye West",
-        "Kendrick Lamar",
-        "J. Cole"
+        "Red Velvet",
+        "Blackpink",
+        "Twice",
+        "Itzy"
       ],
-      "answerIndex": 2,
-      "fact": "He later became the first artist outside jazz or classical music to win the Pulitzer Prize for Music."
+      "answerIndex": 1,
+      "fact": "They first played Coachella in 2019, and returned in 2023 as the first Asian act to headline the festival."
     },
     {
       "category": "Geography",
-      "prompt": "Which is the smallest sovereign state in the world by area?",
+      "prompt": "Which US city is nicknamed the Motor City?",
       "options": [
-        "San Marino",
-        "Nauru",
-        "Monaco",
-        "Vatican City"
+        "Cleveland",
+        "Pittsburgh",
+        "Detroit",
+        "Flint"
       ],
-      "answerIndex": 3,
-      "fact": "At about 49 hectares it is smaller than many city parks, and it has no hospital, so nobody is officially born there."
+      "answerIndex": 2,
+      "fact": "Its 2013 filing remains the largest municipal bankruptcy in US history."
     },
     {
       "category": "Literature",
-      "prompt": "Which author wrote the Wheel of Time fantasy series?",
+      "prompt": "Which author wrote the novel series A Song of Ice and Fire?",
       "options": [
-        "David Eddings",
-        "Terry Goodkind",
-        "Raymond E. Feist",
-        "Robert Jordan"
+        "George R. R. Martin",
+        "Brandon Sanderson",
+        "Joe Abercrombie",
+        "Patrick Rothfuss"
       ],
-      "answerIndex": 3,
-      "fact": "He died with the final volume unwritten, leaving notes and dictated recordings that another novelist used to finish it in three books."
+      "answerIndex": 0,
+      "fact": "He wrote for television for a decade first, and has said the series began as a deliberate attempt to write something unfilmable."
     },
     {
       "category": "Technology",
-      "prompt": "Which DNS record type maps a hostname to an IPv4 address?",
+      "prompt": "Roughly how many unique addresses does the IPv4 system allow?",
       "options": [
-        "An MX record",
-        "An A record",
-        "A CNAME record",
-        "A TXT record"
+        "4.3 billion",
+        "4.3 million",
+        "340 trillion",
+        "65,536"
       ],
-      "answerIndex": 1,
-      "fact": "The equivalent for IPv6 is called a quad-A record, because the address is four times longer."
+      "answerIndex": 0,
+      "fact": "They ran out in 2011. The successor scheme has enough addresses to assign trillions to every square millimetre of the Earth."
     }
   ]
 }

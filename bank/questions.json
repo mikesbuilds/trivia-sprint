@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "The first women's rights convention in the United States was held in 1848 in which state?",
-      "options": [
-        "Ohio",
-        "Pennsylvania",
-        "New York",
-        "Massachusetts"
-      ],
-      "answerIndex": 2,
-      "fact": "Its declaration deliberately copied the wording of the Declaration of Independence, with two words added: and women.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Soviet-led troops invaded Czechoslovakia in 1968 to end a period of liberalisation known as what?",
       "options": [
         "The Budapest Reforms",
@@ -232,19 +219,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which whale has a long spiral tusk that is in fact an overgrown tooth?",
-      "options": [
-        "The pilot whale",
-        "The narwhal",
-        "The beluga",
-        "The minke"
-      ],
-      "answerIndex": 1,
-      "fact": "The tusk is packed with nerve endings and appears to sense water salinity, making it less a weapon than an instrument.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -431,19 +405,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which American won the world chess championship in Reykjavik in 1972?",
-      "options": [
-        "Bobby Fischer",
-        "Paul Morphy",
-        "Samuel Reshevsky",
-        "Larry Evans"
-      ],
-      "answerIndex": 0,
-      "fact": "He forfeited the second game in a dispute over cameras, then won from two games down against an opponent his federation had prepared for years.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "What is the highest rank a sumo wrestler can attain?",
       "options": [
         "Ozeki",
@@ -557,19 +518,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which South Korean girl group released the single How You Like That in 2020?",
-      "options": [
-        "Itzy",
-        "Blackpink",
-        "Twice",
-        "Red Velvet"
-      ],
-      "answerIndex": 1,
-      "fact": "They first played Coachella in 2019, and returned in 2023 as the first Asian act to headline the festival.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -756,19 +704,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which US city is nicknamed the Motor City?",
-      "options": [
-        "Flint",
-        "Cleveland",
-        "Pittsburgh",
-        "Detroit"
-      ],
-      "answerIndex": 3,
-      "fact": "Its 2013 filing remains the largest municipal bankruptcy in US history.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which country contains the vast salt flat known as the Salar de Uyuni?",
       "options": [
         "Bolivia",
@@ -869,19 +804,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which author wrote the novel series A Song of Ice and Fire?",
-      "options": [
-        "Brandon Sanderson",
-        "Joe Abercrombie",
-        "Patrick Rothfuss",
-        "George R. R. Martin"
-      ],
-      "answerIndex": 3,
-      "fact": "He wrote for television for a decade first, and has said the series began as a deliberate attempt to write something unfilmable.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -1077,19 +999,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Roughly how many unique addresses does the IPv4 system allow?",
-      "options": [
-        "4.3 million",
-        "65,536",
-        "340 trillion",
-        "4.3 billion"
-      ],
-      "answerIndex": 3,
-      "fact": "They ran out in 2011. The successor scheme has enough addresses to assign trillions to every square millimetre of the Earth.",
       "source": "sepoct2026-refresh"
     },
     {

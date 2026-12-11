@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-10",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "The first women's rights convention in the United States was held in 1848 in which state?",
+      "options": [
+        "Massachusetts",
+        "Pennsylvania",
+        "Ohio",
+        "New York"
+      ],
+      "answerIndex": 3,
+      "fact": "Its declaration deliberately copied the wording of the Declaration of Independence, with two words added: and women."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which whale has a long spiral tusk that is in fact an overgrown tooth?",
+      "options": [
+        "The minke",
+        "The narwhal",
+        "The pilot whale",
+        "The beluga"
+      ],
+      "answerIndex": 1,
+      "fact": "The tusk is packed with nerve endings and appears to sense water salinity, making it less a weapon than an instrument."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which American won the world chess championship in Reykjavik in 1972?",
+      "options": [
+        "Paul Morphy",
+        "Larry Evans",
+        "Samuel Reshevsky",
+        "Bobby Fischer"
+      ],
+      "answerIndex": 3,
+      "fact": "He forfeited the second game in a dispute over cameras, then won from two games down against an opponent his federation had prepared for years."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which South Korean girl group released the single How You Like That in 2020?",
+      "options": [
+        "Red Velvet",
+        "Blackpink",
+        "Twice",
+        "Itzy"
+      ],
+      "answerIndex": 1,
+      "fact": "They first played Coachella in 2019, and returned in 2023 as the first Asian act to headline the festival."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which US city is nicknamed the Motor City?",
+      "options": [
+        "Cleveland",
+        "Pittsburgh",
+        "Detroit",
+        "Flint"
+      ],
+      "answerIndex": 2,
+      "fact": "Its 2013 filing remains the largest municipal bankruptcy in US history."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which author wrote the novel series A Song of Ice and Fire?",
+      "options": [
+        "George R. R. Martin",
+        "Brandon Sanderson",
+        "Joe Abercrombie",
+        "Patrick Rothfuss"
+      ],
+      "answerIndex": 0,
+      "fact": "He wrote for television for a decade first, and has said the series began as a deliberate attempt to write something unfilmable."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Roughly how many unique addresses does the IPv4 system allow?",
+      "options": [
+        "4.3 billion",
+        "4.3 million",
+        "340 trillion",
+        "65,536"
+      ],
+      "answerIndex": 0,
+      "fact": "They ran out in 2011. The successor scheme has enough addresses to assign trillions to every square millimetre of the Earth."
+    }
+  ]
+}
