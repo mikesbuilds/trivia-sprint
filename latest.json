@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "The first women's rights convention in the United States was held in 1848 in which state?",
+      "prompt": "Soviet-led troops invaded Czechoslovakia in 1968 to end a period of liberalisation known as what?",
       "options": [
-        "Massachusetts",
-        "Pennsylvania",
-        "Ohio",
-        "New York"
+        "The Velvet Revolution",
+        "The Prague Spring",
+        "The Budapest Reforms",
+        "The Thaw"
       ],
-      "answerIndex": 3,
-      "fact": "Its declaration deliberately copied the wording of the Declaration of Independence, with two words added: and women."
+      "answerIndex": 1,
+      "fact": "Its slogan was socialism with a human face. The reversal imposed afterwards was officially called normalisation."
     },
     {
       "category": "Science",
-      "prompt": "Which whale has a long spiral tusk that is in fact an overgrown tooth?",
+      "prompt": "Which apparent force deflects moving air and water because the Earth is rotating?",
       "options": [
-        "The minke",
-        "The narwhal",
-        "The pilot whale",
-        "The beluga"
+        "The Hall effect",
+        "The Coriolis effect",
+        "The Magnus effect",
+        "The Joule-Thomson effect"
       ],
       "answerIndex": 1,
-      "fact": "The tusk is packed with nerve endings and appears to sense water salinity, making it less a weapon than an instrument."
+      "fact": "It sets the direction storms spin, which is opposite in the two hemispheres. It is far too weak to affect a draining bath."
     },
     {
       "category": "Sports",
-      "prompt": "Which American won the world chess championship in Reykjavik in 1972?",
+      "prompt": "What is the highest rank a sumo wrestler can attain?",
       "options": [
-        "Paul Morphy",
-        "Larry Evans",
-        "Samuel Reshevsky",
-        "Bobby Fischer"
+        "Sekiwake",
+        "Komusubi",
+        "Yokozuna",
+        "Ozeki"
       ],
-      "answerIndex": 3,
-      "fact": "He forfeited the second game in a dispute over cameras, then won from two games down against an opponent his federation had prepared for years."
+      "answerIndex": 2,
+      "fact": "Nobody at that rank can be demoted for losing. A wrestler who stops winning is expected to retire instead."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which South Korean girl group released the single How You Like That in 2020?",
+      "prompt": "Which Spanish series follows robbers in red jumpsuits occupying the Royal Mint?",
       "options": [
-        "Red Velvet",
-        "Blackpink",
-        "Twice",
-        "Itzy"
+        "Money Heist",
+        "The Innocent",
+        "Elite",
+        "Cable Girls"
       ],
-      "answerIndex": 1,
-      "fact": "They first played Coachella in 2019, and returned in 2023 as the first Asian act to headline the festival."
+      "answerIndex": 0,
+      "fact": "It was cancelled after a poor domestic run, then bought by a streaming service, recut into shorter episodes and became a global hit."
     },
     {
       "category": "Geography",
-      "prompt": "Which US city is nicknamed the Motor City?",
+      "prompt": "Which country contains the vast salt flat known as the Salar de Uyuni?",
       "options": [
-        "Cleveland",
-        "Pittsburgh",
-        "Detroit",
-        "Flint"
+        "Chile",
+        "Peru",
+        "Bolivia",
+        "Argentina"
       ],
       "answerIndex": 2,
-      "fact": "Its 2013 filing remains the largest municipal bankruptcy in US history."
+      "fact": "When a thin layer of water sits on it the flat becomes a near-perfect mirror, and satellites use it to calibrate their instruments."
     },
     {
       "category": "Literature",
-      "prompt": "Which author wrote the novel series A Song of Ice and Fire?",
+      "prompt": "Which author wrote Do Androids Dream of Electric Sheep?",
       "options": [
-        "George R. R. Martin",
-        "Brandon Sanderson",
-        "Joe Abercrombie",
-        "Patrick Rothfuss"
+        "Arthur C. Clarke",
+        "Robert Heinlein",
+        "Frank Herbert",
+        "Philip K. Dick"
       ],
-      "answerIndex": 0,
-      "fact": "He wrote for television for a decade first, and has said the series began as a deliberate attempt to write something unfilmable."
+      "answerIndex": 3,
+      "fact": "He died months before the film adaptation opened, having spent most of his career writing at speed for small paperback advances."
     },
     {
       "category": "Technology",
-      "prompt": "Roughly how many unique addresses does the IPv4 system allow?",
+      "prompt": "Which standard assigns a unique code point to every character in every writing system?",
       "options": [
-        "4.3 billion",
-        "4.3 million",
-        "340 trillion",
-        "65,536"
+        "Unicode",
+        "EBCDIC",
+        "ASCII",
+        "ISO-8859-1"
       ],
       "answerIndex": 0,
-      "fact": "They ran out in 2011. The successor scheme has enough addresses to assign trillions to every square millimetre of the Earth."
+      "fact": "It covers over 150 scripts including several that are extinct, and adding a new emoji requires a formal proposal and committee review."
     }
   ]
 }

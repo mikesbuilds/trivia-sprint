@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Soviet-led troops invaded Czechoslovakia in 1968 to end a period of liberalisation known as what?",
-      "options": [
-        "The Budapest Reforms",
-        "The Thaw",
-        "The Velvet Revolution",
-        "The Prague Spring"
-      ],
-      "answerIndex": 3,
-      "fact": "Its slogan was socialism with a human face. The reversal imposed afterwards was officially called normalisation.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which independent trade union emerged from a 1980 strike at the Gdansk shipyard?",
       "options": [
         "Solidarity",
@@ -219,19 +206,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which apparent force deflects moving air and water because the Earth is rotating?",
-      "options": [
-        "The Magnus effect",
-        "The Hall effect",
-        "The Coriolis effect",
-        "The Joule-Thomson effect"
-      ],
-      "answerIndex": 2,
-      "fact": "It sets the direction storms spin, which is opposite in the two hemispheres. It is far too weak to affect a draining bath.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -405,19 +379,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "What is the highest rank a sumo wrestler can attain?",
-      "options": [
-        "Ozeki",
-        "Yokozuna",
-        "Sekiwake",
-        "Komusubi"
-      ],
-      "answerIndex": 1,
-      "fact": "Nobody at that rank can be demoted for losing. A wrestler who stops winning is expected to retire instead.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which English hospital's 1948 games for injured veterans grew into the Paralympics?",
       "options": [
         "Guy's",
@@ -518,19 +479,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which Spanish series follows robbers in red jumpsuits occupying the Royal Mint?",
-      "options": [
-        "Elite",
-        "Cable Girls",
-        "Money Heist",
-        "The Innocent"
-      ],
-      "answerIndex": 2,
-      "fact": "It was cancelled after a poor domestic run, then bought by a streaming service, recut into shorter episodes and became a global hit.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -704,19 +652,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which country contains the vast salt flat known as the Salar de Uyuni?",
-      "options": [
-        "Bolivia",
-        "Argentina",
-        "Chile",
-        "Peru"
-      ],
-      "answerIndex": 0,
-      "fact": "When a thin layer of water sits on it the flat becomes a near-perfect mirror, and satellites use it to calibrate their instruments.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which country contains the granite towers of Torres del Paine?",
       "options": [
         "Norway",
@@ -804,19 +739,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which author wrote Do Androids Dream of Electric Sheep?",
-      "options": [
-        "Philip K. Dick",
-        "Robert Heinlein",
-        "Arthur C. Clarke",
-        "Frank Herbert"
-      ],
-      "answerIndex": 0,
-      "fact": "He died months before the film adaptation opened, having spent most of his career writing at speed for small paperback advances.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -999,19 +921,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which standard assigns a unique code point to every character in every writing system?",
-      "options": [
-        "Unicode",
-        "EBCDIC",
-        "ISO-8859-1",
-        "ASCII"
-      ],
-      "answerIndex": 0,
-      "fact": "It covers over 150 scripts including several that are extinct, and adding a new emoji requires a formal proposal and committee review.",
       "source": "sepoct2026-refresh"
     },
     {

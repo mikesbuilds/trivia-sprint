@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-11",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Soviet-led troops invaded Czechoslovakia in 1968 to end a period of liberalisation known as what?",
+      "options": [
+        "The Velvet Revolution",
+        "The Prague Spring",
+        "The Budapest Reforms",
+        "The Thaw"
+      ],
+      "answerIndex": 1,
+      "fact": "Its slogan was socialism with a human face. The reversal imposed afterwards was officially called normalisation."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which apparent force deflects moving air and water because the Earth is rotating?",
+      "options": [
+        "The Hall effect",
+        "The Coriolis effect",
+        "The Magnus effect",
+        "The Joule-Thomson effect"
+      ],
+      "answerIndex": 1,
+      "fact": "It sets the direction storms spin, which is opposite in the two hemispheres. It is far too weak to affect a draining bath."
+    },
+    {
+      "category": "Sports",
+      "prompt": "What is the highest rank a sumo wrestler can attain?",
+      "options": [
+        "Sekiwake",
+        "Komusubi",
+        "Yokozuna",
+        "Ozeki"
+      ],
+      "answerIndex": 2,
+      "fact": "Nobody at that rank can be demoted for losing. A wrestler who stops winning is expected to retire instead."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Spanish series follows robbers in red jumpsuits occupying the Royal Mint?",
+      "options": [
+        "Money Heist",
+        "The Innocent",
+        "Elite",
+        "Cable Girls"
+      ],
+      "answerIndex": 0,
+      "fact": "It was cancelled after a poor domestic run, then bought by a streaming service, recut into shorter episodes and became a global hit."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which country contains the vast salt flat known as the Salar de Uyuni?",
+      "options": [
+        "Chile",
+        "Peru",
+        "Bolivia",
+        "Argentina"
+      ],
+      "answerIndex": 2,
+      "fact": "When a thin layer of water sits on it the flat becomes a near-perfect mirror, and satellites use it to calibrate their instruments."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which author wrote Do Androids Dream of Electric Sheep?",
+      "options": [
+        "Arthur C. Clarke",
+        "Robert Heinlein",
+        "Frank Herbert",
+        "Philip K. Dick"
+      ],
+      "answerIndex": 3,
+      "fact": "He died months before the film adaptation opened, having spent most of his career writing at speed for small paperback advances."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which standard assigns a unique code point to every character in every writing system?",
+      "options": [
+        "Unicode",
+        "EBCDIC",
+        "ASCII",
+        "ISO-8859-1"
+      ],
+      "answerIndex": 0,
+      "fact": "It covers over 150 scripts including several that are extinct, and adding a new emoji requires a formal proposal and committee review."
+    }
+  ]
+}
