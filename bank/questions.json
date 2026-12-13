@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which independent trade union emerged from a 1980 strike at the Gdansk shipyard?",
-      "options": [
-        "Solidarity",
-        "Charter 77",
-        "The Free Trade Alliance",
-        "The Workers' Defence Committee"
-      ],
-      "answerIndex": 0,
-      "fact": "It became the first legally recognised free union in a Warsaw Pact country, and nine years later formed the bloc's first non-communist government.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which military alliance was formed in 1955 as the Eastern bloc's answer to NATO?",
       "options": [
         "The Cominform",
@@ -206,19 +193,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which periodic warming of the eastern Pacific disrupts weather worldwide?",
-      "options": [
-        "The polar vortex",
-        "The jet stream",
-        "The monsoon",
-        "El Nino"
-      ],
-      "answerIndex": 3,
-      "fact": "Peruvian fishermen named it after the Christ child because the warm water usually arrived around Christmas.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -379,19 +353,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which English hospital's 1948 games for injured veterans grew into the Paralympics?",
-      "options": [
-        "Guy's",
-        "Great Ormond Street",
-        "Stoke Mandeville",
-        "Addenbrooke's"
-      ],
-      "answerIndex": 2,
-      "fact": "They were deliberately staged on the opening day of the London Olympics, by a neurologist who treated sport as spinal rehabilitation.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which city hosted the 1968 Summer Olympics, where thin air helped shatter sprint records?",
       "options": [
         "Munich",
@@ -479,19 +440,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which television series follows the Roy family's fight over a media conglomerate?",
-      "options": [
-        "Billions",
-        "Industry",
-        "Empire",
-        "Succession"
-      ],
-      "answerIndex": 3,
-      "fact": "Its theme was written to sound like a grand orchestral piece played slightly wrong, mirroring a family with money but no dignity.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -652,19 +600,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which country contains the granite towers of Torres del Paine?",
-      "options": [
-        "Norway",
-        "Chile",
-        "New Zealand",
-        "Argentina"
-      ],
-      "answerIndex": 1,
-      "fact": "The park sits in Patagonia, where winds regularly exceed 100 kilometres per hour and blow lake spray uphill.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which country contains the temple plain of Bagan?",
       "options": [
         "Sri Lanka",
@@ -739,19 +674,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which 1950 collection gathered Isaac Asimov's stories built on his Three Laws?",
-      "options": [
-        "Stranger in a Strange Land",
-        "I, Robot",
-        "The Martian Chronicles",
-        "Childhood's End"
-      ],
-      "answerIndex": 1,
-      "fact": "The laws were devised partly as a rebuke to pulp stories in which machines simply turned on their creators.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -921,19 +843,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which data structure removes the most recently added item first?",
-      "options": [
-        "A heap",
-        "A stack",
-        "A linked list",
-        "A queue"
-      ],
-      "answerIndex": 1,
-      "fact": "It is how a program tracks nested function calls, which is why running out of room in it is called overflowing it.",
       "source": "sepoct2026-refresh"
     },
     {

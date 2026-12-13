@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Soviet-led troops invaded Czechoslovakia in 1968 to end a period of liberalisation known as what?",
+      "prompt": "Which independent trade union emerged from a 1980 strike at the Gdansk shipyard?",
       "options": [
-        "The Velvet Revolution",
-        "The Prague Spring",
-        "The Budapest Reforms",
-        "The Thaw"
+        "The Workers' Defence Committee",
+        "Solidarity",
+        "The Free Trade Alliance",
+        "Charter 77"
       ],
       "answerIndex": 1,
-      "fact": "Its slogan was socialism with a human face. The reversal imposed afterwards was officially called normalisation."
+      "fact": "It became the first legally recognised free union in a Warsaw Pact country, and nine years later formed the bloc's first non-communist government."
     },
     {
       "category": "Science",
-      "prompt": "Which apparent force deflects moving air and water because the Earth is rotating?",
+      "prompt": "Which periodic warming of the eastern Pacific disrupts weather worldwide?",
       "options": [
-        "The Hall effect",
-        "The Coriolis effect",
-        "The Magnus effect",
-        "The Joule-Thomson effect"
+        "El Nino",
+        "The polar vortex",
+        "The jet stream",
+        "The monsoon"
       ],
-      "answerIndex": 1,
-      "fact": "It sets the direction storms spin, which is opposite in the two hemispheres. It is far too weak to affect a draining bath."
+      "answerIndex": 0,
+      "fact": "Peruvian fishermen named it after the Christ child because the warm water usually arrived around Christmas."
     },
     {
       "category": "Sports",
-      "prompt": "What is the highest rank a sumo wrestler can attain?",
+      "prompt": "Which English hospital's 1948 games for injured veterans grew into the Paralympics?",
       "options": [
-        "Sekiwake",
-        "Komusubi",
-        "Yokozuna",
-        "Ozeki"
+        "Addenbrooke's",
+        "Guy's",
+        "Great Ormond Street",
+        "Stoke Mandeville"
       ],
-      "answerIndex": 2,
-      "fact": "Nobody at that rank can be demoted for losing. A wrestler who stops winning is expected to retire instead."
+      "answerIndex": 3,
+      "fact": "They were deliberately staged on the opening day of the London Olympics, by a neurologist who treated sport as spinal rehabilitation."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which Spanish series follows robbers in red jumpsuits occupying the Royal Mint?",
+      "prompt": "Which television series follows the Roy family's fight over a media conglomerate?",
       "options": [
-        "Money Heist",
-        "The Innocent",
-        "Elite",
-        "Cable Girls"
+        "Empire",
+        "Billions",
+        "Industry",
+        "Succession"
       ],
-      "answerIndex": 0,
-      "fact": "It was cancelled after a poor domestic run, then bought by a streaming service, recut into shorter episodes and became a global hit."
+      "answerIndex": 3,
+      "fact": "Its theme was written to sound like a grand orchestral piece played slightly wrong, mirroring a family with money but no dignity."
     },
     {
       "category": "Geography",
-      "prompt": "Which country contains the vast salt flat known as the Salar de Uyuni?",
+      "prompt": "Which country contains the granite towers of Torres del Paine?",
       "options": [
+        "Argentina",
+        "New Zealand",
         "Chile",
-        "Peru",
-        "Bolivia",
-        "Argentina"
+        "Norway"
       ],
       "answerIndex": 2,
-      "fact": "When a thin layer of water sits on it the flat becomes a near-perfect mirror, and satellites use it to calibrate their instruments."
+      "fact": "The park sits in Patagonia, where winds regularly exceed 100 kilometres per hour and blow lake spray uphill."
     },
     {
       "category": "Literature",
-      "prompt": "Which author wrote Do Androids Dream of Electric Sheep?",
+      "prompt": "Which 1950 collection gathered Isaac Asimov's stories built on his Three Laws?",
       "options": [
-        "Arthur C. Clarke",
-        "Robert Heinlein",
-        "Frank Herbert",
-        "Philip K. Dick"
+        "Stranger in a Strange Land",
+        "The Martian Chronicles",
+        "I, Robot",
+        "Childhood's End"
       ],
-      "answerIndex": 3,
-      "fact": "He died months before the film adaptation opened, having spent most of his career writing at speed for small paperback advances."
+      "answerIndex": 2,
+      "fact": "The laws were devised partly as a rebuke to pulp stories in which machines simply turned on their creators."
     },
     {
       "category": "Technology",
-      "prompt": "Which standard assigns a unique code point to every character in every writing system?",
+      "prompt": "Which data structure removes the most recently added item first?",
       "options": [
-        "Unicode",
-        "EBCDIC",
-        "ASCII",
-        "ISO-8859-1"
+        "A stack",
+        "A heap",
+        "A queue",
+        "A linked list"
       ],
       "answerIndex": 0,
-      "fact": "It covers over 150 scripts including several that are extinct, and adding a new emoji requires a formal proposal and committee review."
+      "fact": "It is how a program tracks nested function calls, which is why running out of room in it is called overflowing it."
     }
   ]
 }
