@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which independent trade union emerged from a 1980 strike at the Gdansk shipyard?",
+      "prompt": "Which military alliance was formed in 1955 as the Eastern bloc's answer to NATO?",
       "options": [
-        "The Workers' Defence Committee",
-        "Solidarity",
-        "The Free Trade Alliance",
-        "Charter 77"
+        "The Molotov Alliance",
+        "Comecon",
+        "The Cominform",
+        "The Warsaw Pact"
       ],
-      "answerIndex": 1,
-      "fact": "It became the first legally recognised free union in a Warsaw Pact country, and nine years later formed the bloc's first non-communist government."
+      "answerIndex": 3,
+      "fact": "It was signed days after West Germany joined NATO, and its only joint military operation was against one of its own members."
     },
     {
       "category": "Science",
-      "prompt": "Which periodic warming of the eastern Pacific disrupts weather worldwide?",
+      "prompt": "Which dating technique relies on an isotope that living things stop absorbing when they die?",
       "options": [
-        "El Nino",
-        "The polar vortex",
-        "The jet stream",
-        "The monsoon"
+        "Radiocarbon dating",
+        "Dendrochronology",
+        "Potassium-argon dating",
+        "Thermoluminescence"
       ],
       "answerIndex": 0,
-      "fact": "Peruvian fishermen named it after the Christ child because the warm water usually arrived around Christmas."
+      "fact": "It only works back about 50,000 years. Beyond that too little of the isotope remains to measure against the background."
     },
     {
       "category": "Sports",
-      "prompt": "Which English hospital's 1948 games for injured veterans grew into the Paralympics?",
+      "prompt": "Which city hosted the 1968 Summer Olympics, where thin air helped shatter sprint records?",
       "options": [
-        "Addenbrooke's",
-        "Guy's",
-        "Great Ormond Street",
-        "Stoke Mandeville"
+        "Munich",
+        "Mexico City",
+        "Montreal",
+        "Tokyo"
       ],
-      "answerIndex": 3,
-      "fact": "They were deliberately staged on the opening day of the London Olympics, by a neurologist who treated sport as spinal rehabilitation."
+      "answerIndex": 1,
+      "fact": "At 2,240 metres the air resistance drop favoured sprints and jumps, but distance runners suffered badly in the same conditions."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which television series follows the Roy family's fight over a media conglomerate?",
+      "prompt": "Which toy line features robots that convert into vehicles?",
       "options": [
-        "Empire",
-        "Billions",
-        "Industry",
-        "Succession"
+        "Voltron",
+        "Zoids",
+        "Transformers",
+        "Gundam"
       ],
-      "answerIndex": 3,
-      "fact": "Its theme was written to sound like a grand orchestral piece played slightly wrong, mirroring a family with money but no dignity."
+      "answerIndex": 2,
+      "fact": "The toys existed first as two unrelated Japanese lines, and the whole mythology was written afterwards to connect them."
     },
     {
       "category": "Geography",
-      "prompt": "Which country contains the granite towers of Torres del Paine?",
+      "prompt": "Which country contains the temple plain of Bagan?",
       "options": [
-        "Argentina",
-        "New Zealand",
-        "Chile",
-        "Norway"
+        "Laos",
+        "Sri Lanka",
+        "Thailand",
+        "Myanmar"
       ],
-      "answerIndex": 2,
-      "fact": "The park sits in Patagonia, where winds regularly exceed 100 kilometres per hour and blow lake spray uphill."
+      "answerIndex": 3,
+      "fact": "More than 2,000 brick temples still stand across the plain, out of an estimated 10,000 built between the 11th and 13th centuries."
     },
     {
       "category": "Literature",
-      "prompt": "Which 1950 collection gathered Isaac Asimov's stories built on his Three Laws?",
+      "prompt": "Which Polish author wrote the novel Solaris?",
       "options": [
-        "Stranger in a Strange Land",
-        "The Martian Chronicles",
-        "I, Robot",
-        "Childhood's End"
+        "Stanislaw Lem",
+        "Bruno Schulz",
+        "Czeslaw Milosz",
+        "Witold Gombrowicz"
       ],
-      "answerIndex": 2,
-      "fact": "The laws were devised partly as a rebuke to pulp stories in which machines simply turned on their creators."
+      "answerIndex": 0,
+      "fact": "He disliked both film adaptations, saying neither director grasped that the point was an intelligence humans cannot communicate with at all."
     },
     {
       "category": "Technology",
-      "prompt": "Which data structure removes the most recently added item first?",
+      "prompt": "Which search technique repeatedly halves a sorted list to find a value?",
       "options": [
-        "A stack",
-        "A heap",
-        "A queue",
-        "A linked list"
+        "Hash lookup",
+        "Binary search",
+        "Depth-first search",
+        "Linear search"
       ],
-      "answerIndex": 0,
-      "fact": "It is how a program tracks nested function calls, which is why running out of room in it is called overflowing it."
+      "answerIndex": 1,
+      "fact": "It finds one item among a billion in about 30 comparisons, but only if the list was sorted first."
     }
   ]
 }

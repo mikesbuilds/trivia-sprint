@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which military alliance was formed in 1955 as the Eastern bloc's answer to NATO?",
-      "options": [
-        "The Cominform",
-        "The Warsaw Pact",
-        "Comecon",
-        "The Molotov Alliance"
-      ],
-      "answerIndex": 1,
-      "fact": "It was signed days after West Germany joined NATO, and its only joint military operation was against one of its own members.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which battle of 732 halted Umayyad expansion into Frankish territory?",
       "options": [
         "The Battle of Roncevaux Pass",
@@ -193,19 +180,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which dating technique relies on an isotope that living things stop absorbing when they die?",
-      "options": [
-        "Radiocarbon dating",
-        "Potassium-argon dating",
-        "Dendrochronology",
-        "Thermoluminescence"
-      ],
-      "answerIndex": 0,
-      "fact": "It only works back about 50,000 years. Beyond that too little of the isotope remains to measure against the background.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -353,19 +327,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which city hosted the 1968 Summer Olympics, where thin air helped shatter sprint records?",
-      "options": [
-        "Munich",
-        "Tokyo",
-        "Montreal",
-        "Mexico City"
-      ],
-      "answerIndex": 3,
-      "fact": "At 2,240 metres the air resistance drop favoured sprints and jumps, but distance runners suffered badly in the same conditions.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which team won the 2019 Cricket World Cup final on a boundary countback?",
       "options": [
         "England",
@@ -440,19 +401,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which toy line features robots that convert into vehicles?",
-      "options": [
-        "Transformers",
-        "Voltron",
-        "Gundam",
-        "Zoids"
-      ],
-      "answerIndex": 0,
-      "fact": "The toys existed first as two unrelated Japanese lines, and the whole mythology was written afterwards to connect them.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -600,19 +548,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which country contains the temple plain of Bagan?",
-      "options": [
-        "Sri Lanka",
-        "Thailand",
-        "Myanmar",
-        "Laos"
-      ],
-      "answerIndex": 2,
-      "fact": "More than 2,000 brick temples still stand across the plain, out of an estimated 10,000 built between the 11th and 13th centuries.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which country has the most pyramids in the world?",
       "options": [
         "Sudan",
@@ -674,19 +609,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Polish author wrote the novel Solaris?",
-      "options": [
-        "Czeslaw Milosz",
-        "Witold Gombrowicz",
-        "Stanislaw Lem",
-        "Bruno Schulz"
-      ],
-      "answerIndex": 2,
-      "fact": "He disliked both film adaptations, saying neither director grasped that the point was an intelligence humans cannot communicate with at all.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -843,19 +765,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which search technique repeatedly halves a sorted list to find a value?",
-      "options": [
-        "Hash lookup",
-        "Linear search",
-        "Binary search",
-        "Depth-first search"
-      ],
-      "answerIndex": 2,
-      "fact": "It finds one item among a billion in about 30 comparisons, but only if the list was sorted first.",
       "source": "sepoct2026-refresh"
     },
     {

@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-13",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which military alliance was formed in 1955 as the Eastern bloc's answer to NATO?",
+      "options": [
+        "The Molotov Alliance",
+        "Comecon",
+        "The Cominform",
+        "The Warsaw Pact"
+      ],
+      "answerIndex": 3,
+      "fact": "It was signed days after West Germany joined NATO, and its only joint military operation was against one of its own members."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which dating technique relies on an isotope that living things stop absorbing when they die?",
+      "options": [
+        "Radiocarbon dating",
+        "Dendrochronology",
+        "Potassium-argon dating",
+        "Thermoluminescence"
+      ],
+      "answerIndex": 0,
+      "fact": "It only works back about 50,000 years. Beyond that too little of the isotope remains to measure against the background."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which city hosted the 1968 Summer Olympics, where thin air helped shatter sprint records?",
+      "options": [
+        "Munich",
+        "Mexico City",
+        "Montreal",
+        "Tokyo"
+      ],
+      "answerIndex": 1,
+      "fact": "At 2,240 metres the air resistance drop favoured sprints and jumps, but distance runners suffered badly in the same conditions."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which toy line features robots that convert into vehicles?",
+      "options": [
+        "Voltron",
+        "Zoids",
+        "Transformers",
+        "Gundam"
+      ],
+      "answerIndex": 2,
+      "fact": "The toys existed first as two unrelated Japanese lines, and the whole mythology was written afterwards to connect them."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which country contains the temple plain of Bagan?",
+      "options": [
+        "Laos",
+        "Sri Lanka",
+        "Thailand",
+        "Myanmar"
+      ],
+      "answerIndex": 3,
+      "fact": "More than 2,000 brick temples still stand across the plain, out of an estimated 10,000 built between the 11th and 13th centuries."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Polish author wrote the novel Solaris?",
+      "options": [
+        "Stanislaw Lem",
+        "Bruno Schulz",
+        "Czeslaw Milosz",
+        "Witold Gombrowicz"
+      ],
+      "answerIndex": 0,
+      "fact": "He disliked both film adaptations, saying neither director grasped that the point was an intelligence humans cannot communicate with at all."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which search technique repeatedly halves a sorted list to find a value?",
+      "options": [
+        "Hash lookup",
+        "Binary search",
+        "Depth-first search",
+        "Linear search"
+      ],
+      "answerIndex": 1,
+      "fact": "It finds one item among a billion in about 30 comparisons, but only if the list was sorted first."
+    }
+  ]
+}
