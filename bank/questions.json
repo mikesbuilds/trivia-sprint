@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which battle of 732 halted Umayyad expansion into Frankish territory?",
-      "options": [
-        "The Battle of Roncevaux Pass",
-        "The Battle of Lechfeld",
-        "The Battle of Tours",
-        "The Battle of Covadonga"
-      ],
-      "answerIndex": 2,
-      "fact": "The victory earned Charles Martel the nickname the Hammer, and gave his grandson Charlemagne the platform for an empire.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which sixth-century compilation ordered by Justinian became the foundation of law across much of Europe?",
       "options": [
         "The Salic Law",
@@ -180,19 +167,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which substance is thought to outweigh all the stars and gas in the universe, yet has never been directly detected?",
-      "options": [
-        "Neutrinos",
-        "Dark matter",
-        "Antimatter",
-        "Plasma"
-      ],
-      "answerIndex": 1,
-      "fact": "It was inferred because galaxies spin too fast to hold together on their visible mass alone, and would have flung themselves apart long ago.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -327,19 +301,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which team won the 2019 Cricket World Cup final on a boundary countback?",
-      "options": [
-        "England",
-        "New Zealand",
-        "India",
-        "Australia"
-      ],
-      "answerIndex": 0,
-      "fact": "The match and the super over both finished level, so the title went to whoever had hit more boundaries. The rule was scrapped afterwards.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which team won the first Super Bowl, played in January 1967?",
       "options": [
         "The Baltimore Colts",
@@ -401,19 +362,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which board game involves building settlements and trading wood, brick and ore?",
-      "options": [
-        "Carcassonne",
-        "Catan",
-        "Agricola",
-        "Ticket to Ride"
-      ],
-      "answerIndex": 1,
-      "fact": "Its designer was a dental technician who developed it over five years at his kitchen table, testing it on his family.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -548,19 +496,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which country has the most pyramids in the world?",
-      "options": [
-        "Sudan",
-        "Egypt",
-        "Peru",
-        "Mexico"
-      ],
-      "answerIndex": 0,
-      "fact": "The Nubian kingdoms built around twice as many as their northern neighbour, though theirs are smaller and much more steeply angled.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which sea's name literally means the middle of the land?",
       "options": [
         "The Baltic Sea",
@@ -609,19 +544,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Russian novel centres on a father's murder and the question of which son is guilty?",
-      "options": [
-        "A Hero of Our Time",
-        "Oblomov",
-        "Dead Souls",
-        "The Brothers Karamazov"
-      ],
-      "answerIndex": 3,
-      "fact": "Its author planned a sequel following the youngest brother twenty years on, and died four months after finishing the first part.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -765,19 +687,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which notation describes how an algorithm's cost grows as its input grows?",
-      "options": [
-        "Hungarian notation",
-        "Reverse Polish notation",
-        "Backus-Naur form",
-        "Big O notation"
-      ],
-      "answerIndex": 3,
-      "fact": "It deliberately ignores constant factors, which is why a theoretically worse algorithm sometimes wins on real hardware.",
       "source": "sepoct2026-refresh"
     },
     {

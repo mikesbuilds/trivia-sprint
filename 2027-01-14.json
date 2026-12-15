@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-14",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which battle of 732 halted Umayyad expansion into Frankish territory?",
+      "options": [
+        "The Battle of Roncevaux Pass",
+        "The Battle of Tours",
+        "The Battle of Covadonga",
+        "The Battle of Lechfeld"
+      ],
+      "answerIndex": 1,
+      "fact": "The victory earned Charles Martel the nickname the Hammer, and gave his grandson Charlemagne the platform for an empire."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which substance is thought to outweigh all the stars and gas in the universe, yet has never been directly detected?",
+      "options": [
+        "Antimatter",
+        "Plasma",
+        "Neutrinos",
+        "Dark matter"
+      ],
+      "answerIndex": 3,
+      "fact": "It was inferred because galaxies spin too fast to hold together on their visible mass alone, and would have flung themselves apart long ago."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which team won the 2019 Cricket World Cup final on a boundary countback?",
+      "options": [
+        "England",
+        "New Zealand",
+        "Australia",
+        "India"
+      ],
+      "answerIndex": 0,
+      "fact": "The match and the super over both finished level, so the title went to whoever had hit more boundaries. The rule was scrapped afterwards."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which board game involves building settlements and trading wood, brick and ore?",
+      "options": [
+        "Agricola",
+        "Ticket to Ride",
+        "Catan",
+        "Carcassonne"
+      ],
+      "answerIndex": 2,
+      "fact": "Its designer was a dental technician who developed it over five years at his kitchen table, testing it on his family."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which country has the most pyramids in the world?",
+      "options": [
+        "Peru",
+        "Egypt",
+        "Mexico",
+        "Sudan"
+      ],
+      "answerIndex": 3,
+      "fact": "The Nubian kingdoms built around twice as many as their northern neighbour, though theirs are smaller and much more steeply angled."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Russian novel centres on a father's murder and the question of which son is guilty?",
+      "options": [
+        "A Hero of Our Time",
+        "Oblomov",
+        "The Brothers Karamazov",
+        "Dead Souls"
+      ],
+      "answerIndex": 2,
+      "fact": "Its author planned a sequel following the youngest brother twenty years on, and died four months after finishing the first part."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which notation describes how an algorithm's cost grows as its input grows?",
+      "options": [
+        "Big O notation",
+        "Reverse Polish notation",
+        "Backus-Naur form",
+        "Hungarian notation"
+      ],
+      "answerIndex": 0,
+      "fact": "It deliberately ignores constant factors, which is why a theoretically worse algorithm sometimes wins on real hardware."
+    }
+  ]
+}

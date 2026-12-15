@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-13",
+  "date": "2027-01-14",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which military alliance was formed in 1955 as the Eastern bloc's answer to NATO?",
+      "prompt": "Which battle of 732 halted Umayyad expansion into Frankish territory?",
       "options": [
-        "The Molotov Alliance",
-        "Comecon",
-        "The Cominform",
-        "The Warsaw Pact"
+        "The Battle of Roncevaux Pass",
+        "The Battle of Tours",
+        "The Battle of Covadonga",
+        "The Battle of Lechfeld"
       ],
-      "answerIndex": 3,
-      "fact": "It was signed days after West Germany joined NATO, and its only joint military operation was against one of its own members."
+      "answerIndex": 1,
+      "fact": "The victory earned Charles Martel the nickname the Hammer, and gave his grandson Charlemagne the platform for an empire."
     },
     {
       "category": "Science",
-      "prompt": "Which dating technique relies on an isotope that living things stop absorbing when they die?",
+      "prompt": "Which substance is thought to outweigh all the stars and gas in the universe, yet has never been directly detected?",
       "options": [
-        "Radiocarbon dating",
-        "Dendrochronology",
-        "Potassium-argon dating",
-        "Thermoluminescence"
+        "Antimatter",
+        "Plasma",
+        "Neutrinos",
+        "Dark matter"
       ],
-      "answerIndex": 0,
-      "fact": "It only works back about 50,000 years. Beyond that too little of the isotope remains to measure against the background."
+      "answerIndex": 3,
+      "fact": "It was inferred because galaxies spin too fast to hold together on their visible mass alone, and would have flung themselves apart long ago."
     },
     {
       "category": "Sports",
-      "prompt": "Which city hosted the 1968 Summer Olympics, where thin air helped shatter sprint records?",
+      "prompt": "Which team won the 2019 Cricket World Cup final on a boundary countback?",
       "options": [
-        "Munich",
-        "Mexico City",
-        "Montreal",
-        "Tokyo"
+        "England",
+        "New Zealand",
+        "Australia",
+        "India"
       ],
-      "answerIndex": 1,
-      "fact": "At 2,240 metres the air resistance drop favoured sprints and jumps, but distance runners suffered badly in the same conditions."
+      "answerIndex": 0,
+      "fact": "The match and the super over both finished level, so the title went to whoever had hit more boundaries. The rule was scrapped afterwards."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which toy line features robots that convert into vehicles?",
+      "prompt": "Which board game involves building settlements and trading wood, brick and ore?",
       "options": [
-        "Voltron",
-        "Zoids",
-        "Transformers",
-        "Gundam"
+        "Agricola",
+        "Ticket to Ride",
+        "Catan",
+        "Carcassonne"
       ],
       "answerIndex": 2,
-      "fact": "The toys existed first as two unrelated Japanese lines, and the whole mythology was written afterwards to connect them."
+      "fact": "Its designer was a dental technician who developed it over five years at his kitchen table, testing it on his family."
     },
     {
       "category": "Geography",
-      "prompt": "Which country contains the temple plain of Bagan?",
+      "prompt": "Which country has the most pyramids in the world?",
       "options": [
-        "Laos",
-        "Sri Lanka",
-        "Thailand",
-        "Myanmar"
+        "Peru",
+        "Egypt",
+        "Mexico",
+        "Sudan"
       ],
       "answerIndex": 3,
-      "fact": "More than 2,000 brick temples still stand across the plain, out of an estimated 10,000 built between the 11th and 13th centuries."
+      "fact": "The Nubian kingdoms built around twice as many as their northern neighbour, though theirs are smaller and much more steeply angled."
     },
     {
       "category": "Literature",
-      "prompt": "Which Polish author wrote the novel Solaris?",
+      "prompt": "Which Russian novel centres on a father's murder and the question of which son is guilty?",
       "options": [
-        "Stanislaw Lem",
-        "Bruno Schulz",
-        "Czeslaw Milosz",
-        "Witold Gombrowicz"
+        "A Hero of Our Time",
+        "Oblomov",
+        "The Brothers Karamazov",
+        "Dead Souls"
       ],
-      "answerIndex": 0,
-      "fact": "He disliked both film adaptations, saying neither director grasped that the point was an intelligence humans cannot communicate with at all."
+      "answerIndex": 2,
+      "fact": "Its author planned a sequel following the youngest brother twenty years on, and died four months after finishing the first part."
     },
     {
       "category": "Technology",
-      "prompt": "Which search technique repeatedly halves a sorted list to find a value?",
+      "prompt": "Which notation describes how an algorithm's cost grows as its input grows?",
       "options": [
-        "Hash lookup",
-        "Binary search",
-        "Depth-first search",
-        "Linear search"
+        "Big O notation",
+        "Reverse Polish notation",
+        "Backus-Naur form",
+        "Hungarian notation"
       ],
-      "answerIndex": 1,
-      "fact": "It finds one item among a billion in about 30 comparisons, but only if the list was sorted first."
+      "answerIndex": 0,
+      "fact": "It deliberately ignores constant factors, which is why a theoretically worse algorithm sometimes wins on real hardware."
     }
   ]
 }
