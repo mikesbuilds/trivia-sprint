@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-14",
+  "date": "2027-01-15",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which battle of 732 halted Umayyad expansion into Frankish territory?",
+      "prompt": "Which sixth-century compilation ordered by Justinian became the foundation of law across much of Europe?",
       "options": [
-        "The Battle of Roncevaux Pass",
-        "The Battle of Tours",
-        "The Battle of Covadonga",
-        "The Battle of Lechfeld"
+        "The Twelve Tables",
+        "The Corpus Juris Civilis",
+        "The Salic Law",
+        "The Code of Hammurabi"
       ],
       "answerIndex": 1,
-      "fact": "The victory earned Charles Martel the nickname the Hammer, and gave his grandson Charlemagne the platform for an empire."
+      "fact": "Rediscovered in Italian universities five centuries later, it handed medieval lawyers an entire working legal system to argue from."
     },
     {
       "category": "Science",
-      "prompt": "Which substance is thought to outweigh all the stars and gas in the universe, yet has never been directly detected?",
+      "prompt": "Above which temperature does a magnetic material lose its permanent magnetism?",
       "options": [
-        "Antimatter",
-        "Plasma",
-        "Neutrinos",
-        "Dark matter"
+        "The triple point",
+        "The Curie point",
+        "The Debye temperature",
+        "The critical point"
       ],
-      "answerIndex": 3,
-      "fact": "It was inferred because galaxies spin too fast to hold together on their visible mass alone, and would have flung themselves apart long ago."
+      "answerIndex": 1,
+      "fact": "Heat randomises the aligned magnetic domains. Cooling the metal does not restore the alignment on its own."
     },
     {
       "category": "Sports",
-      "prompt": "Which team won the 2019 Cricket World Cup final on a boundary countback?",
+      "prompt": "Which team won the first Super Bowl, played in January 1967?",
       "options": [
-        "England",
-        "New Zealand",
-        "Australia",
-        "India"
+        "The Green Bay Packers",
+        "The New York Jets",
+        "The Kansas City Chiefs",
+        "The Baltimore Colts"
       ],
       "answerIndex": 0,
-      "fact": "The match and the super over both finished level, so the title went to whoever had hit more boundaries. The rule was scrapped afterwards."
+      "fact": "The game did not sell out, and the only surviving broadcast tape was recorded off television by a fan at home."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which board game involves building settlements and trading wood, brick and ore?",
+      "prompt": "Which theme park opened in Anaheim, California in 1955?",
       "options": [
-        "Agricola",
-        "Ticket to Ride",
-        "Catan",
-        "Carcassonne"
+        "Knott's Berry Farm",
+        "Universal Studios Hollywood",
+        "Six Flags Magic Mountain",
+        "Disneyland"
       ],
-      "answerIndex": 2,
-      "fact": "Its designer was a dental technician who developed it over five years at his kitchen table, testing it on his family."
+      "answerIndex": 3,
+      "fact": "The opening day was a disaster of counterfeit tickets, melting asphalt and broken water fountains, later known internally as Black Sunday."
     },
     {
       "category": "Geography",
-      "prompt": "Which country has the most pyramids in the world?",
+      "prompt": "Which sea's name literally means the middle of the land?",
       "options": [
-        "Peru",
-        "Egypt",
-        "Mexico",
-        "Sudan"
+        "The Coral Sea",
+        "The Caribbean Sea",
+        "The Mediterranean Sea",
+        "The Baltic Sea"
       ],
-      "answerIndex": 3,
-      "fact": "The Nubian kingdoms built around twice as many as their northern neighbour, though theirs are smaller and much more steeply angled."
+      "answerIndex": 2,
+      "fact": "It loses more water to evaporation than its rivers supply, so it is refilled by a constant inward current through a narrow western strait."
     },
     {
       "category": "Literature",
-      "prompt": "Which Russian novel centres on a father's murder and the question of which son is guilty?",
+      "prompt": "Which novel opens with the line The past is a foreign country?",
       "options": [
-        "A Hero of Our Time",
-        "Oblomov",
-        "The Brothers Karamazov",
-        "Dead Souls"
+        "A Handful of Dust",
+        "Brideshead Revisited",
+        "The Go-Between",
+        "The Line of Beauty"
       ],
       "answerIndex": 2,
-      "fact": "Its author planned a sequel following the youngest brother twenty years on, and died four months after finishing the first part."
+      "fact": "The line has been quoted so often in politics and history writing that it is frequently mistaken for a proverb."
     },
     {
       "category": "Technology",
-      "prompt": "Which notation describes how an algorithm's cost grows as its input grows?",
+      "prompt": "Which algorithm finds the shortest path from one node to all others in a weighted graph?",
       "options": [
-        "Big O notation",
-        "Reverse Polish notation",
-        "Backus-Naur form",
-        "Hungarian notation"
+        "Dijkstra's algorithm",
+        "The Ford-Fulkerson algorithm",
+        "Quicksort",
+        "Newton's method"
       ],
       "answerIndex": 0,
-      "fact": "It deliberately ignores constant factors, which is why a theoretically worse algorithm sometimes wins on real hardware."
+      "fact": "Its author devised it in about twenty minutes in a cafe, and later said the absence of pencil and paper forced him to keep it simple."
     }
   ]
 }

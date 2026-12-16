@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-15",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which sixth-century compilation ordered by Justinian became the foundation of law across much of Europe?",
+      "options": [
+        "The Twelve Tables",
+        "The Corpus Juris Civilis",
+        "The Salic Law",
+        "The Code of Hammurabi"
+      ],
+      "answerIndex": 1,
+      "fact": "Rediscovered in Italian universities five centuries later, it handed medieval lawyers an entire working legal system to argue from."
+    },
+    {
+      "category": "Science",
+      "prompt": "Above which temperature does a magnetic material lose its permanent magnetism?",
+      "options": [
+        "The triple point",
+        "The Curie point",
+        "The Debye temperature",
+        "The critical point"
+      ],
+      "answerIndex": 1,
+      "fact": "Heat randomises the aligned magnetic domains. Cooling the metal does not restore the alignment on its own."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which team won the first Super Bowl, played in January 1967?",
+      "options": [
+        "The Green Bay Packers",
+        "The New York Jets",
+        "The Kansas City Chiefs",
+        "The Baltimore Colts"
+      ],
+      "answerIndex": 0,
+      "fact": "The game did not sell out, and the only surviving broadcast tape was recorded off television by a fan at home."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which theme park opened in Anaheim, California in 1955?",
+      "options": [
+        "Knott's Berry Farm",
+        "Universal Studios Hollywood",
+        "Six Flags Magic Mountain",
+        "Disneyland"
+      ],
+      "answerIndex": 3,
+      "fact": "The opening day was a disaster of counterfeit tickets, melting asphalt and broken water fountains, later known internally as Black Sunday."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which sea's name literally means the middle of the land?",
+      "options": [
+        "The Coral Sea",
+        "The Caribbean Sea",
+        "The Mediterranean Sea",
+        "The Baltic Sea"
+      ],
+      "answerIndex": 2,
+      "fact": "It loses more water to evaporation than its rivers supply, so it is refilled by a constant inward current through a narrow western strait."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which novel opens with the line The past is a foreign country?",
+      "options": [
+        "A Handful of Dust",
+        "Brideshead Revisited",
+        "The Go-Between",
+        "The Line of Beauty"
+      ],
+      "answerIndex": 2,
+      "fact": "The line has been quoted so often in politics and history writing that it is frequently mistaken for a proverb."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which algorithm finds the shortest path from one node to all others in a weighted graph?",
+      "options": [
+        "Dijkstra's algorithm",
+        "The Ford-Fulkerson algorithm",
+        "Quicksort",
+        "Newton's method"
+      ],
+      "answerIndex": 0,
+      "fact": "Its author devised it in about twenty minutes in a cafe, and later said the absence of pencil and paper forced him to keep it simple."
+    }
+  ]
+}

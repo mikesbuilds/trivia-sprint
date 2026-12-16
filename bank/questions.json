@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which sixth-century compilation ordered by Justinian became the foundation of law across much of Europe?",
-      "options": [
-        "The Salic Law",
-        "The Code of Hammurabi",
-        "The Twelve Tables",
-        "The Corpus Juris Civilis"
-      ],
-      "answerIndex": 3,
-      "fact": "Rediscovered in Italian universities five centuries later, it handed medieval lawyers an entire working legal system to argue from.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which Egyptian ruler was shown in statues wearing a pharaoh's false beard despite being a woman?",
       "options": [
         "Hatshepsut",
@@ -167,19 +154,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Above which temperature does a magnetic material lose its permanent magnetism?",
-      "options": [
-        "The triple point",
-        "The critical point",
-        "The Curie point",
-        "The Debye temperature"
-      ],
-      "answerIndex": 2,
-      "fact": "Heat randomises the aligned magnetic domains. Cooling the metal does not restore the alignment on its own.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -301,19 +275,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which team won the first Super Bowl, played in January 1967?",
-      "options": [
-        "The Baltimore Colts",
-        "The Green Bay Packers",
-        "The Kansas City Chiefs",
-        "The New York Jets"
-      ],
-      "answerIndex": 1,
-      "fact": "The game did not sell out, and the only surviving broadcast tape was recorded off television by a fan at home.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which physical education instructor invented basketball in 1891 using two peach baskets?",
       "options": [
         "Amos Alonzo Stagg",
@@ -362,19 +323,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which theme park opened in Anaheim, California in 1955?",
-      "options": [
-        "Universal Studios Hollywood",
-        "Knott's Berry Farm",
-        "Disneyland",
-        "Six Flags Magic Mountain"
-      ],
-      "answerIndex": 2,
-      "fact": "The opening day was a disaster of counterfeit tickets, melting asphalt and broken water fountains, later known internally as Black Sunday.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -496,19 +444,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which sea's name literally means the middle of the land?",
-      "options": [
-        "The Baltic Sea",
-        "The Mediterranean Sea",
-        "The Coral Sea",
-        "The Caribbean Sea"
-      ],
-      "answerIndex": 1,
-      "fact": "It loses more water to evaporation than its rivers supply, so it is refilled by a constant inward current through a narrow western strait.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which country is the world's largest producer of palm oil?",
       "options": [
         "Malaysia",
@@ -544,19 +479,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which novel opens with the line The past is a foreign country?",
-      "options": [
-        "The Go-Between",
-        "The Line of Beauty",
-        "A Handful of Dust",
-        "Brideshead Revisited"
-      ],
-      "answerIndex": 0,
-      "fact": "The line has been quoted so often in politics and history writing that it is frequently mistaken for a proverb.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -687,19 +609,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which algorithm finds the shortest path from one node to all others in a weighted graph?",
-      "options": [
-        "Dijkstra's algorithm",
-        "The Ford-Fulkerson algorithm",
-        "Newton's method",
-        "Quicksort"
-      ],
-      "answerIndex": 0,
-      "fact": "Its author devised it in about twenty minutes in a cafe, and later said the absence of pencil and paper forced him to keep it simple.",
       "source": "sepoct2026-refresh"
     },
     {
