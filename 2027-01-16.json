@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-16",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Egyptian ruler was shown in statues wearing a pharaoh's false beard despite being a woman?",
+      "options": [
+        "Hatshepsut",
+        "Nefertiti",
+        "Twosret",
+        "Nefertari"
+      ],
+      "answerIndex": 0,
+      "fact": "Her successor had her name chiselled off monuments, which is why her twenty-year reign was only reconstructed in the nineteenth century."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which phenomenon lets certain materials carry current with zero resistance when cooled?",
+      "options": [
+        "Piezoelectricity",
+        "Superconductivity",
+        "Thermoelectricity",
+        "Superfluidity"
+      ],
+      "answerIndex": 1,
+      "fact": "Such a material also expels magnetic fields from its interior, which is what makes the floating-magnet demonstration possible."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which physical education instructor invented basketball in 1891 using two peach baskets?",
+      "options": [
+        "William Morgan",
+        "Walter Camp",
+        "Amos Alonzo Stagg",
+        "James Naismith"
+      ],
+      "answerIndex": 3,
+      "fact": "The bottoms of the baskets were left in at first, so someone had to fetch the ball down with a ladder after every score."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which site ranks posts by up and down votes within communities run by volunteer moderators?",
+      "options": [
+        "Tumblr",
+        "4chan",
+        "Reddit",
+        "Discord"
+      ],
+      "answerIndex": 2,
+      "fact": "Its founders seeded the early site with fake accounts posting to each other, so it would not look empty to real arrivals."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which country is the world's largest producer of palm oil?",
+      "options": [
+        "Indonesia",
+        "Thailand",
+        "Malaysia",
+        "Nigeria"
+      ],
+      "answerIndex": 0,
+      "fact": "The crop yields several times more oil per hectare than any alternative, which is exactly why the pressure on rainforest is so intense."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Zimbabwean author wrote the novel Nervous Conditions?",
+      "options": [
+        "Yvonne Vera",
+        "Tsitsi Dangarembga",
+        "Petina Gappah",
+        "Bessie Head"
+      ],
+      "answerIndex": 1,
+      "fact": "It was the first novel published in English by a Black Zimbabwean woman, and no local publisher would take it for four years."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which unsolved problem asks whether every quickly checkable answer is also quickly findable?",
+      "options": [
+        "The halting problem",
+        "Goldbach's conjecture",
+        "The travelling salesman problem",
+        "P versus NP"
+      ],
+      "answerIndex": 3,
+      "fact": "It carries a million-dollar prize. A proof that the two are equal would break most encryption in use today."
+    }
+  ]
+}

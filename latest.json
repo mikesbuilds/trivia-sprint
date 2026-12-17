@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-15",
+  "date": "2027-01-16",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which sixth-century compilation ordered by Justinian became the foundation of law across much of Europe?",
+      "prompt": "Which Egyptian ruler was shown in statues wearing a pharaoh's false beard despite being a woman?",
       "options": [
-        "The Twelve Tables",
-        "The Corpus Juris Civilis",
-        "The Salic Law",
-        "The Code of Hammurabi"
+        "Hatshepsut",
+        "Nefertiti",
+        "Twosret",
+        "Nefertari"
       ],
-      "answerIndex": 1,
-      "fact": "Rediscovered in Italian universities five centuries later, it handed medieval lawyers an entire working legal system to argue from."
+      "answerIndex": 0,
+      "fact": "Her successor had her name chiselled off monuments, which is why her twenty-year reign was only reconstructed in the nineteenth century."
     },
     {
       "category": "Science",
-      "prompt": "Above which temperature does a magnetic material lose its permanent magnetism?",
+      "prompt": "Which phenomenon lets certain materials carry current with zero resistance when cooled?",
       "options": [
-        "The triple point",
-        "The Curie point",
-        "The Debye temperature",
-        "The critical point"
+        "Piezoelectricity",
+        "Superconductivity",
+        "Thermoelectricity",
+        "Superfluidity"
       ],
       "answerIndex": 1,
-      "fact": "Heat randomises the aligned magnetic domains. Cooling the metal does not restore the alignment on its own."
+      "fact": "Such a material also expels magnetic fields from its interior, which is what makes the floating-magnet demonstration possible."
     },
     {
       "category": "Sports",
-      "prompt": "Which team won the first Super Bowl, played in January 1967?",
+      "prompt": "Which physical education instructor invented basketball in 1891 using two peach baskets?",
       "options": [
-        "The Green Bay Packers",
-        "The New York Jets",
-        "The Kansas City Chiefs",
-        "The Baltimore Colts"
+        "William Morgan",
+        "Walter Camp",
+        "Amos Alonzo Stagg",
+        "James Naismith"
       ],
-      "answerIndex": 0,
-      "fact": "The game did not sell out, and the only surviving broadcast tape was recorded off television by a fan at home."
+      "answerIndex": 3,
+      "fact": "The bottoms of the baskets were left in at first, so someone had to fetch the ball down with a ladder after every score."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which theme park opened in Anaheim, California in 1955?",
+      "prompt": "Which site ranks posts by up and down votes within communities run by volunteer moderators?",
       "options": [
-        "Knott's Berry Farm",
-        "Universal Studios Hollywood",
-        "Six Flags Magic Mountain",
-        "Disneyland"
+        "Tumblr",
+        "4chan",
+        "Reddit",
+        "Discord"
       ],
-      "answerIndex": 3,
-      "fact": "The opening day was a disaster of counterfeit tickets, melting asphalt and broken water fountains, later known internally as Black Sunday."
+      "answerIndex": 2,
+      "fact": "Its founders seeded the early site with fake accounts posting to each other, so it would not look empty to real arrivals."
     },
     {
       "category": "Geography",
-      "prompt": "Which sea's name literally means the middle of the land?",
+      "prompt": "Which country is the world's largest producer of palm oil?",
       "options": [
-        "The Coral Sea",
-        "The Caribbean Sea",
-        "The Mediterranean Sea",
-        "The Baltic Sea"
+        "Indonesia",
+        "Thailand",
+        "Malaysia",
+        "Nigeria"
       ],
-      "answerIndex": 2,
-      "fact": "It loses more water to evaporation than its rivers supply, so it is refilled by a constant inward current through a narrow western strait."
+      "answerIndex": 0,
+      "fact": "The crop yields several times more oil per hectare than any alternative, which is exactly why the pressure on rainforest is so intense."
     },
     {
       "category": "Literature",
-      "prompt": "Which novel opens with the line The past is a foreign country?",
+      "prompt": "Which Zimbabwean author wrote the novel Nervous Conditions?",
       "options": [
-        "A Handful of Dust",
-        "Brideshead Revisited",
-        "The Go-Between",
-        "The Line of Beauty"
+        "Yvonne Vera",
+        "Tsitsi Dangarembga",
+        "Petina Gappah",
+        "Bessie Head"
       ],
-      "answerIndex": 2,
-      "fact": "The line has been quoted so often in politics and history writing that it is frequently mistaken for a proverb."
+      "answerIndex": 1,
+      "fact": "It was the first novel published in English by a Black Zimbabwean woman, and no local publisher would take it for four years."
     },
     {
       "category": "Technology",
-      "prompt": "Which algorithm finds the shortest path from one node to all others in a weighted graph?",
+      "prompt": "Which unsolved problem asks whether every quickly checkable answer is also quickly findable?",
       "options": [
-        "Dijkstra's algorithm",
-        "The Ford-Fulkerson algorithm",
-        "Quicksort",
-        "Newton's method"
+        "The halting problem",
+        "Goldbach's conjecture",
+        "The travelling salesman problem",
+        "P versus NP"
       ],
-      "answerIndex": 0,
-      "fact": "Its author devised it in about twenty minutes in a cafe, and later said the absence of pencil and paper forced him to keep it simple."
+      "answerIndex": 3,
+      "fact": "It carries a million-dollar prize. A proof that the two are equal would break most encryption in use today."
     }
   ]
 }

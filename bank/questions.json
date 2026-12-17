@@ -132,19 +132,6 @@
     },
     {
       "category": "History",
-      "prompt": "Which Egyptian ruler was shown in statues wearing a pharaoh's false beard despite being a woman?",
-      "options": [
-        "Hatshepsut",
-        "Nefertiti",
-        "Twosret",
-        "Nefertari"
-      ],
-      "answerIndex": 0,
-      "fact": "Her successor had her name chiselled off monuments, which is why her twenty-year reign was only reconstructed in the nineteenth century.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
       "prompt": "Which West African ruler's 1324 pilgrimage to Mecca reportedly wrecked Egypt's gold price?",
       "options": [
         "Sundiata Keita",
@@ -154,19 +141,6 @@
       ],
       "answerIndex": 1,
       "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
-      "prompt": "Which phenomenon lets certain materials carry current with zero resistance when cooled?",
-      "options": [
-        "Thermoelectricity",
-        "Piezoelectricity",
-        "Superfluidity",
-        "Superconductivity"
-      ],
-      "answerIndex": 3,
-      "fact": "Such a material also expels magnetic fields from its interior, which is what makes the floating-magnet demonstration possible.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -275,19 +249,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which physical education instructor invented basketball in 1891 using two peach baskets?",
-      "options": [
-        "Amos Alonzo Stagg",
-        "Walter Camp",
-        "James Naismith",
-        "William Morgan"
-      ],
-      "answerIndex": 2,
-      "fact": "The bottoms of the baskets were left in at first, so someone had to fetch the ball down with a ladder after every score.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "In Formula One, what did the drag reduction system, used from 2011 to 2025, do to a car's rear wing?",
       "options": [
         "Adjusted the car's ride height",
@@ -323,19 +284,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which site ranks posts by up and down votes within communities run by volunteer moderators?",
-      "options": [
-        "Tumblr",
-        "4chan",
-        "Discord",
-        "Reddit"
-      ],
-      "answerIndex": 3,
-      "fact": "Its founders seeded the early site with fake accounts posting to each other, so it would not look empty to real arrivals.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -444,19 +392,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which country is the world's largest producer of palm oil?",
-      "options": [
-        "Malaysia",
-        "Nigeria",
-        "Indonesia",
-        "Thailand"
-      ],
-      "answerIndex": 2,
-      "fact": "The crop yields several times more oil per hectare than any alternative, which is exactly why the pressure on rainforest is so intense.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
       "prompt": "Most of the Rub al Khali, the world's largest continuous sand desert, lies in which country?",
       "options": [
         "Saudi Arabia",
@@ -479,19 +414,6 @@
       ],
       "answerIndex": 1,
       "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Zimbabwean author wrote the novel Nervous Conditions?",
-      "options": [
-        "Petina Gappah",
-        "Tsitsi Dangarembga",
-        "Yvonne Vera",
-        "Bessie Head"
-      ],
-      "answerIndex": 1,
-      "fact": "It was the first novel published in English by a Black Zimbabwean woman, and no local publisher would take it for four years.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -609,19 +531,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which unsolved problem asks whether every quickly checkable answer is also quickly findable?",
-      "options": [
-        "Goldbach's conjecture",
-        "P versus NP",
-        "The travelling salesman problem",
-        "The halting problem"
-      ],
-      "answerIndex": 1,
-      "fact": "It carries a million-dollar prize. A proof that the two are equal would break most encryption in use today.",
       "source": "sepoct2026-refresh"
     },
     {
