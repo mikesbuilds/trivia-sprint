@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-16",
+  "date": "2027-01-17",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Egyptian ruler was shown in statues wearing a pharaoh's false beard despite being a woman?",
+      "prompt": "Which West African ruler's 1324 pilgrimage to Mecca reportedly wrecked Egypt's gold price?",
       "options": [
-        "Hatshepsut",
-        "Nefertiti",
-        "Twosret",
-        "Nefertari"
+        "Mansa Musa",
+        "Sonni Ali",
+        "Sundiata Keita",
+        "Askia the Great"
       ],
       "answerIndex": 0,
-      "fact": "Her successor had her name chiselled off monuments, which is why her twenty-year reign was only reconstructed in the nineteenth century."
+      "fact": "He gave away so much gold passing through Cairo that its value there was still depressed a decade later."
     },
     {
       "category": "Science",
-      "prompt": "Which phenomenon lets certain materials carry current with zero resistance when cooled?",
+      "prompt": "Which copper-based molecule carries oxygen in the blood of crabs and octopuses?",
       "options": [
-        "Piezoelectricity",
-        "Superconductivity",
-        "Thermoelectricity",
-        "Superfluidity"
+        "Chlorophyll",
+        "Myoglobin",
+        "Ferritin",
+        "Haemocyanin"
       ],
-      "answerIndex": 1,
-      "fact": "Such a material also expels magnetic fields from its interior, which is what makes the floating-magnet demonstration possible."
+      "answerIndex": 3,
+      "fact": "Copper turns blue when it binds oxygen rather than red, which is why the blood of a live lobster is faintly blue."
     },
     {
       "category": "Sports",
-      "prompt": "Which physical education instructor invented basketball in 1891 using two peach baskets?",
+      "prompt": "In Formula One, what did the drag reduction system, used from 2011 to 2025, do to a car's rear wing?",
       "options": [
-        "William Morgan",
-        "Walter Camp",
-        "Amos Alonzo Stagg",
-        "James Naismith"
+        "Adjusted the car's ride height",
+        "Increased downforce in corners",
+        "Cooled the rear brakes",
+        "Opened a flap on the straights"
       ],
       "answerIndex": 3,
-      "fact": "The bottoms of the baskets were left in at first, so someone had to fetch the ball down with a ladder after every score."
+      "fact": "It could only be used within a second of the car ahead at set points on the track, so it aided overtaking without helping a leader escape."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which site ranks posts by up and down votes within communities run by volunteer moderators?",
+      "prompt": "Which animated series follows a washed-up 1990s sitcom star who happens to be an animal?",
       "options": [
-        "Tumblr",
-        "4chan",
-        "Reddit",
-        "Discord"
+        "BoJack Horseman",
+        "Archer",
+        "F is for Family",
+        "Rick and Morty"
       ],
-      "answerIndex": 2,
-      "fact": "Its founders seeded the early site with fake accounts posting to each other, so it would not look empty to real arrivals."
+      "answerIndex": 0,
+      "fact": "Its first six episodes were widely dismissed as an animal-pun comedy, which the writers had built deliberately as a setup."
     },
     {
       "category": "Geography",
-      "prompt": "Which country is the world's largest producer of palm oil?",
+      "prompt": "Most of the Rub al Khali, the world's largest continuous sand desert, lies in which country?",
       "options": [
-        "Indonesia",
-        "Thailand",
-        "Malaysia",
-        "Nigeria"
+        "Yemen",
+        "The United Arab Emirates",
+        "Saudi Arabia",
+        "Oman"
       ],
-      "answerIndex": 0,
-      "fact": "The crop yields several times more oil per hectare than any alternative, which is exactly why the pressure on rainforest is so intense."
+      "answerIndex": 2,
+      "fact": "Its name translates as the empty quarter. Dunes there reach 250 metres, and parts had no recorded crossing until the 1930s."
     },
     {
       "category": "Literature",
-      "prompt": "Which Zimbabwean author wrote the novel Nervous Conditions?",
+      "prompt": "Which Italian author wrote the Neapolitan Novels beginning with My Brilliant Friend?",
       "options": [
-        "Yvonne Vera",
-        "Tsitsi Dangarembga",
-        "Petina Gappah",
-        "Bessie Head"
+        "Elsa Morante",
+        "Elena Ferrante",
+        "Dacia Maraini",
+        "Natalia Ginzburg"
       ],
       "answerIndex": 1,
-      "fact": "It was the first novel published in English by a Black Zimbabwean woman, and no local publisher would take it for four years."
+      "fact": "The name is a pseudonym, and the author has said that books, once written, have no further need of their authors."
     },
     {
       "category": "Technology",
-      "prompt": "Which unsolved problem asks whether every quickly checkable answer is also quickly findable?",
+      "prompt": "Which computer defeated world chess champion Garry Kasparov in a 1997 match?",
       "options": [
-        "The halting problem",
-        "Goldbach's conjecture",
-        "The travelling salesman problem",
-        "P versus NP"
+        "Deep Thought",
+        "Deep Blue",
+        "Watson",
+        "Stockfish"
       ],
-      "answerIndex": 3,
-      "fact": "It carries a million-dollar prize. A proof that the two are equal would break most encryption in use today."
+      "answerIndex": 1,
+      "fact": "Its most unnerving move turned out to be a bug: the machine could not choose and picked at random, which its opponent read as deep strategy."
     }
   ]
 }
