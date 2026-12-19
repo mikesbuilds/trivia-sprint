@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-18",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Byzantine empress urged Justinian not to flee the Nika riots of 532?",
+      "options": [
+        "Anna Komnene",
+        "Irene",
+        "Zoe",
+        "Theodora"
+      ],
+      "answerIndex": 3,
+      "fact": "She reportedly told him that royalty makes a fine burial shroud. The riot was crushed, and the Hagia Sophia was rebuilt on the ashes it left."
+    },
+    {
+      "category": "Science",
+      "prompt": "What is the standard term for a study in which neither the patient nor the doctor knows who received treatment?",
+      "options": [
+        "A cohort study",
+        "A meta-analysis",
+        "A case-control study",
+        "A double-blind trial"
+      ],
+      "answerIndex": 3,
+      "fact": "Keeping the doctor in the dark matters as much as the patient, because expectation leaks into how symptoms get recorded."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which two sports were among those making their Olympic debut at the delayed Tokyo Games?",
+      "options": [
+        "Padel and flag football",
+        "Squash and netball",
+        "Skateboarding and sport climbing",
+        "Cricket and lacrosse"
+      ],
+      "answerIndex": 2,
+      "fact": "The medallists in the women's park skateboarding event were 19, 12 and 13 years old."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which designer introduced the New Look silhouette in 1947?",
+      "options": [
+        "Christian Dior",
+        "Hubert de Givenchy",
+        "Cristobal Balenciaga",
+        "Pierre Balmain"
+      ],
+      "answerIndex": 0,
+      "fact": "The full skirts used up to twenty metres of fabric, which drew protests in countries still under wartime rationing."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which country's territory includes the Svalbard archipelago?",
+      "options": [
+        "Norway",
+        "Iceland",
+        "Denmark",
+        "Russia"
+      ],
+      "answerIndex": 0,
+      "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which term describes a group of lines forming a unit within a poem?",
+      "options": [
+        "A metrical foot",
+        "A stanza",
+        "A caesura",
+        "An enjambment"
+      ],
+      "answerIndex": 1,
+      "fact": "The word comes from the Italian for room, and the idea of a poem as a building you move through survives in the term."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which program beat a world champion at Go in 2016?",
+      "options": [
+        "Pluribus",
+        "AlphaGo",
+        "Libratus",
+        "Deep Blue"
+      ],
+      "answerIndex": 1,
+      "fact": "Its own network rated the 37th move of game two a one-in-ten-thousand choice for a human, and it is now studied as a genuine innovation."
+    }
+  ]
+}

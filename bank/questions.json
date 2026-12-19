@@ -132,19 +132,6 @@
     },
     {
       "category": "Science",
-      "prompt": "What is the standard term for a study in which neither the patient nor the doctor knows who received treatment?",
-      "options": [
-        "A cohort study",
-        "A double-blind trial",
-        "A case-control study",
-        "A meta-analysis"
-      ],
-      "answerIndex": 1,
-      "fact": "Keeping the doctor in the dark matters as much as the patient, because expectation leaks into how symptoms get recorded.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
       "prompt": "Which constant gives the number of particles in one mole of a substance?",
       "options": [
         "The Boltzmann constant",
@@ -223,19 +210,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which two sports were among those making their Olympic debut at the delayed Tokyo Games?",
-      "options": [
-        "Skateboarding and sport climbing",
-        "Padel and flag football",
-        "Cricket and lacrosse",
-        "Squash and netball"
-      ],
-      "answerIndex": 0,
-      "fact": "The medallists in the women's park skateboarding event were 19, 12 and 13 years old.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which footballer has won the most Ballon d'Or awards?",
       "options": [
         "Johan Cruyff",
@@ -245,19 +219,6 @@
       ],
       "answerIndex": 1,
       "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which designer introduced the New Look silhouette in 1947?",
-      "options": [
-        "Cristobal Balenciaga",
-        "Christian Dior",
-        "Pierre Balmain",
-        "Hubert de Givenchy"
-      ],
-      "answerIndex": 1,
-      "fact": "The full skirts used up to twenty metres of fabric, which drew protests in countries still under wartime rationing.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -336,32 +297,6 @@
       ],
       "answerIndex": 3,
       "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Geography",
-      "prompt": "Which country's territory includes the Svalbard archipelago?",
-      "options": [
-        "Iceland",
-        "Norway",
-        "Denmark",
-        "Russia"
-      ],
-      "answerIndex": 1,
-      "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which term describes a group of lines forming a unit within a poem?",
-      "options": [
-        "A caesura",
-        "An enjambment",
-        "A metrical foot",
-        "A stanza"
-      ],
-      "answerIndex": 3,
-      "fact": "The word comes from the Italian for room, and the idea of a poem as a building you move through survives in the term.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -453,19 +388,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which program beat a world champion at Go in 2016?",
-      "options": [
-        "Libratus",
-        "Pluribus",
-        "Deep Blue",
-        "AlphaGo"
-      ],
-      "answerIndex": 3,
-      "fact": "Its own network rated the 37th move of game two a one-in-ten-thousand choice for a human, and it is now studied as a genuine innovation.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -649,19 +571,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Byzantine empress urged Justinian not to flee the Nika riots of 532?",
-      "options": [
-        "Theodora",
-        "Irene",
-        "Zoe",
-        "Anna Komnene"
-      ],
-      "answerIndex": 0,
-      "fact": "She reportedly told him that royalty makes a fine burial shroud. The riot was crushed, and the Hagia Sophia was rebuilt on the ashes it left.",
-      "source": "curated"
     },
     {
       "category": "History",
