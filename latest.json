@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-18",
+  "date": "2027-01-19",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Byzantine empress urged Justinian not to flee the Nika riots of 532?",
+      "prompt": "Which Polish king led the cavalry charge that lifted the 1683 siege of Vienna?",
       "options": [
-        "Anna Komnene",
-        "Irene",
-        "Zoe",
-        "Theodora"
+        "Sigismund III Vasa",
+        "John III Sobieski",
+        "Casimir the Great",
+        "Stephen Bathory"
       ],
-      "answerIndex": 3,
-      "fact": "She reportedly told him that royalty makes a fine burial shroud. The riot was crushed, and the Hagia Sophia was rebuilt on the ashes it left."
+      "answerIndex": 1,
+      "fact": "The charge of the winged hussars is often called the largest cavalry charge in history, and it marked the high tide of Ottoman expansion into Europe."
     },
     {
       "category": "Science",
-      "prompt": "What is the standard term for a study in which neither the patient nor the doctor knows who received treatment?",
+      "prompt": "Which constant gives the number of particles in one mole of a substance?",
       "options": [
-        "A cohort study",
-        "A meta-analysis",
-        "A case-control study",
-        "A double-blind trial"
+        "The Boltzmann constant",
+        "The Rydberg constant",
+        "Planck's constant",
+        "Avogadro's number"
       ],
       "answerIndex": 3,
-      "fact": "Keeping the doctor in the dark matters as much as the patient, because expectation leaks into how symptoms get recorded."
+      "fact": "It is roughly six followed by twenty-three zeros, chosen so that atomic mass in grams matches the mass of that many atoms."
     },
     {
       "category": "Sports",
-      "prompt": "Which two sports were among those making their Olympic debut at the delayed Tokyo Games?",
+      "prompt": "Which footballer has won the most Ballon d'Or awards?",
       "options": [
-        "Padel and flag football",
-        "Squash and netball",
-        "Skateboarding and sport climbing",
-        "Cricket and lacrosse"
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Michel Platini",
+        "Johan Cruyff"
       ],
-      "answerIndex": 2,
-      "fact": "The medallists in the women's park skateboarding event were 19, 12 and 13 years old."
+      "answerIndex": 0,
+      "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which designer introduced the New Look silhouette in 1947?",
+      "prompt": "Which film features an island attraction where cloned dinosaurs escape their enclosures?",
       "options": [
-        "Christian Dior",
-        "Hubert de Givenchy",
-        "Cristobal Balenciaga",
-        "Pierre Balmain"
+        "Jurassic Park",
+        "Congo",
+        "Westworld",
+        "The Lost City"
       ],
       "answerIndex": 0,
-      "fact": "The full skirts used up to twenty metres of fabric, which drew protests in countries still under wartime rationing."
+      "fact": "Most of the dinosaur screen time is animatronic. The computer-generated creatures are on screen for only a few minutes."
     },
     {
       "category": "Geography",
-      "prompt": "Which country's territory includes the Svalbard archipelago?",
+      "prompt": "Yerevan is the capital of which country?",
       "options": [
-        "Norway",
-        "Iceland",
-        "Denmark",
-        "Russia"
+        "Turkmenistan",
+        "Georgia",
+        "Armenia",
+        "Azerbaijan"
       ],
-      "answerIndex": 0,
-      "fact": "A 1920 treaty lets citizens of over 40 countries live and work there without a visa, which is why it has a Russian mining settlement."
+      "answerIndex": 2,
+      "fact": "It grew from a fortress founded in 782 BC, making it older than Rome, and Mount Ararat across the Turkish border dominates its skyline."
     },
     {
       "category": "Literature",
-      "prompt": "Which term describes a group of lines forming a unit within a poem?",
+      "prompt": "Which figure of speech joins two contradictory terms, as in deafening silence?",
       "options": [
-        "A metrical foot",
-        "A stanza",
-        "A caesura",
-        "An enjambment"
+        "Paradox",
+        "Oxymoron",
+        "Euphemism",
+        "Antithesis"
       ],
       "answerIndex": 1,
-      "fact": "The word comes from the Italian for room, and the idea of a poem as a building you move through survives in the term."
+      "fact": "The word is itself an example, built from Greek roots meaning sharp and dull."
     },
     {
       "category": "Technology",
-      "prompt": "Which program beat a world champion at Go in 2016?",
+      "prompt": "Which neural network architecture, introduced in 2017, underpins most modern language models?",
       "options": [
-        "Pluribus",
-        "AlphaGo",
-        "Libratus",
-        "Deep Blue"
+        "The convolutional network",
+        "The recurrent network",
+        "The autoencoder",
+        "The transformer"
       ],
-      "answerIndex": 1,
-      "fact": "Its own network rated the 37th move of game two a one-in-ten-thousand choice for a human, and it is now studied as a genuine innovation."
+      "answerIndex": 3,
+      "fact": "Its key idea was dropping sequential processing entirely, which is what let training scale across thousands of chips at once."
     }
   ]
 }

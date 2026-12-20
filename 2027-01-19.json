@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-19",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Polish king led the cavalry charge that lifted the 1683 siege of Vienna?",
+      "options": [
+        "Sigismund III Vasa",
+        "John III Sobieski",
+        "Casimir the Great",
+        "Stephen Bathory"
+      ],
+      "answerIndex": 1,
+      "fact": "The charge of the winged hussars is often called the largest cavalry charge in history, and it marked the high tide of Ottoman expansion into Europe."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which constant gives the number of particles in one mole of a substance?",
+      "options": [
+        "The Boltzmann constant",
+        "The Rydberg constant",
+        "Planck's constant",
+        "Avogadro's number"
+      ],
+      "answerIndex": 3,
+      "fact": "It is roughly six followed by twenty-three zeros, chosen so that atomic mass in grams matches the mass of that many atoms."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which footballer has won the most Ballon d'Or awards?",
+      "options": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Michel Platini",
+        "Johan Cruyff"
+      ],
+      "answerIndex": 0,
+      "fact": "The award was restricted to European players until 1995, so several earlier South American greats were never eligible for it at all."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which film features an island attraction where cloned dinosaurs escape their enclosures?",
+      "options": [
+        "Jurassic Park",
+        "Congo",
+        "Westworld",
+        "The Lost City"
+      ],
+      "answerIndex": 0,
+      "fact": "Most of the dinosaur screen time is animatronic. The computer-generated creatures are on screen for only a few minutes."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Yerevan is the capital of which country?",
+      "options": [
+        "Turkmenistan",
+        "Georgia",
+        "Armenia",
+        "Azerbaijan"
+      ],
+      "answerIndex": 2,
+      "fact": "It grew from a fortress founded in 782 BC, making it older than Rome, and Mount Ararat across the Turkish border dominates its skyline."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which figure of speech joins two contradictory terms, as in deafening silence?",
+      "options": [
+        "Paradox",
+        "Oxymoron",
+        "Euphemism",
+        "Antithesis"
+      ],
+      "answerIndex": 1,
+      "fact": "The word is itself an example, built from Greek roots meaning sharp and dull."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which neural network architecture, introduced in 2017, underpins most modern language models?",
+      "options": [
+        "The convolutional network",
+        "The recurrent network",
+        "The autoencoder",
+        "The transformer"
+      ],
+      "answerIndex": 3,
+      "fact": "Its key idea was dropping sequential processing entirely, which is what let training scale across thousands of chips at once."
+    }
+  ]
+}
