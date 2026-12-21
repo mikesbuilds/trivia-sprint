@@ -132,19 +132,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which ocean current system is driven by differences in water temperature and salinity?",
-      "options": [
-        "Ekman transport",
-        "The gyre system",
-        "Upwelling",
-        "Thermohaline circulation"
-      ],
-      "answerIndex": 3,
-      "fact": "A single parcel of water can take around a thousand years to complete the full loop between the surface and the deep ocean.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
       "prompt": "Which type of rock forms when layers of sand, mud and shells are compressed over time?",
       "options": [
         "Sedimentary",
@@ -197,19 +184,6 @@
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which singing competition has its judges sitting with their backs to the stage until they choose to turn?",
-      "options": [
-        "Britain's Got Talent",
-        "The X Factor",
-        "The Masked Singer",
-        "The Voice"
-      ],
-      "answerIndex": 3,
-      "fact": "The turning chair was designed to stop judges picking on looks, and the format began in the Netherlands before spreading worldwide.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
       "prompt": "Which band performed a rooftop concert on Savile Row in London in January 1969?",
       "options": [
         "The Beatles",
@@ -258,19 +232,6 @@
       ],
       "answerIndex": 3,
       "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which literary device states something by denying its opposite, as in not bad?",
-      "options": [
-        "Synecdoche",
-        "Litotes",
-        "Metonymy",
-        "Zeugma"
-      ],
-      "answerIndex": 1,
-      "fact": "It is a staple of English understatement, and Old English poetry such as Beowulf is full of it.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -336,19 +297,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "What is the common term for a language model producing confident but fabricated information?",
-      "options": [
-        "Quantisation",
-        "Hallucination",
-        "Overfitting",
-        "Drift"
-      ],
-      "answerIndex": 1,
-      "fact": "The behaviour is not a malfunction but the same mechanism as its correct answers: it predicts plausible text, and plausible is not the same as true.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -506,19 +454,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Inca ruler was captured by Francisco Pizarro at Cajamarca in 1532?",
-      "options": [
-        "Atahualpa",
-        "Huascar",
-        "Manco Inca",
-        "Pachacuti"
-      ],
-      "answerIndex": 0,
-      "fact": "He filled a room with gold to buy his freedom. The Spanish took the ransom and executed him anyway the following year.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -1081,19 +1016,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Ulaanbaatar is the capital of which country?",
-      "options": [
-        "Mongolia",
-        "Kazakhstan",
-        "Kyrgyzstan",
-        "Bhutan"
-      ],
-      "answerIndex": 0,
-      "fact": "It is the coldest national capital on Earth by average annual temperature.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Ouagadougou is the capital of which country?",
       "options": [
         "Burkina Faso",
@@ -1623,19 +1545,6 @@
       ],
       "answerIndex": 0,
       "fact": "It is so modest that Golden Age writers mocked it as an apprentice river, and a grand bridge over it as wasted on so little water.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
-      "prompt": "Which bowler took all ten wickets in a Test innings against Pakistan in 1999?",
-      "options": [
-        "Anil Kumble",
-        "Jim Laker",
-        "Muttiah Muralitharan",
-        "Shane Warne"
-      ],
-      "answerIndex": 0,
-      "fact": "Only Jim Laker had done it before in Test cricket, in 1956, and Ajaz Patel became the third in 2021.",
       "source": "curated"
     },
     {

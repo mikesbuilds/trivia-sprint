@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-20",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Inca ruler was captured by Francisco Pizarro at Cajamarca in 1532?",
+      "options": [
+        "Pachacuti",
+        "Manco Inca",
+        "Huascar",
+        "Atahualpa"
+      ],
+      "answerIndex": 3,
+      "fact": "He filled a room with gold to buy his freedom. The Spanish took the ransom and executed him anyway the following year."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which ocean current system is driven by differences in water temperature and salinity?",
+      "options": [
+        "Ekman transport",
+        "Upwelling",
+        "Thermohaline circulation",
+        "The gyre system"
+      ],
+      "answerIndex": 2,
+      "fact": "A single parcel of water can take around a thousand years to complete the full loop between the surface and the deep ocean."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which bowler took all ten wickets in a Test innings against Pakistan in 1999?",
+      "options": [
+        "Jim Laker",
+        "Anil Kumble",
+        "Muttiah Muralitharan",
+        "Shane Warne"
+      ],
+      "answerIndex": 1,
+      "fact": "Only Jim Laker had done it before in Test cricket, in 1956, and Ajaz Patel became the third in 2021."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which singing competition has its judges sitting with their backs to the stage until they choose to turn?",
+      "options": [
+        "The Voice",
+        "Britain's Got Talent",
+        "The X Factor",
+        "The Masked Singer"
+      ],
+      "answerIndex": 0,
+      "fact": "The turning chair was designed to stop judges picking on looks, and the format began in the Netherlands before spreading worldwide."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Ulaanbaatar is the capital of which country?",
+      "options": [
+        "Kyrgyzstan",
+        "Kazakhstan",
+        "Bhutan",
+        "Mongolia"
+      ],
+      "answerIndex": 3,
+      "fact": "It is the coldest national capital on Earth by average annual temperature."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which literary device states something by denying its opposite, as in not bad?",
+      "options": [
+        "Litotes",
+        "Zeugma",
+        "Synecdoche",
+        "Metonymy"
+      ],
+      "answerIndex": 0,
+      "fact": "It is a staple of English understatement, and Old English poetry such as Beowulf is full of it."
+    },
+    {
+      "category": "Technology",
+      "prompt": "What is the common term for a language model producing confident but fabricated information?",
+      "options": [
+        "Quantisation",
+        "Overfitting",
+        "Hallucination",
+        "Drift"
+      ],
+      "answerIndex": 2,
+      "fact": "The behaviour is not a malfunction but the same mechanism as its correct answers: it predicts plausible text, and plausible is not the same as true."
+    }
+  ]
+}
