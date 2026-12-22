@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-21",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Aztec emperor was ruling when Hernan Cortes arrived in 1519?",
+      "options": [
+        "Ahuitzotl",
+        "Cuauhtemoc",
+        "Moctezuma II",
+        "Itzcoatl"
+      ],
+      "answerIndex": 2,
+      "fact": "He died in Spanish custody in 1520, and accounts still disagree over whether his own people's stones or Spanish blades killed him."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which type of rock forms when layers of sand, mud and shells are compressed over time?",
+      "options": [
+        "Sedimentary",
+        "Basaltic",
+        "Volcanic",
+        "Plutonic"
+      ],
+      "answerIndex": 0,
+      "fact": "It is the only rock type that routinely preserves fossils, because the other two involve heat that would destroy them."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which tennis player won all four majors and Olympic gold in the same year, 1988?",
+      "options": [
+        "Chris Evert",
+        "Steffi Graf",
+        "Monica Seles",
+        "Martina Navratilova"
+      ],
+      "answerIndex": 1,
+      "fact": "It is known as the Golden Slam, and she remains the only player on the main tours to complete it within a single calendar year."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which band performed a rooftop concert on Savile Row in London in January 1969?",
+      "options": [
+        "The Beatles",
+        "The Who",
+        "The Kinks",
+        "The Rolling Stones"
+      ],
+      "answerIndex": 0,
+      "fact": "Police shut it down after 42 minutes, and it was the group's final public performance together."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Ouagadougou is the capital of which country?",
+      "options": [
+        "Niger",
+        "Mali",
+        "Burkina Faso",
+        "Senegal"
+      ],
+      "answerIndex": 2,
+      "fact": "The country's name means land of upright people, adopted in 1984 to replace the colonial-era name Upper Volta."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which device substitutes a related term for a thing itself, as in the crown for a monarchy?",
+      "options": [
+        "Anaphora",
+        "Simile",
+        "Apostrophe",
+        "Metonymy"
+      ],
+      "answerIndex": 3,
+      "fact": "Journalism runs on it: Washington, Downing Street and Silicon Valley all stand in for institutions rather than places."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which interface standard connects graphics cards to a computer's motherboard?",
+      "options": [
+        "SATA",
+        "PCI Express",
+        "DisplayPort",
+        "Thunderbolt"
+      ],
+      "answerIndex": 1,
+      "fact": "Each generation roughly doubles the bandwidth per lane, and a card negotiates the slowest speed the slot and card have in common."
+    }
+  ]
+}

@@ -132,19 +132,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which type of rock forms when layers of sand, mud and shells are compressed over time?",
-      "options": [
-        "Sedimentary",
-        "Volcanic",
-        "Plutonic",
-        "Basaltic"
-      ],
-      "answerIndex": 0,
-      "fact": "It is the only rock type that routinely preserves fossils, because the other two involve heat that would destroy them.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
       "prompt": "Which measurement scale ranks stars by how bright they look from Earth?",
       "options": [
         "Parallax",
@@ -184,19 +171,6 @@
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which band performed a rooftop concert on Savile Row in London in January 1969?",
-      "options": [
-        "The Beatles",
-        "The Kinks",
-        "The Rolling Stones",
-        "The Who"
-      ],
-      "answerIndex": 0,
-      "fact": "Police shut it down after 42 minutes, and it was the group's final public performance together.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
       "prompt": "Which film series features a resistance fighter named Furiosa in a desert wasteland?",
       "options": [
         "Dune",
@@ -232,19 +206,6 @@
       ],
       "answerIndex": 3,
       "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which device substitutes a related term for a thing itself, as in the crown for a monarchy?",
-      "options": [
-        "Anaphora",
-        "Apostrophe",
-        "Metonymy",
-        "Simile"
-      ],
-      "answerIndex": 2,
-      "fact": "Journalism runs on it: Washington, Downing Street and Silicon Valley all stand in for institutions rather than places.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -297,19 +258,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which interface standard connects graphics cards to a computer's motherboard?",
-      "options": [
-        "DisplayPort",
-        "Thunderbolt",
-        "PCI Express",
-        "SATA"
-      ],
-      "answerIndex": 2,
-      "fact": "Each generation roughly doubles the bandwidth per lane, and a card negotiates the slowest speed the slot and card have in common.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -454,19 +402,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Aztec emperor was ruling when Hernan Cortes arrived in 1519?",
-      "options": [
-        "Moctezuma II",
-        "Cuauhtemoc",
-        "Itzcoatl",
-        "Ahuitzotl"
-      ],
-      "answerIndex": 0,
-      "fact": "He died in Spanish custody in 1520, and accounts still disagree over whether his own people's stones or Spanish blades killed him.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -1016,19 +951,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Ouagadougou is the capital of which country?",
-      "options": [
-        "Burkina Faso",
-        "Mali",
-        "Niger",
-        "Senegal"
-      ],
-      "answerIndex": 0,
-      "fact": "The country's name means land of upright people, adopted in 1984 to replace the colonial-era name Upper Volta.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Windhoek is the capital of which country?",
       "options": [
         "Namibia",
@@ -1545,19 +1467,6 @@
       ],
       "answerIndex": 0,
       "fact": "It is so modest that Golden Age writers mocked it as an apprentice river, and a grand bridge over it as wasted on so little water.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
-      "prompt": "Which tennis player won all four majors and Olympic gold in the same year, 1988?",
-      "options": [
-        "Steffi Graf",
-        "Martina Navratilova",
-        "Monica Seles",
-        "Chris Evert"
-      ],
-      "answerIndex": 0,
-      "fact": "It is known as the Golden Slam, and she remains the only player on the main tours to complete it within a single calendar year.",
       "source": "curated"
     },
     {

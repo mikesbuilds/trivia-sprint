@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-20",
+  "date": "2027-01-21",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Inca ruler was captured by Francisco Pizarro at Cajamarca in 1532?",
+      "prompt": "Which Aztec emperor was ruling when Hernan Cortes arrived in 1519?",
       "options": [
-        "Pachacuti",
-        "Manco Inca",
-        "Huascar",
-        "Atahualpa"
+        "Ahuitzotl",
+        "Cuauhtemoc",
+        "Moctezuma II",
+        "Itzcoatl"
       ],
-      "answerIndex": 3,
-      "fact": "He filled a room with gold to buy his freedom. The Spanish took the ransom and executed him anyway the following year."
+      "answerIndex": 2,
+      "fact": "He died in Spanish custody in 1520, and accounts still disagree over whether his own people's stones or Spanish blades killed him."
     },
     {
       "category": "Science",
-      "prompt": "Which ocean current system is driven by differences in water temperature and salinity?",
+      "prompt": "Which type of rock forms when layers of sand, mud and shells are compressed over time?",
       "options": [
-        "Ekman transport",
-        "Upwelling",
-        "Thermohaline circulation",
-        "The gyre system"
+        "Sedimentary",
+        "Basaltic",
+        "Volcanic",
+        "Plutonic"
       ],
-      "answerIndex": 2,
-      "fact": "A single parcel of water can take around a thousand years to complete the full loop between the surface and the deep ocean."
+      "answerIndex": 0,
+      "fact": "It is the only rock type that routinely preserves fossils, because the other two involve heat that would destroy them."
     },
     {
       "category": "Sports",
-      "prompt": "Which bowler took all ten wickets in a Test innings against Pakistan in 1999?",
+      "prompt": "Which tennis player won all four majors and Olympic gold in the same year, 1988?",
       "options": [
-        "Jim Laker",
-        "Anil Kumble",
-        "Muttiah Muralitharan",
-        "Shane Warne"
+        "Chris Evert",
+        "Steffi Graf",
+        "Monica Seles",
+        "Martina Navratilova"
       ],
       "answerIndex": 1,
-      "fact": "Only Jim Laker had done it before in Test cricket, in 1956, and Ajaz Patel became the third in 2021."
+      "fact": "It is known as the Golden Slam, and she remains the only player on the main tours to complete it within a single calendar year."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which singing competition has its judges sitting with their backs to the stage until they choose to turn?",
+      "prompt": "Which band performed a rooftop concert on Savile Row in London in January 1969?",
       "options": [
-        "The Voice",
-        "Britain's Got Talent",
-        "The X Factor",
-        "The Masked Singer"
+        "The Beatles",
+        "The Who",
+        "The Kinks",
+        "The Rolling Stones"
       ],
       "answerIndex": 0,
-      "fact": "The turning chair was designed to stop judges picking on looks, and the format began in the Netherlands before spreading worldwide."
+      "fact": "Police shut it down after 42 minutes, and it was the group's final public performance together."
     },
     {
       "category": "Geography",
-      "prompt": "Ulaanbaatar is the capital of which country?",
+      "prompt": "Ouagadougou is the capital of which country?",
       "options": [
-        "Kyrgyzstan",
-        "Kazakhstan",
-        "Bhutan",
-        "Mongolia"
+        "Niger",
+        "Mali",
+        "Burkina Faso",
+        "Senegal"
       ],
-      "answerIndex": 3,
-      "fact": "It is the coldest national capital on Earth by average annual temperature."
+      "answerIndex": 2,
+      "fact": "The country's name means land of upright people, adopted in 1984 to replace the colonial-era name Upper Volta."
     },
     {
       "category": "Literature",
-      "prompt": "Which literary device states something by denying its opposite, as in not bad?",
+      "prompt": "Which device substitutes a related term for a thing itself, as in the crown for a monarchy?",
       "options": [
-        "Litotes",
-        "Zeugma",
-        "Synecdoche",
+        "Anaphora",
+        "Simile",
+        "Apostrophe",
         "Metonymy"
       ],
-      "answerIndex": 0,
-      "fact": "It is a staple of English understatement, and Old English poetry such as Beowulf is full of it."
+      "answerIndex": 3,
+      "fact": "Journalism runs on it: Washington, Downing Street and Silicon Valley all stand in for institutions rather than places."
     },
     {
       "category": "Technology",
-      "prompt": "What is the common term for a language model producing confident but fabricated information?",
+      "prompt": "Which interface standard connects graphics cards to a computer's motherboard?",
       "options": [
-        "Quantisation",
-        "Overfitting",
-        "Hallucination",
-        "Drift"
+        "SATA",
+        "PCI Express",
+        "DisplayPort",
+        "Thunderbolt"
       ],
-      "answerIndex": 2,
-      "fact": "The behaviour is not a malfunction but the same mechanism as its correct answers: it predicts plausible text, and plausible is not the same as true."
+      "answerIndex": 1,
+      "fact": "Each generation roughly doubles the bandwidth per lane, and a card negotiates the slowest speed the slot and card have in common."
     }
   ]
 }
