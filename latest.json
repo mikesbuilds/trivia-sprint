@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-21",
+  "date": "2027-01-22",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Aztec emperor was ruling when Hernan Cortes arrived in 1519?",
+      "prompt": "Which 1905 naval battle saw Japan destroy most of Russia's Baltic Fleet?",
       "options": [
-        "Ahuitzotl",
-        "Cuauhtemoc",
-        "Moctezuma II",
-        "Itzcoatl"
+        "The Battle of Lepanto",
+        "The Battle of Jutland",
+        "The Battle of Navarino",
+        "The Battle of Tsushima"
       ],
-      "answerIndex": 2,
-      "fact": "He died in Spanish custody in 1520, and accounts still disagree over whether his own people's stones or Spanish blades killed him."
+      "answerIndex": 3,
+      "fact": "The Russian fleet had sailed for seven months, around Africa, to get there, and was largely sunk in under two days."
     },
     {
       "category": "Science",
-      "prompt": "Which type of rock forms when layers of sand, mud and shells are compressed over time?",
+      "prompt": "Which measurement scale ranks stars by how bright they look from Earth?",
       "options": [
-        "Sedimentary",
-        "Basaltic",
-        "Volcanic",
-        "Plutonic"
+        "Redshift",
+        "Apparent magnitude",
+        "Luminosity",
+        "Parallax"
       ],
-      "answerIndex": 0,
-      "fact": "It is the only rock type that routinely preserves fossils, because the other two involve heat that would destroy them."
+      "answerIndex": 1,
+      "fact": "The scale runs backwards, so a lower number means a brighter object, an inheritance from Greek astronomers ranking stars by eye."
     },
     {
       "category": "Sports",
-      "prompt": "Which tennis player won all four majors and Olympic gold in the same year, 1988?",
+      "prompt": "Which player won the Wimbledon men's singles five years in a row, from 1976 to 1980?",
       "options": [
-        "Chris Evert",
-        "Steffi Graf",
-        "Monica Seles",
-        "Martina Navratilova"
+        "John McEnroe",
+        "Ivan Lendl",
+        "Jimmy Connors",
+        "Bjorn Borg"
       ],
-      "answerIndex": 1,
-      "fact": "It is known as the Golden Slam, and she remains the only player on the main tours to complete it within a single calendar year."
+      "answerIndex": 3,
+      "fact": "He retired at 26, and a comeback attempt years later with a wooden racket was quickly abandoned."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which band performed a rooftop concert on Savile Row in London in January 1969?",
+      "prompt": "Which film series features a resistance fighter named Furiosa in a desert wasteland?",
       "options": [
-        "The Beatles",
-        "The Who",
-        "The Kinks",
-        "The Rolling Stones"
+        "Mad Max",
+        "The Book of Eli",
+        "Dune",
+        "Waterworld"
       ],
       "answerIndex": 0,
-      "fact": "Police shut it down after 42 minutes, and it was the group's final public performance together."
+      "fact": "The 2015 entry used around 150 practical vehicles built for the shoot, and filmed most of its chases in the Namib desert."
     },
     {
       "category": "Geography",
-      "prompt": "Ouagadougou is the capital of which country?",
+      "prompt": "Windhoek is the capital of which country?",
       "options": [
-        "Niger",
-        "Mali",
-        "Burkina Faso",
-        "Senegal"
+        "Angola",
+        "Zambia",
+        "Namibia",
+        "Botswana"
       ],
       "answerIndex": 2,
-      "fact": "The country's name means land of upright people, adopted in 1984 to replace the colonial-era name Upper Volta."
+      "fact": "The country's Skeleton Coast takes its name from the whale bones and shipwrecks scattered along its fog-bound shore."
     },
     {
       "category": "Literature",
-      "prompt": "Which device substitutes a related term for a thing itself, as in the crown for a monarchy?",
+      "prompt": "Which American award is given annually for fiction, drama, history and journalism?",
       "options": [
-        "Anaphora",
-        "Simile",
-        "Apostrophe",
-        "Metonymy"
+        "The National Book Award",
+        "The Pulitzer Prize",
+        "The Nebula Award",
+        "The PEN/Faulkner Award"
       ],
-      "answerIndex": 3,
-      "fact": "Journalism runs on it: Washington, Downing Street and Silicon Valley all stand in for institutions rather than places."
+      "answerIndex": 1,
+      "fact": "It was endowed by a newspaper publisher whose own papers were notorious for exactly the sensationalism the prize was meant to counter."
     },
     {
       "category": "Technology",
-      "prompt": "Which interface standard connects graphics cards to a computer's motherboard?",
+      "prompt": "Which situation occurs when two processes each wait for a resource the other holds?",
       "options": [
-        "SATA",
-        "PCI Express",
-        "DisplayPort",
-        "Thunderbolt"
+        "A deadlock",
+        "A segmentation fault",
+        "A memory leak",
+        "A stack overflow"
       ],
-      "answerIndex": 1,
-      "fact": "Each generation roughly doubles the bandwidth per lane, and a card negotiates the slowest speed the slot and card have in common."
+      "answerIndex": 0,
+      "fact": "The classic illustration has five philosophers at a table who each need two forks, and it is used to teach the problem precisely because it has no easy fix."
     }
   ]
 }

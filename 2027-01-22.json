@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-22",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which 1905 naval battle saw Japan destroy most of Russia's Baltic Fleet?",
+      "options": [
+        "The Battle of Lepanto",
+        "The Battle of Jutland",
+        "The Battle of Navarino",
+        "The Battle of Tsushima"
+      ],
+      "answerIndex": 3,
+      "fact": "The Russian fleet had sailed for seven months, around Africa, to get there, and was largely sunk in under two days."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which measurement scale ranks stars by how bright they look from Earth?",
+      "options": [
+        "Redshift",
+        "Apparent magnitude",
+        "Luminosity",
+        "Parallax"
+      ],
+      "answerIndex": 1,
+      "fact": "The scale runs backwards, so a lower number means a brighter object, an inheritance from Greek astronomers ranking stars by eye."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which player won the Wimbledon men's singles five years in a row, from 1976 to 1980?",
+      "options": [
+        "John McEnroe",
+        "Ivan Lendl",
+        "Jimmy Connors",
+        "Bjorn Borg"
+      ],
+      "answerIndex": 3,
+      "fact": "He retired at 26, and a comeback attempt years later with a wooden racket was quickly abandoned."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which film series features a resistance fighter named Furiosa in a desert wasteland?",
+      "options": [
+        "Mad Max",
+        "The Book of Eli",
+        "Dune",
+        "Waterworld"
+      ],
+      "answerIndex": 0,
+      "fact": "The 2015 entry used around 150 practical vehicles built for the shoot, and filmed most of its chases in the Namib desert."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Windhoek is the capital of which country?",
+      "options": [
+        "Angola",
+        "Zambia",
+        "Namibia",
+        "Botswana"
+      ],
+      "answerIndex": 2,
+      "fact": "The country's Skeleton Coast takes its name from the whale bones and shipwrecks scattered along its fog-bound shore."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which American award is given annually for fiction, drama, history and journalism?",
+      "options": [
+        "The National Book Award",
+        "The Pulitzer Prize",
+        "The Nebula Award",
+        "The PEN/Faulkner Award"
+      ],
+      "answerIndex": 1,
+      "fact": "It was endowed by a newspaper publisher whose own papers were notorious for exactly the sensationalism the prize was meant to counter."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which situation occurs when two processes each wait for a resource the other holds?",
+      "options": [
+        "A deadlock",
+        "A segmentation fault",
+        "A memory leak",
+        "A stack overflow"
+      ],
+      "answerIndex": 0,
+      "fact": "The classic illustration has five philosophers at a table who each need two forks, and it is used to teach the problem precisely because it has no easy fix."
+    }
+  ]
+}

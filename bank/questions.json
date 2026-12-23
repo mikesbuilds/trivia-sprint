@@ -132,19 +132,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which measurement scale ranks stars by how bright they look from Earth?",
-      "options": [
-        "Parallax",
-        "Apparent magnitude",
-        "Redshift",
-        "Luminosity"
-      ],
-      "answerIndex": 1,
-      "fact": "The scale runs backwards, so a lower number means a brighter object, an inheritance from Greek astronomers ranking stars by eye.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
       "prompt": "Which process lets some bacteria turn the most abundant gas in the air into compounds plants can use?",
       "options": [
         "Denitrification",
@@ -171,19 +158,6 @@
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which film series features a resistance fighter named Furiosa in a desert wasteland?",
-      "options": [
-        "Dune",
-        "Mad Max",
-        "Waterworld",
-        "The Book of Eli"
-      ],
-      "answerIndex": 1,
-      "fact": "The 2015 entry used around 150 practical vehicles built for the shoot, and filmed most of its chases in the Namib desert.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
       "prompt": "Which comic strip features a boy and his imaginary tiger?",
       "options": [
         "Peanuts",
@@ -206,19 +180,6 @@
       ],
       "answerIndex": 3,
       "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which American award is given annually for fiction, drama, history and journalism?",
-      "options": [
-        "The Nebula Award",
-        "The PEN/Faulkner Award",
-        "The National Book Award",
-        "The Pulitzer Prize"
-      ],
-      "answerIndex": 3,
-      "fact": "It was endowed by a newspaper publisher whose own papers were notorious for exactly the sensationalism the prize was meant to counter.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -258,19 +219,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which situation occurs when two processes each wait for a resource the other holds?",
-      "options": [
-        "A stack overflow",
-        "A segmentation fault",
-        "A memory leak",
-        "A deadlock"
-      ],
-      "answerIndex": 3,
-      "fact": "The classic illustration has five philosophers at a table who each need two forks, and it is used to teach the problem precisely because it has no easy fix.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -402,19 +350,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which 1905 naval battle saw Japan destroy most of Russia's Baltic Fleet?",
-      "options": [
-        "The Battle of Tsushima",
-        "The Battle of Jutland",
-        "The Battle of Lepanto",
-        "The Battle of Navarino"
-      ],
-      "answerIndex": 0,
-      "fact": "The Russian fleet had sailed for seven months, around Africa, to get there, and was largely sunk in under two days.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -951,19 +886,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Windhoek is the capital of which country?",
-      "options": [
-        "Namibia",
-        "Botswana",
-        "Zambia",
-        "Angola"
-      ],
-      "answerIndex": 0,
-      "fact": "The country's Skeleton Coast takes its name from the whale bones and shipwrecks scattered along its fog-bound shore.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which strait separates Sri Lanka from India?",
       "options": [
         "The Palk Strait",
@@ -1467,19 +1389,6 @@
       ],
       "answerIndex": 0,
       "fact": "It is so modest that Golden Age writers mocked it as an apprentice river, and a grand bridge over it as wasted on so little water.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
-      "prompt": "Which player won the Wimbledon men's singles five years in a row, from 1976 to 1980?",
-      "options": [
-        "Bjorn Borg",
-        "John McEnroe",
-        "Jimmy Connors",
-        "Ivan Lendl"
-      ],
-      "answerIndex": 0,
-      "fact": "He retired at 26, and a comeback attempt years later with a wooden racket was quickly abandoned.",
       "source": "curated"
     },
     {
