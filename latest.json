@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-22",
+  "date": "2027-01-23",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1905 naval battle saw Japan destroy most of Russia's Baltic Fleet?",
+      "prompt": "Which Roman emperor divided rule of the empire among four men in the Tetrarchy?",
       "options": [
-        "The Battle of Lepanto",
-        "The Battle of Jutland",
-        "The Battle of Navarino",
-        "The Battle of Tsushima"
+        "Constantine",
+        "Diocletian",
+        "Hadrian",
+        "Aurelian"
       ],
-      "answerIndex": 3,
-      "fact": "The Russian fleet had sailed for seven months, around Africa, to get there, and was largely sunk in under two days."
+      "answerIndex": 1,
+      "fact": "He later abdicated to his palace at Split, and refused pleas to return by saying they should come and see the cabbages he was growing."
     },
     {
       "category": "Science",
-      "prompt": "Which measurement scale ranks stars by how bright they look from Earth?",
+      "prompt": "Which process lets some bacteria turn the most abundant gas in the air into compounds plants can use?",
       "options": [
-        "Redshift",
-        "Apparent magnitude",
-        "Luminosity",
-        "Parallax"
+        "Denitrification",
+        "Respiration",
+        "Nitrogen fixation",
+        "Photolysis"
       ],
-      "answerIndex": 1,
-      "fact": "The scale runs backwards, so a lower number means a brighter object, an inheritance from Greek astronomers ranking stars by eye."
+      "answerIndex": 2,
+      "fact": "Legumes host these bacteria in root nodules, which is why crop rotation with beans and clover restores exhausted soil."
     },
     {
       "category": "Sports",
-      "prompt": "Which player won the Wimbledon men's singles five years in a row, from 1976 to 1980?",
+      "prompt": "Which golfer won the 1997 Masters by a record twelve strokes?",
       "options": [
-        "John McEnroe",
-        "Ivan Lendl",
-        "Jimmy Connors",
-        "Bjorn Borg"
+        "Phil Mickelson",
+        "Nick Faldo",
+        "Tiger Woods",
+        "Ernie Els"
       ],
-      "answerIndex": 3,
-      "fact": "He retired at 26, and a comeback attempt years later with a wooden racket was quickly abandoned."
+      "answerIndex": 2,
+      "fact": "He was 21, and remains the youngest champion in the tournament's history."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which film series features a resistance fighter named Furiosa in a desert wasteland?",
+      "prompt": "Which comic strip features a boy and his imaginary tiger?",
       "options": [
-        "Mad Max",
-        "The Book of Eli",
-        "Dune",
-        "Waterworld"
+        "Garfield",
+        "Peanuts",
+        "Bloom County",
+        "Calvin and Hobbes"
       ],
-      "answerIndex": 0,
-      "fact": "The 2015 entry used around 150 practical vehicles built for the shoot, and filmed most of its chases in the Namib desert."
+      "answerIndex": 3,
+      "fact": "Its creator refused all merchandising and retired the strip after ten years, which is why almost every tiger sticker you see is unlicensed."
     },
     {
       "category": "Geography",
-      "prompt": "Windhoek is the capital of which country?",
+      "prompt": "Which strait separates Sri Lanka from India?",
       "options": [
-        "Angola",
-        "Zambia",
-        "Namibia",
-        "Botswana"
+        "The Palk Strait",
+        "The Bab-el-Mandeb",
+        "The Strait of Malacca",
+        "The Strait of Hormuz"
       ],
-      "answerIndex": 2,
-      "fact": "The country's Skeleton Coast takes its name from the whale bones and shipwrecks scattered along its fog-bound shore."
+      "answerIndex": 0,
+      "fact": "A chain of limestone shoals called Adam's Bridge almost spans it, and is reported to have been walkable until a cyclone in the fifteenth century."
     },
     {
       "category": "Literature",
-      "prompt": "Which American award is given annually for fiction, drama, history and journalism?",
+      "prompt": "Which Khaled Hosseini novel follows a boy in Kabul who betrays his closest friend?",
       "options": [
-        "The National Book Award",
-        "The Pulitzer Prize",
-        "The Nebula Award",
-        "The PEN/Faulkner Award"
+        "The Swallows of Kabul",
+        "The Kite Runner",
+        "The Bookseller of Kabul",
+        "A Thousand Splendid Suns"
       ],
       "answerIndex": 1,
-      "fact": "It was endowed by a newspaper publisher whose own papers were notorious for exactly the sensationalism the prize was meant to counter."
+      "fact": "Its author was a practising physician when it was published, and kept seeing patients for a year after it became a bestseller."
     },
     {
       "category": "Technology",
-      "prompt": "Which situation occurs when two processes each wait for a resource the other holds?",
+      "prompt": "Which security principle grants each user only the access their job requires?",
       "options": [
-        "A deadlock",
-        "A segmentation fault",
-        "A memory leak",
-        "A stack overflow"
+        "Least privilege",
+        "Separation of duties",
+        "Defence in depth",
+        "Zero trust"
       ],
       "answerIndex": 0,
-      "fact": "The classic illustration has five philosophers at a table who each need two forks, and it is used to teach the problem precisely because it has no easy fix."
+      "fact": "It limits the blast radius rather than preventing the breach, which is why it is judged on what an attacker could not reach."
     }
   ]
 }

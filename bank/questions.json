@@ -132,19 +132,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which process lets some bacteria turn the most abundant gas in the air into compounds plants can use?",
-      "options": [
-        "Denitrification",
-        "Respiration",
-        "Nitrogen fixation",
-        "Photolysis"
-      ],
-      "answerIndex": 2,
-      "fact": "Legumes host these bacteria in root nodules, which is why crop rotation with beans and clover restores exhausted soil.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Science",
       "prompt": "Which particle passes through ordinary matter so easily that trillions cross a person each second?",
       "options": [
         "The muon",
@@ -158,19 +145,6 @@
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which comic strip features a boy and his imaginary tiger?",
-      "options": [
-        "Peanuts",
-        "Garfield",
-        "Calvin and Hobbes",
-        "Bloom County"
-      ],
-      "answerIndex": 2,
-      "fact": "Its creator refused all merchandising and retired the strip after ten years, which is why almost every tiger sticker you see is unlicensed.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Pop Culture",
       "prompt": "Which annual festival takes place at Worthy Farm in Somerset?",
       "options": [
         "Download",
@@ -180,19 +154,6 @@
       ],
       "answerIndex": 3,
       "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Khaled Hosseini novel follows a boy in Kabul who betrays his closest friend?",
-      "options": [
-        "The Swallows of Kabul",
-        "The Kite Runner",
-        "The Bookseller of Kabul",
-        "A Thousand Splendid Suns"
-      ],
-      "answerIndex": 1,
-      "fact": "Its author was a practising physician when it was published, and kept seeing patients for a year after it became a bestseller.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -219,19 +180,6 @@
       ],
       "answerIndex": 3,
       "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which security principle grants each user only the access their job requires?",
-      "options": [
-        "Least privilege",
-        "Zero trust",
-        "Defence in depth",
-        "Separation of duties"
-      ],
-      "answerIndex": 0,
-      "fact": "It limits the blast radius rather than preventing the breach, which is why it is judged on what an attacker could not reach.",
       "source": "sepoct2026-refresh"
     },
     {
@@ -350,19 +298,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Roman emperor divided rule of the empire among four men in the Tetrarchy?",
-      "options": [
-        "Diocletian",
-        "Constantine",
-        "Hadrian",
-        "Aurelian"
-      ],
-      "answerIndex": 0,
-      "fact": "He later abdicated to his palace at Split, and refused pleas to return by saying they should come and see the cabbages he was growing.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -886,19 +821,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which strait separates Sri Lanka from India?",
-      "options": [
-        "The Palk Strait",
-        "The Strait of Malacca",
-        "The Strait of Hormuz",
-        "The Bab-el-Mandeb"
-      ],
-      "answerIndex": 0,
-      "fact": "A chain of limestone shoals called Adam's Bridge almost spans it, and is reported to have been walkable until a cyclone in the fifteenth century.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Which strait links the Red Sea to the Gulf of Aden?",
       "options": [
         "The Bab-el-Mandeb",
@@ -1389,19 +1311,6 @@
       ],
       "answerIndex": 0,
       "fact": "It is so modest that Golden Age writers mocked it as an apprentice river, and a grand bridge over it as wasted on so little water.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
-      "prompt": "Which golfer won the 1997 Masters by a record twelve strokes?",
-      "options": [
-        "Tiger Woods",
-        "Phil Mickelson",
-        "Ernie Els",
-        "Nick Faldo"
-      ],
-      "answerIndex": 0,
-      "fact": "He was 21, and remains the youngest champion in the tournament's history.",
       "source": "curated"
     },
     {
