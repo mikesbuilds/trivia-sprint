@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-24",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Athenian statesman delivered the famous funeral oration of 431 BC?",
+      "options": [
+        "Cleisthenes",
+        "Themistocles",
+        "Pericles",
+        "Solon"
+      ],
+      "answerIndex": 2,
+      "fact": "It survives only as reconstructed by Thucydides, and within two years a plague in the crowded city had killed the speaker himself."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which particle passes through ordinary matter so easily that trillions cross a person each second?",
+      "options": [
+        "The gluon",
+        "The muon",
+        "The positron",
+        "The neutrino"
+      ],
+      "answerIndex": 3,
+      "fact": "Detectors are buried deep underground and filled with thousands of tonnes of fluid, all to catch a handful of interactions a day."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which amateur golfer won all four of the era's major championships in 1930?",
+      "options": [
+        "Ben Hogan",
+        "Gene Sarazen",
+        "Walter Hagen",
+        "Bobby Jones"
+      ],
+      "answerIndex": 3,
+      "fact": "He retired at 28 that same year, and later co-founded Augusta National, where the Masters is played."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which annual festival takes place at Worthy Farm in Somerset?",
+      "options": [
+        "Reading",
+        "Download",
+        "Glastonbury",
+        "Latitude"
+      ],
+      "answerIndex": 2,
+      "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which strait links the Red Sea to the Gulf of Aden?",
+      "options": [
+        "The Palk Strait",
+        "The Bab-el-Mandeb",
+        "The Strait of Tiran",
+        "The Strait of Hormuz"
+      ],
+      "answerIndex": 1,
+      "fact": "Its name translates as the gate of grief, usually explained by the dangers of navigating it."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which author created the schoolboy wizard's rival house of Slytherin and later wrote crime novels as Robert Galbraith?",
+      "options": [
+        "Philip Pullman",
+        "J. K. Rowling",
+        "Cressida Cowell",
+        "Eoin Colfer"
+      ],
+      "answerIndex": 1,
+      "fact": "The pseudonymous crime debut sold around 1,500 copies before the identity leaked, and then went straight to the top of the charts."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which attack injects malicious script into a web page that other users then view?",
+      "options": [
+        "Cross-site scripting",
+        "Session fixation",
+        "SQL injection",
+        "Clickjacking"
+      ],
+      "answerIndex": 0,
+      "fact": "It is prevented by treating user input as text rather than code when it is written back into a page."
+    }
+  ]
+}
