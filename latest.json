@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-24",
+  "date": "2027-01-25",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Athenian statesman delivered the famous funeral oration of 431 BC?",
+      "prompt": "Which ruler, known as the Tiger of Mysore, died fighting the British East India Company in 1799?",
       "options": [
-        "Cleisthenes",
-        "Themistocles",
-        "Pericles",
-        "Solon"
+        "Ranjit Singh",
+        "Hyder Ali",
+        "Shivaji",
+        "Tipu Sultan"
       ],
-      "answerIndex": 2,
-      "fact": "It survives only as reconstructed by Thucydides, and within two years a plague in the crowded city had killed the speaker himself."
+      "answerIndex": 3,
+      "fact": "His armies used iron-cased rockets that so impressed the British they studied captured ones, which led to the Congreve rocket."
     },
     {
       "category": "Science",
-      "prompt": "Which particle passes through ordinary matter so easily that trillions cross a person each second?",
+      "prompt": "Which element gives fireworks a deep red colour?",
       "options": [
-        "The gluon",
-        "The muon",
-        "The positron",
-        "The neutrino"
+        "Copper",
+        "Sodium",
+        "Barium",
+        "Strontium"
       ],
       "answerIndex": 3,
-      "fact": "Detectors are buried deep underground and filled with thousands of tonnes of fluid, all to catch a handful of interactions a day."
+      "fact": "Barium gives green, copper blue, and sodium a strong yellow that can drown out every other colour in a mixture."
     },
     {
       "category": "Sports",
-      "prompt": "Which amateur golfer won all four of the era's major championships in 1930?",
+      "prompt": "Which forward captained Hungary's Magical Magyars of the early 1950s?",
       "options": [
-        "Ben Hogan",
-        "Gene Sarazen",
-        "Walter Hagen",
-        "Bobby Jones"
+        "Ferenc Puskas",
+        "Nandor Hidegkuti",
+        "Gyula Grosics",
+        "Sandor Kocsis"
       ],
-      "answerIndex": 3,
-      "fact": "He retired at 28 that same year, and later co-founded Augusta National, where the Masters is played."
+      "answerIndex": 0,
+      "fact": "FIFA's award for the year's best goal is named after him, though his greatest club years came at Real Madrid after he left Hungary."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which annual festival takes place at Worthy Farm in Somerset?",
+      "prompt": "Which director made the Three Colours trilogy of the 1990s?",
       "options": [
-        "Reading",
-        "Download",
-        "Glastonbury",
-        "Latitude"
+        "Krzysztof Kieslowski",
+        "Michael Haneke",
+        "Andrzej Wajda",
+        "Roman Polanski"
       ],
-      "answerIndex": 2,
-      "fact": "It began in 1970 charging one pound including free milk from the farm, and drew about 1,500 people."
+      "answerIndex": 0,
+      "fact": "The films take their names from the French flag and loosely follow its ideals of liberty, equality and fraternity."
     },
     {
       "category": "Geography",
-      "prompt": "Which strait links the Red Sea to the Gulf of Aden?",
+      "prompt": "Which river flows through Warsaw?",
       "options": [
-        "The Palk Strait",
-        "The Bab-el-Mandeb",
-        "The Strait of Tiran",
-        "The Strait of Hormuz"
+        "The Oder",
+        "The Bug",
+        "The Vistula",
+        "The Elbe"
       ],
-      "answerIndex": 1,
-      "fact": "Its name translates as the gate of grief, usually explained by the dangers of navigating it."
+      "answerIndex": 2,
+      "fact": "It is Poland's longest river, and long stretches are still unregulated, making it one of the wildest large rivers in Europe."
     },
     {
       "category": "Literature",
-      "prompt": "Which author created the schoolboy wizard's rival house of Slytherin and later wrote crime novels as Robert Galbraith?",
+      "prompt": "Which trilogy by Philip Pullman begins with Northern Lights?",
       "options": [
-        "Philip Pullman",
-        "J. K. Rowling",
-        "Cressida Cowell",
-        "Eoin Colfer"
+        "The Dark Is Rising",
+        "His Dark Materials",
+        "The Chronicles of Prydain",
+        "Earthsea"
       ],
       "answerIndex": 1,
-      "fact": "The pseudonymous crime debut sold around 1,500 copies before the identity leaked, and then went straight to the top of the charts."
+      "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost."
     },
     {
       "category": "Technology",
-      "prompt": "Which attack injects malicious script into a web page that other users then view?",
+      "prompt": "Which attack tricks a logged-in user's browser into performing an action they never intended?",
       "options": [
-        "Cross-site scripting",
-        "Session fixation",
-        "SQL injection",
-        "Clickjacking"
+        "Phishing",
+        "Cross-site request forgery",
+        "Man in the middle",
+        "Credential stuffing"
       ],
-      "answerIndex": 0,
-      "fact": "It is prevented by treating user input as text rather than code when it is written back into a page."
+      "answerIndex": 1,
+      "fact": "The defence is a secret token the attacker's site cannot read, which is why frameworks add one to every form by default."
     }
   ]
 }

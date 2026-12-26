@@ -131,32 +131,6 @@
       "fact": "The term was coined for a 1956 workshop whose organisers expected significant progress over a single summer."
     },
     {
-      "category": "Literature",
-      "prompt": "Which trilogy by Philip Pullman begins with Northern Lights?",
-      "options": [
-        "The Chronicles of Prydain",
-        "Earthsea",
-        "The Dark Is Rising",
-        "His Dark Materials"
-      ],
-      "answerIndex": 3,
-      "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
-      "prompt": "Which attack tricks a logged-in user's browser into performing an action they never intended?",
-      "options": [
-        "Man in the middle",
-        "Credential stuffing",
-        "Cross-site request forgery",
-        "Phishing"
-      ],
-      "answerIndex": 2,
-      "fact": "The defence is a secret token the attacker's site cannot read, which is why frameworks add one to every form by default.",
-      "source": "sepoct2026-refresh"
-    },
-    {
       "category": "Technology",
       "prompt": "Which non-profit certificate authority issues free automated TLS certificates?",
       "options": [
@@ -246,19 +220,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which ruler, known as the Tiger of Mysore, died fighting the British East India Company in 1799?",
-      "options": [
-        "Tipu Sultan",
-        "Hyder Ali",
-        "Shivaji",
-        "Ranjit Singh"
-      ],
-      "answerIndex": 0,
-      "fact": "His armies used iron-cased rockets that so impressed the British they studied captured ones, which led to the Congreve rocket.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -756,19 +717,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which river flows through Warsaw?",
-      "options": [
-        "The Vistula",
-        "The Oder",
-        "The Elbe",
-        "The Bug"
-      ],
-      "answerIndex": 0,
-      "fact": "It is Poland's longest river, and long stretches are still unregulated, making it one of the wildest large rivers in Europe.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "The Azores archipelago belongs to which country?",
       "options": [
         "Portugal",
@@ -1237,19 +1185,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which forward captained Hungary's Magical Magyars of the early 1950s?",
-      "options": [
-        "Ferenc Puskas",
-        "Sandor Kocsis",
-        "Nandor Hidegkuti",
-        "Gyula Grosics"
-      ],
-      "answerIndex": 0,
-      "fact": "FIFA's award for the year's best goal is named after him, though his greatest club years came at Real Madrid after he left Hungary.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which club won the first five European Cups, from 1956 to 1960?",
       "options": [
         "Real Madrid",
@@ -1666,19 +1601,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which element gives fireworks a deep red colour?",
-      "options": [
-        "Strontium",
-        "Sodium",
-        "Copper",
-        "Barium"
-      ],
-      "answerIndex": 0,
-      "fact": "Barium gives green, copper blue, and sodium a strong yellow that can drown out every other colour in a mixture.",
-      "source": "curated"
-    },
-    {
-      "category": "Science",
       "prompt": "Which planet spins in the opposite direction to most others?",
       "options": [
         "Venus",
@@ -2091,19 +2013,6 @@
       ],
       "answerIndex": 0,
       "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice.",
-      "source": "curated"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which director made the Three Colours trilogy of the 1990s?",
-      "options": [
-        "Krzysztof Kieslowski",
-        "Andrzej Wajda",
-        "Roman Polanski",
-        "Michael Haneke"
-      ],
-      "answerIndex": 0,
-      "fact": "The films take their names from the French flag and loosely follow its ideals of liberty, equality and fraternity.",
       "source": "curated"
     },
     {

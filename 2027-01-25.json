@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-25",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which ruler, known as the Tiger of Mysore, died fighting the British East India Company in 1799?",
+      "options": [
+        "Ranjit Singh",
+        "Hyder Ali",
+        "Shivaji",
+        "Tipu Sultan"
+      ],
+      "answerIndex": 3,
+      "fact": "His armies used iron-cased rockets that so impressed the British they studied captured ones, which led to the Congreve rocket."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which element gives fireworks a deep red colour?",
+      "options": [
+        "Copper",
+        "Sodium",
+        "Barium",
+        "Strontium"
+      ],
+      "answerIndex": 3,
+      "fact": "Barium gives green, copper blue, and sodium a strong yellow that can drown out every other colour in a mixture."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which forward captained Hungary's Magical Magyars of the early 1950s?",
+      "options": [
+        "Ferenc Puskas",
+        "Nandor Hidegkuti",
+        "Gyula Grosics",
+        "Sandor Kocsis"
+      ],
+      "answerIndex": 0,
+      "fact": "FIFA's award for the year's best goal is named after him, though his greatest club years came at Real Madrid after he left Hungary."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which director made the Three Colours trilogy of the 1990s?",
+      "options": [
+        "Krzysztof Kieslowski",
+        "Michael Haneke",
+        "Andrzej Wajda",
+        "Roman Polanski"
+      ],
+      "answerIndex": 0,
+      "fact": "The films take their names from the French flag and loosely follow its ideals of liberty, equality and fraternity."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which river flows through Warsaw?",
+      "options": [
+        "The Oder",
+        "The Bug",
+        "The Vistula",
+        "The Elbe"
+      ],
+      "answerIndex": 2,
+      "fact": "It is Poland's longest river, and long stretches are still unregulated, making it one of the wildest large rivers in Europe."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which trilogy by Philip Pullman begins with Northern Lights?",
+      "options": [
+        "The Dark Is Rising",
+        "His Dark Materials",
+        "The Chronicles of Prydain",
+        "Earthsea"
+      ],
+      "answerIndex": 1,
+      "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which attack tricks a logged-in user's browser into performing an action they never intended?",
+      "options": [
+        "Phishing",
+        "Cross-site request forgery",
+        "Man in the middle",
+        "Credential stuffing"
+      ],
+      "answerIndex": 1,
+      "fact": "The defence is a secret token the attacker's site cannot read, which is why frameworks add one to every form by default."
+    }
+  ]
+}
