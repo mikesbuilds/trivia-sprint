@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which non-profit certificate authority issues free automated TLS certificates?",
-      "options": [
-        "Verisign",
-        "GlobalSign",
-        "DigiCert",
-        "Let's Encrypt"
-      ],
-      "answerIndex": 3,
-      "fact": "Its launch coincided with encrypted traffic going from under a third of page loads to the overwhelming majority.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
       "prompt": "Which method lets two parties agree on a shared secret over a public channel?",
       "options": [
         "Diffie-Hellman key exchange",
@@ -220,19 +207,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Sikh ruler built an empire centred on Lahore in the early 1800s?",
-      "options": [
-        "Ranjit Singh",
-        "Tipu Sultan",
-        "Bahadur Shah Zafar",
-        "Shivaji"
-      ],
-      "answerIndex": 0,
-      "fact": "He owned the Koh-i-Noor diamond, which the British took from his young son after annexing the Punjab in 1849.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -717,19 +691,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "The Azores archipelago belongs to which country?",
-      "options": [
-        "Portugal",
-        "Spain",
-        "France",
-        "Brazil"
-      ],
-      "answerIndex": 0,
-      "fact": "The islands sit near the meeting point of three tectonic plates, which is why the archipelago is still volcanically active.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Mount Kosciuszko is the highest peak in which country?",
       "options": [
         "Australia",
@@ -1185,19 +1146,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which club won the first five European Cups, from 1956 to 1960?",
-      "options": [
-        "Real Madrid",
-        "Benfica",
-        "AC Milan",
-        "Barcelona"
-      ],
-      "answerIndex": 0,
-      "fact": "The 1960 final, a 7-3 win over Eintracht Frankfurt at Hampden Park, is still often called the finest club match ever played.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
       "prompt": "Who is the only goalkeeper to have won the Ballon d'Or?",
       "options": [
         "Lev Yashin",
@@ -1601,19 +1549,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which planet spins in the opposite direction to most others?",
-      "options": [
-        "Venus",
-        "Mars",
-        "Mercury",
-        "Jupiter"
-      ],
-      "answerIndex": 0,
-      "fact": "A day there is longer than its year, and the Sun rises in the west.",
-      "source": "curated"
-    },
-    {
-      "category": "Science",
       "prompt": "Which dwarf planet is the largest object in the asteroid belt?",
       "options": [
         "Ceres",
@@ -2013,19 +1948,6 @@
       ],
       "answerIndex": 0,
       "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice.",
-      "source": "curated"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which silent comedian dangled from a clock face high above the street in Safety Last!?",
-      "options": [
-        "Harold Lloyd",
-        "Buster Keaton",
-        "Charlie Chaplin",
-        "Stan Laurel"
-      ],
-      "answerIndex": 0,
-      "fact": "He did it after losing a thumb and finger to a prop bomb a few years earlier, hiding the hand in a special glove.",
       "source": "curated"
     },
     {
@@ -2442,19 +2364,6 @@
       ],
       "answerIndex": 0,
       "fact": "Reports of nationwide panic were largely exaggerated by newspapers that were keen to discredit radio as a rival.",
-      "source": "curated"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Russian poet was killed in a duel in 1837?",
-      "options": [
-        "Alexander Pushkin",
-        "Mikhail Lermontov",
-        "Sergei Yesenin",
-        "Vladimir Mayakovsky"
-      ],
-      "answerIndex": 0,
-      "fact": "Lermontov wrote a furious poem blaming high society for the death, and was himself killed in a duel four years later.",
       "source": "curated"
     },
     {

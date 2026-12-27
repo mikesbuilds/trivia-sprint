@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-25",
+  "date": "2027-01-26",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which ruler, known as the Tiger of Mysore, died fighting the British East India Company in 1799?",
+      "prompt": "Which Sikh ruler built an empire centred on Lahore in the early 1800s?",
       "options": [
-        "Ranjit Singh",
-        "Hyder Ali",
         "Shivaji",
-        "Tipu Sultan"
+        "Tipu Sultan",
+        "Ranjit Singh",
+        "Bahadur Shah Zafar"
       ],
-      "answerIndex": 3,
-      "fact": "His armies used iron-cased rockets that so impressed the British they studied captured ones, which led to the Congreve rocket."
+      "answerIndex": 2,
+      "fact": "He owned the Koh-i-Noor diamond, which the British took from his young son after annexing the Punjab in 1849."
     },
     {
       "category": "Science",
-      "prompt": "Which element gives fireworks a deep red colour?",
+      "prompt": "Which planet spins in the opposite direction to most others?",
       "options": [
-        "Copper",
-        "Sodium",
-        "Barium",
-        "Strontium"
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus"
       ],
       "answerIndex": 3,
-      "fact": "Barium gives green, copper blue, and sodium a strong yellow that can drown out every other colour in a mixture."
+      "fact": "A day there is longer than its year, and the Sun rises in the west."
     },
     {
       "category": "Sports",
-      "prompt": "Which forward captained Hungary's Magical Magyars of the early 1950s?",
+      "prompt": "Which club won the first five European Cups, from 1956 to 1960?",
       "options": [
-        "Ferenc Puskas",
-        "Nandor Hidegkuti",
-        "Gyula Grosics",
-        "Sandor Kocsis"
+        "Barcelona",
+        "Benfica",
+        "AC Milan",
+        "Real Madrid"
       ],
-      "answerIndex": 0,
-      "fact": "FIFA's award for the year's best goal is named after him, though his greatest club years came at Real Madrid after he left Hungary."
+      "answerIndex": 3,
+      "fact": "The 1960 final, a 7-3 win over Eintracht Frankfurt at Hampden Park, is still often called the finest club match ever played."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which director made the Three Colours trilogy of the 1990s?",
+      "prompt": "Which silent comedian dangled from a clock face high above the street in Safety Last!?",
       "options": [
-        "Krzysztof Kieslowski",
-        "Michael Haneke",
-        "Andrzej Wajda",
-        "Roman Polanski"
+        "Harold Lloyd",
+        "Stan Laurel",
+        "Charlie Chaplin",
+        "Buster Keaton"
       ],
       "answerIndex": 0,
-      "fact": "The films take their names from the French flag and loosely follow its ideals of liberty, equality and fraternity."
+      "fact": "He did it after losing a thumb and finger to a prop bomb a few years earlier, hiding the hand in a special glove."
     },
     {
       "category": "Geography",
-      "prompt": "Which river flows through Warsaw?",
+      "prompt": "The Azores archipelago belongs to which country?",
       "options": [
-        "The Oder",
-        "The Bug",
-        "The Vistula",
-        "The Elbe"
+        "Brazil",
+        "Portugal",
+        "France",
+        "Spain"
       ],
-      "answerIndex": 2,
-      "fact": "It is Poland's longest river, and long stretches are still unregulated, making it one of the wildest large rivers in Europe."
+      "answerIndex": 1,
+      "fact": "The islands sit near the meeting point of three tectonic plates, which is why the archipelago is still volcanically active."
     },
     {
       "category": "Literature",
-      "prompt": "Which trilogy by Philip Pullman begins with Northern Lights?",
+      "prompt": "Which Russian poet was killed in a duel in 1837?",
       "options": [
-        "The Dark Is Rising",
-        "His Dark Materials",
-        "The Chronicles of Prydain",
-        "Earthsea"
+        "Mikhail Lermontov",
+        "Vladimir Mayakovsky",
+        "Alexander Pushkin",
+        "Sergei Yesenin"
       ],
-      "answerIndex": 1,
-      "fact": "In the United States the first book was titled The Golden Compass. The trilogy's own name comes from a line in Milton's Paradise Lost."
+      "answerIndex": 2,
+      "fact": "Lermontov wrote a furious poem blaming high society for the death, and was himself killed in a duel four years later."
     },
     {
       "category": "Technology",
-      "prompt": "Which attack tricks a logged-in user's browser into performing an action they never intended?",
+      "prompt": "Which non-profit certificate authority issues free automated TLS certificates?",
       "options": [
-        "Phishing",
-        "Cross-site request forgery",
-        "Man in the middle",
-        "Credential stuffing"
+        "Verisign",
+        "Let's Encrypt",
+        "DigiCert",
+        "GlobalSign"
       ],
       "answerIndex": 1,
-      "fact": "The defence is a secret token the attacker's site cannot read, which is why frameworks add one to every form by default."
+      "fact": "Its launch coincided with encrypted traffic going from under a third of page loads to the overwhelming majority."
     }
   ]
 }

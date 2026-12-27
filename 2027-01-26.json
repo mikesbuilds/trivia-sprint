@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-26",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Sikh ruler built an empire centred on Lahore in the early 1800s?",
+      "options": [
+        "Shivaji",
+        "Tipu Sultan",
+        "Ranjit Singh",
+        "Bahadur Shah Zafar"
+      ],
+      "answerIndex": 2,
+      "fact": "He owned the Koh-i-Noor diamond, which the British took from his young son after annexing the Punjab in 1849."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which planet spins in the opposite direction to most others?",
+      "options": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus"
+      ],
+      "answerIndex": 3,
+      "fact": "A day there is longer than its year, and the Sun rises in the west."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which club won the first five European Cups, from 1956 to 1960?",
+      "options": [
+        "Barcelona",
+        "Benfica",
+        "AC Milan",
+        "Real Madrid"
+      ],
+      "answerIndex": 3,
+      "fact": "The 1960 final, a 7-3 win over Eintracht Frankfurt at Hampden Park, is still often called the finest club match ever played."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which silent comedian dangled from a clock face high above the street in Safety Last!?",
+      "options": [
+        "Harold Lloyd",
+        "Stan Laurel",
+        "Charlie Chaplin",
+        "Buster Keaton"
+      ],
+      "answerIndex": 0,
+      "fact": "He did it after losing a thumb and finger to a prop bomb a few years earlier, hiding the hand in a special glove."
+    },
+    {
+      "category": "Geography",
+      "prompt": "The Azores archipelago belongs to which country?",
+      "options": [
+        "Brazil",
+        "Portugal",
+        "France",
+        "Spain"
+      ],
+      "answerIndex": 1,
+      "fact": "The islands sit near the meeting point of three tectonic plates, which is why the archipelago is still volcanically active."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Russian poet was killed in a duel in 1837?",
+      "options": [
+        "Mikhail Lermontov",
+        "Vladimir Mayakovsky",
+        "Alexander Pushkin",
+        "Sergei Yesenin"
+      ],
+      "answerIndex": 2,
+      "fact": "Lermontov wrote a furious poem blaming high society for the death, and was himself killed in a duel four years later."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which non-profit certificate authority issues free automated TLS certificates?",
+      "options": [
+        "Verisign",
+        "Let's Encrypt",
+        "DigiCert",
+        "GlobalSign"
+      ],
+      "answerIndex": 1,
+      "fact": "Its launch coincided with encrypted traffic going from under a third of page loads to the overwhelming majority."
+    }
+  ]
+}
