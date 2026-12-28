@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which method lets two parties agree on a shared secret over a public channel?",
-      "options": [
-        "Diffie-Hellman key exchange",
-        "A rainbow table",
-        "Steganography",
-        "A one-time pad"
-      ],
-      "answerIndex": 0,
-      "fact": "An eavesdropper can watch every message exchanged and still not derive the secret, which is what makes encrypted web traffic possible.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
       "prompt": "Which storage model, used by services like Amazon S3, keeps each item alongside its own metadata?",
       "options": [
         "Block storage",
@@ -207,19 +194,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which queen of Ndongo and Matamba resisted Portuguese expansion in seventeenth-century Angola?",
-      "options": [
-        "Nzinga",
-        "Amina",
-        "Yaa Asantewaa",
-        "Makeda"
-      ],
-      "answerIndex": 0,
-      "fact": "Offered no chair at peace talks with the Portuguese governor, she reportedly had an attendant kneel to serve as her seat.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -691,19 +665,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Mount Kosciuszko is the highest peak in which country?",
-      "options": [
-        "Australia",
-        "New Zealand",
-        "Poland",
-        "Canada"
-      ],
-      "answerIndex": 0,
-      "fact": "A Polish explorer named it in 1840 after Tadeusz Kosciuszko, a hero of the fight for Polish independence.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Mount Olympus is the highest mountain in which country?",
       "options": [
         "Greece",
@@ -1146,19 +1107,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Who is the only goalkeeper to have won the Ballon d'Or?",
-      "options": [
-        "Lev Yashin",
-        "Gianluigi Buffon",
-        "Manuel Neuer",
-        "Dino Zoff"
-      ],
-      "answerIndex": 0,
-      "fact": "He won it in 1963, and the award for the year's best goalkeeper now carries his name.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which baseball player broke Lou Gehrig's record for consecutive games played?",
       "options": [
         "Cal Ripken Jr.",
@@ -1549,19 +1497,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which dwarf planet is the largest object in the asteroid belt?",
-      "options": [
-        "Ceres",
-        "Vesta",
-        "Pallas",
-        "Eris"
-      ],
-      "answerIndex": 0,
-      "fact": "It holds about a third of the belt's entire mass, and the Dawn probe found bright salt deposits in its craters.",
-      "source": "curated"
-    },
-    {
-      "category": "Science",
       "prompt": "Which spacecraft, launched in 1977, is the most distant human-made object?",
       "options": [
         "Voyager 1",
@@ -1948,19 +1883,6 @@
       ],
       "answerIndex": 0,
       "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice.",
-      "source": "curated"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which actress won a record four Academy Awards for acting?",
-      "options": [
-        "Katharine Hepburn",
-        "Meryl Streep",
-        "Bette Davis",
-        "Ingrid Bergman"
-      ],
-      "answerIndex": 0,
-      "fact": "She never attended a ceremony to collect any of them, appearing only once, in 1974, to present an award to a friend.",
       "source": "curated"
     },
     {
@@ -2364,19 +2286,6 @@
       ],
       "answerIndex": 0,
       "fact": "Reports of nationwide panic were largely exaggerated by newspapers that were keen to discredit radio as a rival.",
-      "source": "curated"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Greek comic playwright wrote Lysistrata?",
-      "options": [
-        "Aristophanes",
-        "Menander",
-        "Sophocles",
-        "Euripides"
-      ],
-      "answerIndex": 0,
-      "fact": "Its women end a war by refusing their husbands until the men agree to make peace.",
       "source": "curated"
     },
     {

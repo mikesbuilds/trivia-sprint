@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-26",
+  "date": "2027-01-27",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Sikh ruler built an empire centred on Lahore in the early 1800s?",
+      "prompt": "Which queen of Ndongo and Matamba resisted Portuguese expansion in seventeenth-century Angola?",
       "options": [
-        "Shivaji",
-        "Tipu Sultan",
-        "Ranjit Singh",
-        "Bahadur Shah Zafar"
+        "Makeda",
+        "Nzinga",
+        "Yaa Asantewaa",
+        "Amina"
       ],
-      "answerIndex": 2,
-      "fact": "He owned the Koh-i-Noor diamond, which the British took from his young son after annexing the Punjab in 1849."
+      "answerIndex": 1,
+      "fact": "Offered no chair at peace talks with the Portuguese governor, she reportedly had an attendant kneel to serve as her seat."
     },
     {
       "category": "Science",
-      "prompt": "Which planet spins in the opposite direction to most others?",
+      "prompt": "Which dwarf planet is the largest object in the asteroid belt?",
       "options": [
-        "Mars",
-        "Mercury",
-        "Jupiter",
-        "Venus"
+        "Pallas",
+        "Vesta",
+        "Eris",
+        "Ceres"
       ],
       "answerIndex": 3,
-      "fact": "A day there is longer than its year, and the Sun rises in the west."
+      "fact": "It holds about a third of the belt's entire mass, and the Dawn probe found bright salt deposits in its craters."
     },
     {
       "category": "Sports",
-      "prompt": "Which club won the first five European Cups, from 1956 to 1960?",
+      "prompt": "Who is the only goalkeeper to have won the Ballon d'Or?",
       "options": [
-        "Barcelona",
-        "Benfica",
-        "AC Milan",
-        "Real Madrid"
+        "Manuel Neuer",
+        "Dino Zoff",
+        "Lev Yashin",
+        "Gianluigi Buffon"
       ],
-      "answerIndex": 3,
-      "fact": "The 1960 final, a 7-3 win over Eintracht Frankfurt at Hampden Park, is still often called the finest club match ever played."
+      "answerIndex": 2,
+      "fact": "He won it in 1963, and the award for the year's best goalkeeper now carries his name."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which silent comedian dangled from a clock face high above the street in Safety Last!?",
+      "prompt": "Which actress won a record four Academy Awards for acting?",
       "options": [
-        "Harold Lloyd",
-        "Stan Laurel",
-        "Charlie Chaplin",
-        "Buster Keaton"
+        "Katharine Hepburn",
+        "Ingrid Bergman",
+        "Bette Davis",
+        "Meryl Streep"
       ],
       "answerIndex": 0,
-      "fact": "He did it after losing a thumb and finger to a prop bomb a few years earlier, hiding the hand in a special glove."
+      "fact": "She never attended a ceremony to collect any of them, appearing only once, in 1974, to present an award to a friend."
     },
     {
       "category": "Geography",
-      "prompt": "The Azores archipelago belongs to which country?",
+      "prompt": "Mount Kosciuszko is the highest peak in which country?",
       "options": [
-        "Brazil",
-        "Portugal",
-        "France",
-        "Spain"
+        "New Zealand",
+        "Australia",
+        "Canada",
+        "Poland"
       ],
       "answerIndex": 1,
-      "fact": "The islands sit near the meeting point of three tectonic plates, which is why the archipelago is still volcanically active."
+      "fact": "A Polish explorer named it in 1840 after Tadeusz Kosciuszko, a hero of the fight for Polish independence."
     },
     {
       "category": "Literature",
-      "prompt": "Which Russian poet was killed in a duel in 1837?",
+      "prompt": "Which Greek comic playwright wrote Lysistrata?",
       "options": [
-        "Mikhail Lermontov",
-        "Vladimir Mayakovsky",
-        "Alexander Pushkin",
-        "Sergei Yesenin"
+        "Sophocles",
+        "Menander",
+        "Euripides",
+        "Aristophanes"
       ],
-      "answerIndex": 2,
-      "fact": "Lermontov wrote a furious poem blaming high society for the death, and was himself killed in a duel four years later."
+      "answerIndex": 3,
+      "fact": "Its women end a war by refusing their husbands until the men agree to make peace."
     },
     {
       "category": "Technology",
-      "prompt": "Which non-profit certificate authority issues free automated TLS certificates?",
+      "prompt": "Which method lets two parties agree on a shared secret over a public channel?",
       "options": [
-        "Verisign",
-        "Let's Encrypt",
-        "DigiCert",
-        "GlobalSign"
+        "A rainbow table",
+        "A one-time pad",
+        "Diffie-Hellman key exchange",
+        "Steganography"
       ],
-      "answerIndex": 1,
-      "fact": "Its launch coincided with encrypted traffic going from under a third of page loads to the overwhelming majority."
+      "answerIndex": 2,
+      "fact": "An eavesdropper can watch every message exchanged and still not derive the secret, which is what makes encrypted web traffic possible."
     }
   ]
 }

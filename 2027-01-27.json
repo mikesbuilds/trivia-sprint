@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-27",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which queen of Ndongo and Matamba resisted Portuguese expansion in seventeenth-century Angola?",
+      "options": [
+        "Makeda",
+        "Nzinga",
+        "Yaa Asantewaa",
+        "Amina"
+      ],
+      "answerIndex": 1,
+      "fact": "Offered no chair at peace talks with the Portuguese governor, she reportedly had an attendant kneel to serve as her seat."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which dwarf planet is the largest object in the asteroid belt?",
+      "options": [
+        "Pallas",
+        "Vesta",
+        "Eris",
+        "Ceres"
+      ],
+      "answerIndex": 3,
+      "fact": "It holds about a third of the belt's entire mass, and the Dawn probe found bright salt deposits in its craters."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Who is the only goalkeeper to have won the Ballon d'Or?",
+      "options": [
+        "Manuel Neuer",
+        "Dino Zoff",
+        "Lev Yashin",
+        "Gianluigi Buffon"
+      ],
+      "answerIndex": 2,
+      "fact": "He won it in 1963, and the award for the year's best goalkeeper now carries his name."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which actress won a record four Academy Awards for acting?",
+      "options": [
+        "Katharine Hepburn",
+        "Ingrid Bergman",
+        "Bette Davis",
+        "Meryl Streep"
+      ],
+      "answerIndex": 0,
+      "fact": "She never attended a ceremony to collect any of them, appearing only once, in 1974, to present an award to a friend."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Mount Kosciuszko is the highest peak in which country?",
+      "options": [
+        "New Zealand",
+        "Australia",
+        "Canada",
+        "Poland"
+      ],
+      "answerIndex": 1,
+      "fact": "A Polish explorer named it in 1840 after Tadeusz Kosciuszko, a hero of the fight for Polish independence."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Greek comic playwright wrote Lysistrata?",
+      "options": [
+        "Sophocles",
+        "Menander",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "answerIndex": 3,
+      "fact": "Its women end a war by refusing their husbands until the men agree to make peace."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which method lets two parties agree on a shared secret over a public channel?",
+      "options": [
+        "A rainbow table",
+        "A one-time pad",
+        "Diffie-Hellman key exchange",
+        "Steganography"
+      ],
+      "answerIndex": 2,
+      "fact": "An eavesdropper can watch every message exchanged and still not derive the secret, which is what makes encrypted web traffic possible."
+    }
+  ]
+}
