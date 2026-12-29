@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-28",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which king of Wessex defeated the Danes at the Battle of Edington in 878?",
+      "options": [
+        "Edward the Elder",
+        "Athelstan",
+        "Alfred the Great",
+        "Cnut"
+      ],
+      "answerIndex": 2,
+      "fact": "He and Cnut are the only English monarchs known as the Great, and the story of him burning a peasant woman's cakes was written down long after his death."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which spacecraft, launched in 1977, is the most distant human-made object?",
+      "options": [
+        "Voyager 1",
+        "Voyager 2",
+        "New Horizons",
+        "Pioneer 10"
+      ],
+      "answerIndex": 0,
+      "fact": "It crossed into interstellar space in 2012 and still sends data home on a transmitter of roughly twenty watts."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which baseball player broke Lou Gehrig's record for consecutive games played?",
+      "options": [
+        "Cal Ripken Jr.",
+        "Mike Schmidt",
+        "Pete Rose",
+        "Derek Jeter"
+      ],
+      "answerIndex": 0,
+      "fact": "He finished on 2,632 games in a row, and Gehrig's mark had stood for 56 years and been considered unbreakable."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Japanese director made Rashomon and Seven Samurai?",
+      "options": [
+        "Hayao Miyazaki",
+        "Akira Kurosawa",
+        "Yasujiro Ozu",
+        "Kenji Mizoguchi"
+      ],
+      "answerIndex": 1,
+      "fact": "Seven Samurai was remade in Hollywood as the western The Magnificent Seven."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Mount Olympus is the highest mountain in which country?",
+      "options": [
+        "Bulgaria",
+        "Albania",
+        "Turkey",
+        "Greece"
+      ],
+      "answerIndex": 3,
+      "fact": "Its summit was first reached in 1913, though in myth it had housed the gods for millennia."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Roman poet wrote the Metamorphoses?",
+      "options": [
+        "Virgil",
+        "Horace",
+        "Catullus",
+        "Ovid"
+      ],
+      "answerIndex": 3,
+      "fact": "Augustus exiled him to the Black Sea coast, for reasons he described only as a poem and a mistake."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which storage model, used by services like Amazon S3, keeps each item alongside its own metadata?",
+      "options": [
+        "Tape storage",
+        "Object storage",
+        "Block storage",
+        "File storage"
+      ],
+      "answerIndex": 1,
+      "fact": "There is no directory tree at all. The flat namespace is what lets it scale to trillions of items without a slow lookup."
+    }
+  ]
+}
