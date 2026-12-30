@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-29",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which 1720 London share crash followed frenzied speculation in a company holding Spain's slave-trade contract?",
+      "options": [
+        "The Mississippi Bubble",
+        "Railway Mania",
+        "The South Sea Bubble",
+        "Tulip mania"
+      ],
+      "answerIndex": 2,
+      "fact": "Isaac Newton lost a fortune in it, and is said to have remarked that he could calculate the motions of heavenly bodies but not the madness of people."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which unit of astronomical distance equals about 3.26 light years?",
+      "options": [
+        "The parsec",
+        "The astronomical unit",
+        "The light minute",
+        "The megametre"
+      ],
+      "answerIndex": 0,
+      "fact": "It is the distance at which a star shows a parallax of one arcsecond as Earth orbits the Sun."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which pitcher threw a record seven no-hitters in Major League Baseball?",
+      "options": [
+        "Cy Young",
+        "Randy Johnson",
+        "Nolan Ryan",
+        "Sandy Koufax"
+      ],
+      "answerIndex": 2,
+      "fact": "His last came at the age of 44, and he also holds the career strikeout record by a wide margin."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Indian director made the Apu Trilogy?",
+      "options": [
+        "Raj Kapoor",
+        "Guru Dutt",
+        "Ritwik Ghatak",
+        "Satyajit Ray"
+      ],
+      "answerIndex": 3,
+      "fact": "He received an honorary Oscar in 1992, accepting it by video from a hospital bed in Calcutta weeks before he died."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which mountain range runs down the eastern side of Australia?",
+      "options": [
+        "The Hamersley Range",
+        "The Great Dividing Range",
+        "The MacDonnell Ranges",
+        "The Flinders Ranges"
+      ],
+      "answerIndex": 1,
+      "fact": "It stretches about 3,500 kilometres from Queensland to Victoria, and most Australians live on its wetter coastal side."
+    },
+    {
+      "category": "Literature",
+      "prompt": "In Dante's Inferno, which poet guides Dante through Hell?",
+      "options": [
+        "Virgil",
+        "Ovid",
+        "Homer",
+        "Petrarch"
+      ],
+      "answerIndex": 0,
+      "fact": "As a pagan he cannot enter Paradise, so Beatrice takes over as his guide through Heaven."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which practice defines servers and networks in version-controlled configuration files?",
+      "options": [
+        "Blue-green deployment",
+        "Infrastructure as code",
+        "Continuous deployment",
+        "Containerisation"
+      ],
+      "answerIndex": 1,
+      "fact": "Its main benefit is not automation but review: a change to production becomes a diff someone else can read before it happens."
+    }
+  ]
+}

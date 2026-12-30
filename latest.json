@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-28",
+  "date": "2027-01-29",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which king of Wessex defeated the Danes at the Battle of Edington in 878?",
+      "prompt": "Which 1720 London share crash followed frenzied speculation in a company holding Spain's slave-trade contract?",
       "options": [
-        "Edward the Elder",
-        "Athelstan",
-        "Alfred the Great",
-        "Cnut"
+        "The Mississippi Bubble",
+        "Railway Mania",
+        "The South Sea Bubble",
+        "Tulip mania"
       ],
       "answerIndex": 2,
-      "fact": "He and Cnut are the only English monarchs known as the Great, and the story of him burning a peasant woman's cakes was written down long after his death."
+      "fact": "Isaac Newton lost a fortune in it, and is said to have remarked that he could calculate the motions of heavenly bodies but not the madness of people."
     },
     {
       "category": "Science",
-      "prompt": "Which spacecraft, launched in 1977, is the most distant human-made object?",
+      "prompt": "Which unit of astronomical distance equals about 3.26 light years?",
       "options": [
-        "Voyager 1",
-        "Voyager 2",
-        "New Horizons",
-        "Pioneer 10"
+        "The parsec",
+        "The astronomical unit",
+        "The light minute",
+        "The megametre"
       ],
       "answerIndex": 0,
-      "fact": "It crossed into interstellar space in 2012 and still sends data home on a transmitter of roughly twenty watts."
+      "fact": "It is the distance at which a star shows a parallax of one arcsecond as Earth orbits the Sun."
     },
     {
       "category": "Sports",
-      "prompt": "Which baseball player broke Lou Gehrig's record for consecutive games played?",
+      "prompt": "Which pitcher threw a record seven no-hitters in Major League Baseball?",
       "options": [
-        "Cal Ripken Jr.",
-        "Mike Schmidt",
-        "Pete Rose",
-        "Derek Jeter"
+        "Cy Young",
+        "Randy Johnson",
+        "Nolan Ryan",
+        "Sandy Koufax"
       ],
-      "answerIndex": 0,
-      "fact": "He finished on 2,632 games in a row, and Gehrig's mark had stood for 56 years and been considered unbreakable."
+      "answerIndex": 2,
+      "fact": "His last came at the age of 44, and he also holds the career strikeout record by a wide margin."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which Japanese director made Rashomon and Seven Samurai?",
+      "prompt": "Which Indian director made the Apu Trilogy?",
       "options": [
-        "Hayao Miyazaki",
-        "Akira Kurosawa",
-        "Yasujiro Ozu",
-        "Kenji Mizoguchi"
+        "Raj Kapoor",
+        "Guru Dutt",
+        "Ritwik Ghatak",
+        "Satyajit Ray"
       ],
-      "answerIndex": 1,
-      "fact": "Seven Samurai was remade in Hollywood as the western The Magnificent Seven."
+      "answerIndex": 3,
+      "fact": "He received an honorary Oscar in 1992, accepting it by video from a hospital bed in Calcutta weeks before he died."
     },
     {
       "category": "Geography",
-      "prompt": "Mount Olympus is the highest mountain in which country?",
+      "prompt": "Which mountain range runs down the eastern side of Australia?",
       "options": [
-        "Bulgaria",
-        "Albania",
-        "Turkey",
-        "Greece"
+        "The Hamersley Range",
+        "The Great Dividing Range",
+        "The MacDonnell Ranges",
+        "The Flinders Ranges"
       ],
-      "answerIndex": 3,
-      "fact": "Its summit was first reached in 1913, though in myth it had housed the gods for millennia."
+      "answerIndex": 1,
+      "fact": "It stretches about 3,500 kilometres from Queensland to Victoria, and most Australians live on its wetter coastal side."
     },
     {
       "category": "Literature",
-      "prompt": "Which Roman poet wrote the Metamorphoses?",
+      "prompt": "In Dante's Inferno, which poet guides Dante through Hell?",
       "options": [
         "Virgil",
-        "Horace",
-        "Catullus",
-        "Ovid"
+        "Ovid",
+        "Homer",
+        "Petrarch"
       ],
-      "answerIndex": 3,
-      "fact": "Augustus exiled him to the Black Sea coast, for reasons he described only as a poem and a mistake."
+      "answerIndex": 0,
+      "fact": "As a pagan he cannot enter Paradise, so Beatrice takes over as his guide through Heaven."
     },
     {
       "category": "Technology",
-      "prompt": "Which storage model, used by services like Amazon S3, keeps each item alongside its own metadata?",
+      "prompt": "Which practice defines servers and networks in version-controlled configuration files?",
       "options": [
-        "Tape storage",
-        "Object storage",
-        "Block storage",
-        "File storage"
+        "Blue-green deployment",
+        "Infrastructure as code",
+        "Continuous deployment",
+        "Containerisation"
       ],
       "answerIndex": 1,
-      "fact": "There is no directory tree at all. The flat namespace is what lets it scale to trillions of items without a slow lookup."
+      "fact": "Its main benefit is not automation but review: a change to production becomes a diff someone else can read before it happens."
     }
   ]
 }
