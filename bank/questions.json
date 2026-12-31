@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which file in a Git repository lists paths that should not be tracked?",
-      "options": [
-        ".gitconfig",
-        ".gitattributes",
-        ".gitkeep",
-        ".gitignore"
-      ],
-      "answerIndex": 3,
-      "fact": "It has no effect on files already tracked, which is why a leaked secret usually needs history rewriting rather than a one-line addition.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
       "prompt": "Which technique reduces a model's precision to make it smaller and faster to run?",
       "options": [
         "Quantisation",
@@ -168,19 +155,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which 1825 revolt by Russian army officers is named after the month it took place?",
-      "options": [
-        "The Decembrist revolt",
-        "The Kronstadt rebellion",
-        "The October Revolution",
-        "The Streltsy revolt"
-      ],
-      "answerIndex": 0,
-      "fact": "It was crushed in a single afternoon, but the officers' exile to Siberia, where many of their wives followed them, made them heroes to later revolutionaries.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -613,19 +587,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Which is the longest river in Australia?",
-      "options": [
-        "The Murray",
-        "The Darling",
-        "The Murrumbidgee",
-        "The Lachlan"
-      ],
-      "answerIndex": 0,
-      "fact": "So much water is drawn off upstream that its mouth has had to be dredged for much of the time since 2002 to keep it open.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "The burning gas crater nicknamed the Door to Hell is in which country?",
       "options": [
         "Turkmenistan",
@@ -1029,19 +990,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which player won a record eleven NBA championships with the Boston Celtics?",
-      "options": [
-        "Bill Russell",
-        "Michael Jordan",
-        "Robert Horry",
-        "Kareem Abdul-Jabbar"
-      ],
-      "answerIndex": 0,
-      "fact": "He won his last two as player-coach, making him the NBA's first Black head coach.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which NBA team set the regular-season record of 73 wins in 2015-16?",
       "options": [
         "The Golden State Warriors",
@@ -1393,19 +1341,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which astronomer showed in 1929 that galaxies recede at speeds proportional to their distance?",
-      "options": [
-        "Edwin Hubble",
-        "Harlow Shapley",
-        "Arthur Eddington",
-        "Carl Sagan"
-      ],
-      "answerIndex": 0,
-      "fact": "He had already shown that the Andromeda nebula was a separate galaxy, which multiplied the known size of the universe.",
-      "source": "curated"
-    },
-    {
-      "category": "Science",
       "prompt": "Which astronomer discovered pulsars as a graduate student in 1967?",
       "options": [
         "Jocelyn Bell Burnell",
@@ -1753,19 +1688,6 @@
       ],
       "answerIndex": 0,
       "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice.",
-      "source": "curated"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which Stephen Sondheim musical follows a murderous barber on Fleet Street?",
-      "options": [
-        "Sweeney Todd",
-        "Into the Woods",
-        "Company",
-        "Assassins"
-      ],
-      "answerIndex": 0,
-      "fact": "Almost all of it is sung, with very little spoken dialogue, and Sondheim thought of it as a kind of black operetta.",
       "source": "curated"
     },
     {
@@ -2130,19 +2052,6 @@
       ],
       "answerIndex": 0,
       "fact": "Reports of nationwide panic were largely exaggerated by newspapers that were keen to discredit radio as a rival.",
-      "source": "curated"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which knight of the Round Table faces the Green Knight in the medieval poem?",
-      "options": [
-        "Sir Gawain",
-        "Sir Lancelot",
-        "Sir Galahad",
-        "Sir Percival"
-      ],
-      "answerIndex": 0,
-      "fact": "He agrees to receive a return blow a year later, and the poem's author remains unknown.",
       "source": "curated"
     },
     {

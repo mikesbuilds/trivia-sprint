@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-29",
+  "date": "2027-01-30",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which 1720 London share crash followed frenzied speculation in a company holding Spain's slave-trade contract?",
+      "prompt": "Which 1825 revolt by Russian army officers is named after the month it took place?",
       "options": [
-        "The Mississippi Bubble",
-        "Railway Mania",
-        "The South Sea Bubble",
-        "Tulip mania"
+        "The Streltsy revolt",
+        "The Decembrist revolt",
+        "The Kronstadt rebellion",
+        "The October Revolution"
       ],
-      "answerIndex": 2,
-      "fact": "Isaac Newton lost a fortune in it, and is said to have remarked that he could calculate the motions of heavenly bodies but not the madness of people."
+      "answerIndex": 1,
+      "fact": "It was crushed in a single afternoon, but the officers' exile to Siberia, where many of their wives followed them, made them heroes to later revolutionaries."
     },
     {
       "category": "Science",
-      "prompt": "Which unit of astronomical distance equals about 3.26 light years?",
+      "prompt": "Which astronomer showed in 1929 that galaxies recede at speeds proportional to their distance?",
       "options": [
-        "The parsec",
-        "The astronomical unit",
-        "The light minute",
-        "The megametre"
+        "Harlow Shapley",
+        "Arthur Eddington",
+        "Carl Sagan",
+        "Edwin Hubble"
       ],
-      "answerIndex": 0,
-      "fact": "It is the distance at which a star shows a parallax of one arcsecond as Earth orbits the Sun."
+      "answerIndex": 3,
+      "fact": "He had already shown that the Andromeda nebula was a separate galaxy, which multiplied the known size of the universe."
     },
     {
       "category": "Sports",
-      "prompt": "Which pitcher threw a record seven no-hitters in Major League Baseball?",
+      "prompt": "Which player won a record eleven NBA championships with the Boston Celtics?",
       "options": [
-        "Cy Young",
-        "Randy Johnson",
-        "Nolan Ryan",
-        "Sandy Koufax"
+        "Kareem Abdul-Jabbar",
+        "Robert Horry",
+        "Michael Jordan",
+        "Bill Russell"
       ],
-      "answerIndex": 2,
-      "fact": "His last came at the age of 44, and he also holds the career strikeout record by a wide margin."
+      "answerIndex": 3,
+      "fact": "He won his last two as player-coach, making him the NBA's first Black head coach."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which Indian director made the Apu Trilogy?",
+      "prompt": "Which Stephen Sondheim musical follows a murderous barber on Fleet Street?",
       "options": [
-        "Raj Kapoor",
-        "Guru Dutt",
-        "Ritwik Ghatak",
-        "Satyajit Ray"
+        "Assassins",
+        "Company",
+        "Sweeney Todd",
+        "Into the Woods"
       ],
-      "answerIndex": 3,
-      "fact": "He received an honorary Oscar in 1992, accepting it by video from a hospital bed in Calcutta weeks before he died."
+      "answerIndex": 2,
+      "fact": "Almost all of it is sung, with very little spoken dialogue, and Sondheim thought of it as a kind of black operetta."
     },
     {
       "category": "Geography",
-      "prompt": "Which mountain range runs down the eastern side of Australia?",
+      "prompt": "Which is the longest river in Australia?",
       "options": [
-        "The Hamersley Range",
-        "The Great Dividing Range",
-        "The MacDonnell Ranges",
-        "The Flinders Ranges"
+        "The Darling",
+        "The Lachlan",
+        "The Murray",
+        "The Murrumbidgee"
       ],
-      "answerIndex": 1,
-      "fact": "It stretches about 3,500 kilometres from Queensland to Victoria, and most Australians live on its wetter coastal side."
+      "answerIndex": 2,
+      "fact": "So much water is drawn off upstream that its mouth has had to be dredged for much of the time since 2002 to keep it open."
     },
     {
       "category": "Literature",
-      "prompt": "In Dante's Inferno, which poet guides Dante through Hell?",
+      "prompt": "Which knight of the Round Table faces the Green Knight in the medieval poem?",
       "options": [
-        "Virgil",
-        "Ovid",
-        "Homer",
-        "Petrarch"
+        "Sir Gawain",
+        "Sir Percival",
+        "Sir Lancelot",
+        "Sir Galahad"
       ],
       "answerIndex": 0,
-      "fact": "As a pagan he cannot enter Paradise, so Beatrice takes over as his guide through Heaven."
+      "fact": "He agrees to receive a return blow a year later, and the poem's author remains unknown."
     },
     {
       "category": "Technology",
-      "prompt": "Which practice defines servers and networks in version-controlled configuration files?",
+      "prompt": "Which file in a Git repository lists paths that should not be tracked?",
       "options": [
-        "Blue-green deployment",
-        "Infrastructure as code",
-        "Continuous deployment",
-        "Containerisation"
+        ".gitattributes",
+        ".gitignore",
+        ".gitconfig",
+        ".gitkeep"
       ],
       "answerIndex": 1,
-      "fact": "Its main benefit is not automation but review: a change to production becomes a diff someone else can read before it happens."
+      "fact": "It has no effect on files already tracked, which is why a leaked secret usually needs history rewriting rather than a one-line addition."
     }
   ]
 }

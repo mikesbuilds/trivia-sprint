@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-30",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which 1825 revolt by Russian army officers is named after the month it took place?",
+      "options": [
+        "The Streltsy revolt",
+        "The Decembrist revolt",
+        "The Kronstadt rebellion",
+        "The October Revolution"
+      ],
+      "answerIndex": 1,
+      "fact": "It was crushed in a single afternoon, but the officers' exile to Siberia, where many of their wives followed them, made them heroes to later revolutionaries."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which astronomer showed in 1929 that galaxies recede at speeds proportional to their distance?",
+      "options": [
+        "Harlow Shapley",
+        "Arthur Eddington",
+        "Carl Sagan",
+        "Edwin Hubble"
+      ],
+      "answerIndex": 3,
+      "fact": "He had already shown that the Andromeda nebula was a separate galaxy, which multiplied the known size of the universe."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which player won a record eleven NBA championships with the Boston Celtics?",
+      "options": [
+        "Kareem Abdul-Jabbar",
+        "Robert Horry",
+        "Michael Jordan",
+        "Bill Russell"
+      ],
+      "answerIndex": 3,
+      "fact": "He won his last two as player-coach, making him the NBA's first Black head coach."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Stephen Sondheim musical follows a murderous barber on Fleet Street?",
+      "options": [
+        "Assassins",
+        "Company",
+        "Sweeney Todd",
+        "Into the Woods"
+      ],
+      "answerIndex": 2,
+      "fact": "Almost all of it is sung, with very little spoken dialogue, and Sondheim thought of it as a kind of black operetta."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Which is the longest river in Australia?",
+      "options": [
+        "The Darling",
+        "The Lachlan",
+        "The Murray",
+        "The Murrumbidgee"
+      ],
+      "answerIndex": 2,
+      "fact": "So much water is drawn off upstream that its mouth has had to be dredged for much of the time since 2002 to keep it open."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which knight of the Round Table faces the Green Knight in the medieval poem?",
+      "options": [
+        "Sir Gawain",
+        "Sir Percival",
+        "Sir Lancelot",
+        "Sir Galahad"
+      ],
+      "answerIndex": 0,
+      "fact": "He agrees to receive a return blow a year later, and the poem's author remains unknown."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which file in a Git repository lists paths that should not be tracked?",
+      "options": [
+        ".gitattributes",
+        ".gitignore",
+        ".gitconfig",
+        ".gitkeep"
+      ],
+      "answerIndex": 1,
+      "fact": "It has no effect on files already tracked, which is why a leaked secret usually needs history rewriting rather than a one-line addition."
+    }
+  ]
+}
