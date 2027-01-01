@@ -132,19 +132,6 @@
     },
     {
       "category": "Technology",
-      "prompt": "Which technique reduces a model's precision to make it smaller and faster to run?",
-      "options": [
-        "Quantisation",
-        "Backpropagation",
-        "Regularisation",
-        "Normalisation"
-      ],
-      "answerIndex": 0,
-      "fact": "Dropping from 16-bit to 4-bit numbers can shrink a model roughly fourfold with surprisingly little loss, which is what puts one on a laptop.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "Technology",
       "prompt": "Which company's engineers proposed the packet-switching idea underlying modern networks, independently of a British counterpart?",
       "options": [
         "IBM",
@@ -155,19 +142,6 @@
       "answerIndex": 1,
       "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
       "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Cossack led a huge peasant uprising against Catherine the Great in 1773?",
-      "options": [
-        "Yemelyan Pugachev",
-        "Stenka Razin",
-        "Bohdan Khmelnytsky",
-        "Ivan Mazepa"
-      ],
-      "answerIndex": 0,
-      "fact": "He claimed to be her murdered husband, Peter III, and drew enormous support before being betrayed and executed in Moscow.",
-      "source": "curated"
     },
     {
       "category": "History",
@@ -587,19 +561,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "The burning gas crater nicknamed the Door to Hell is in which country?",
-      "options": [
-        "Turkmenistan",
-        "Uzbekistan",
-        "Kazakhstan",
-        "Azerbaijan"
-      ],
-      "answerIndex": 0,
-      "fact": "Soviet geologists are said to have set it alight decades ago to burn off the gas, expecting it to go out within weeks.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Most of the Pamir Mountains lie in which country?",
       "options": [
         "Tajikistan",
@@ -990,19 +951,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which NBA team set the regular-season record of 73 wins in 2015-16?",
-      "options": [
-        "The Golden State Warriors",
-        "The Chicago Bulls",
-        "The Los Angeles Lakers",
-        "The Boston Celtics"
-      ],
-      "answerIndex": 0,
-      "fact": "They broke the Chicago Bulls' record of 72, then lost the final after leading three games to one.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which racehorse won the 1973 Belmont Stakes by 31 lengths to take the US Triple Crown?",
       "options": [
         "Secretariat",
@@ -1341,19 +1289,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Which astronomer discovered pulsars as a graduate student in 1967?",
-      "options": [
-        "Jocelyn Bell Burnell",
-        "Vera Rubin",
-        "Henrietta Leavitt",
-        "Cecilia Payne"
-      ],
-      "answerIndex": 0,
-      "fact": "The signal was so regular it was briefly labelled LGM-1, for little green men. Her supervisor shared a Nobel Prize for it, and she did not.",
-      "source": "curated"
-    },
-    {
-      "category": "Science",
       "prompt": "Whose 1925 thesis showed that stars are made mostly of hydrogen and helium?",
       "options": [
         "Cecilia Payne",
@@ -1688,19 +1623,6 @@
       ],
       "answerIndex": 0,
       "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice.",
-      "source": "curated"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which artist submitted a signed porcelain urinal titled Fountain to a 1917 exhibition?",
-      "options": [
-        "Marcel Duchamp",
-        "Man Ray",
-        "Rene Magritte",
-        "Salvador Dali"
-      ],
-      "answerIndex": 0,
-      "fact": "The original was lost, and the versions in museums are replicas he authorised decades later.",
       "source": "curated"
     },
     {
@@ -2052,19 +1974,6 @@
       ],
       "answerIndex": 0,
       "fact": "Reports of nationwide panic were largely exaggerated by newspapers that were keen to discredit radio as a rival.",
-      "source": "curated"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Shakespeare play opens with the line Now is the winter of our discontent?",
-      "options": [
-        "Richard III",
-        "Henry V",
-        "King Lear",
-        "Richard II"
-      ],
-      "answerIndex": 0,
-      "fact": "The line goes on to call it made glorious summer by this sun of York, a pun on the badge of Edward IV.",
       "source": "curated"
     },
     {

@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-31",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Cossack led a huge peasant uprising against Catherine the Great in 1773?",
+      "options": [
+        "Ivan Mazepa",
+        "Bohdan Khmelnytsky",
+        "Stenka Razin",
+        "Yemelyan Pugachev"
+      ],
+      "answerIndex": 3,
+      "fact": "He claimed to be her murdered husband, Peter III, and drew enormous support before being betrayed and executed in Moscow."
+    },
+    {
+      "category": "Science",
+      "prompt": "Which astronomer discovered pulsars as a graduate student in 1967?",
+      "options": [
+        "Henrietta Leavitt",
+        "Vera Rubin",
+        "Jocelyn Bell Burnell",
+        "Cecilia Payne"
+      ],
+      "answerIndex": 2,
+      "fact": "The signal was so regular it was briefly labelled LGM-1, for little green men. Her supervisor shared a Nobel Prize for it, and she did not."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which NBA team set the regular-season record of 73 wins in 2015-16?",
+      "options": [
+        "The Boston Celtics",
+        "The Chicago Bulls",
+        "The Golden State Warriors",
+        "The Los Angeles Lakers"
+      ],
+      "answerIndex": 2,
+      "fact": "They broke the Chicago Bulls' record of 72, then lost the final after leading three games to one."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which artist submitted a signed porcelain urinal titled Fountain to a 1917 exhibition?",
+      "options": [
+        "Marcel Duchamp",
+        "Salvador Dali",
+        "Man Ray",
+        "Rene Magritte"
+      ],
+      "answerIndex": 0,
+      "fact": "The original was lost, and the versions in museums are replicas he authorised decades later."
+    },
+    {
+      "category": "Geography",
+      "prompt": "The burning gas crater nicknamed the Door to Hell is in which country?",
+      "options": [
+        "Kazakhstan",
+        "Uzbekistan",
+        "Azerbaijan",
+        "Turkmenistan"
+      ],
+      "answerIndex": 3,
+      "fact": "Soviet geologists are said to have set it alight decades ago to burn off the gas, expecting it to go out within weeks."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Shakespeare play opens with the line Now is the winter of our discontent?",
+      "options": [
+        "Richard II",
+        "Richard III",
+        "Henry V",
+        "King Lear"
+      ],
+      "answerIndex": 1,
+      "fact": "The line goes on to call it made glorious summer by this sun of York, a pun on the badge of Edward IV."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which technique reduces a model's precision to make it smaller and faster to run?",
+      "options": [
+        "Regularisation",
+        "Quantisation",
+        "Normalisation",
+        "Backpropagation"
+      ],
+      "answerIndex": 1,
+      "fact": "Dropping from 16-bit to 4-bit numbers can shrink a model roughly fourfold with surprisingly little loss, which is what puts one on a laptop."
+    }
+  ]
+}
