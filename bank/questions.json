@@ -131,32 +131,6 @@
       "fact": "The term was coined for a 1956 workshop whose organisers expected significant progress over a single summer."
     },
     {
-      "category": "Technology",
-      "prompt": "Which company's engineers proposed the packet-switching idea underlying modern networks, independently of a British counterpart?",
-      "options": [
-        "IBM",
-        "The RAND Corporation",
-        "Bell Labs",
-        "MIT"
-      ],
-      "answerIndex": 1,
-      "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed.",
-      "source": "sepoct2026-refresh"
-    },
-    {
-      "category": "History",
-      "prompt": "Which Mongol ruler's invasions of Japan were wrecked by storms in 1274 and 1281?",
-      "options": [
-        "Kublai Khan",
-        "Genghis Khan",
-        "Ogedei Khan",
-        "Mongke Khan"
-      ],
-      "answerIndex": 0,
-      "fact": "The Japanese called the storms kamikaze, the divine wind, a name revived for suicide pilots in 1944.",
-      "source": "curated"
-    },
-    {
       "category": "History",
       "prompt": "Which Korean admiral fought off Japanese fleets in the 1590s using armoured turtle ships?",
       "options": [
@@ -561,19 +535,6 @@
     },
     {
       "category": "Geography",
-      "prompt": "Most of the Pamir Mountains lie in which country?",
-      "options": [
-        "Tajikistan",
-        "Kyrgyzstan",
-        "Afghanistan",
-        "Pakistan"
-      ],
-      "answerIndex": 0,
-      "fact": "Called the roof of the world, the range is a knot where several of Asia's great mountain systems meet.",
-      "source": "curated"
-    },
-    {
-      "category": "Geography",
       "prompt": "Bishkek is the capital of which country?",
       "options": [
         "Kyrgyzstan",
@@ -951,19 +912,6 @@
     },
     {
       "category": "Sports",
-      "prompt": "Which racehorse won the 1973 Belmont Stakes by 31 lengths to take the US Triple Crown?",
-      "options": [
-        "Secretariat",
-        "Seattle Slew",
-        "Affirmed",
-        "Man o' War"
-      ],
-      "answerIndex": 0,
-      "fact": "His time remains the race record, and an autopsy later found his heart roughly twice the normal size.",
-      "source": "curated"
-    },
-    {
-      "category": "Sports",
       "prompt": "Which horse won the Grand National three times in the 1970s?",
       "options": [
         "Red Rum",
@@ -1289,19 +1237,6 @@
     },
     {
       "category": "Science",
-      "prompt": "Whose 1925 thesis showed that stars are made mostly of hydrogen and helium?",
-      "options": [
-        "Cecilia Payne",
-        "Jocelyn Bell Burnell",
-        "Vera Rubin",
-        "Henrietta Leavitt"
-      ],
-      "answerIndex": 0,
-      "fact": "A senior astronomer persuaded her to call the result almost certainly not real. He reached the same conclusion himself four years later.",
-      "source": "curated"
-    },
-    {
-      "category": "Science",
       "prompt": "Which is the only bone in the human body not joined to any other bone?",
       "options": [
         "The hyoid",
@@ -1623,19 +1558,6 @@
       ],
       "answerIndex": 0,
       "fact": "The Cassini probe flew through the plumes in 2008 and found salty water, pointing to an ocean hidden beneath the ice.",
-      "source": "curated"
-    },
-    {
-      "category": "Pop Culture",
-      "prompt": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
-      "options": [
-        "Hokusai",
-        "Hiroshige",
-        "Utamaro",
-        "Kuniyoshi"
-      ],
-      "answerIndex": 0,
-      "fact": "He made it in his early seventies, and signed some of his late work as an old man mad about painting.",
       "source": "curated"
     },
     {
@@ -1974,19 +1896,6 @@
       ],
       "answerIndex": 0,
       "fact": "Reports of nationwide panic were largely exaggerated by newspapers that were keen to discredit radio as a rival.",
-      "source": "curated"
-    },
-    {
-      "category": "Literature",
-      "prompt": "Which Shakespeare play contains the stage direction Exit, pursued by a bear?",
-      "options": [
-        "The Winter's Tale",
-        "The Tempest",
-        "Cymbeline",
-        "Pericles"
-      ],
-      "answerIndex": 0,
-      "fact": "Whether the first bear was an actor in costume or a real animal from a nearby bear-baiting pit is still argued over.",
       "source": "curated"
     },
     {

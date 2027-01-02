@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-31",
+  "date": "2027-02-01",
   "categories": [
     "History",
     "Science",
@@ -12,87 +12,87 @@
   "questions": [
     {
       "category": "History",
-      "prompt": "Which Cossack led a huge peasant uprising against Catherine the Great in 1773?",
+      "prompt": "Which Mongol ruler's invasions of Japan were wrecked by storms in 1274 and 1281?",
       "options": [
-        "Ivan Mazepa",
-        "Bohdan Khmelnytsky",
-        "Stenka Razin",
-        "Yemelyan Pugachev"
+        "Kublai Khan",
+        "Ogedei Khan",
+        "Mongke Khan",
+        "Genghis Khan"
       ],
-      "answerIndex": 3,
-      "fact": "He claimed to be her murdered husband, Peter III, and drew enormous support before being betrayed and executed in Moscow."
+      "answerIndex": 0,
+      "fact": "The Japanese called the storms kamikaze, the divine wind, a name revived for suicide pilots in 1944."
     },
     {
       "category": "Science",
-      "prompt": "Which astronomer discovered pulsars as a graduate student in 1967?",
+      "prompt": "Whose 1925 thesis showed that stars are made mostly of hydrogen and helium?",
       "options": [
-        "Henrietta Leavitt",
+        "Cecilia Payne",
         "Vera Rubin",
         "Jocelyn Bell Burnell",
-        "Cecilia Payne"
+        "Henrietta Leavitt"
       ],
-      "answerIndex": 2,
-      "fact": "The signal was so regular it was briefly labelled LGM-1, for little green men. Her supervisor shared a Nobel Prize for it, and she did not."
+      "answerIndex": 0,
+      "fact": "A senior astronomer persuaded her to call the result almost certainly not real. He reached the same conclusion himself four years later."
     },
     {
       "category": "Sports",
-      "prompt": "Which NBA team set the regular-season record of 73 wins in 2015-16?",
+      "prompt": "Which racehorse won the 1973 Belmont Stakes by 31 lengths to take the US Triple Crown?",
       "options": [
-        "The Boston Celtics",
-        "The Chicago Bulls",
-        "The Golden State Warriors",
-        "The Los Angeles Lakers"
+        "Seattle Slew",
+        "Man o' War",
+        "Secretariat",
+        "Affirmed"
       ],
       "answerIndex": 2,
-      "fact": "They broke the Chicago Bulls' record of 72, then lost the final after leading three games to one."
+      "fact": "His time remains the race record, and an autopsy later found his heart roughly twice the normal size."
     },
     {
       "category": "Pop Culture",
-      "prompt": "Which artist submitted a signed porcelain urinal titled Fountain to a 1917 exhibition?",
+      "prompt": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
       "options": [
-        "Marcel Duchamp",
-        "Salvador Dali",
-        "Man Ray",
-        "Rene Magritte"
+        "Hiroshige",
+        "Kuniyoshi",
+        "Hokusai",
+        "Utamaro"
       ],
-      "answerIndex": 0,
-      "fact": "The original was lost, and the versions in museums are replicas he authorised decades later."
+      "answerIndex": 2,
+      "fact": "He made it in his early seventies, and signed some of his late work as an old man mad about painting."
     },
     {
       "category": "Geography",
-      "prompt": "The burning gas crater nicknamed the Door to Hell is in which country?",
+      "prompt": "Most of the Pamir Mountains lie in which country?",
       "options": [
-        "Kazakhstan",
-        "Uzbekistan",
-        "Azerbaijan",
-        "Turkmenistan"
+        "Pakistan",
+        "Tajikistan",
+        "Afghanistan",
+        "Kyrgyzstan"
       ],
-      "answerIndex": 3,
-      "fact": "Soviet geologists are said to have set it alight decades ago to burn off the gas, expecting it to go out within weeks."
+      "answerIndex": 1,
+      "fact": "Called the roof of the world, the range is a knot where several of Asia's great mountain systems meet."
     },
     {
       "category": "Literature",
-      "prompt": "Which Shakespeare play opens with the line Now is the winter of our discontent?",
+      "prompt": "Which Shakespeare play contains the stage direction Exit, pursued by a bear?",
       "options": [
-        "Richard II",
-        "Richard III",
-        "Henry V",
-        "King Lear"
+        "The Tempest",
+        "Cymbeline",
+        "Pericles",
+        "The Winter's Tale"
       ],
-      "answerIndex": 1,
-      "fact": "The line goes on to call it made glorious summer by this sun of York, a pun on the badge of Edward IV."
+      "answerIndex": 3,
+      "fact": "Whether the first bear was an actor in costume or a real animal from a nearby bear-baiting pit is still argued over."
     },
     {
       "category": "Technology",
-      "prompt": "Which technique reduces a model's precision to make it smaller and faster to run?",
+      "prompt": "Which company's engineers proposed the packet-switching idea underlying modern networks, independently of a British counterpart?",
       "options": [
-        "Regularisation",
-        "Quantisation",
-        "Normalisation",
-        "Backpropagation"
+        "MIT",
+        "The RAND Corporation",
+        "IBM",
+        "Bell Labs"
       ],
       "answerIndex": 1,
-      "fact": "Dropping from 16-bit to 4-bit numbers can shrink a model roughly fourfold with surprisingly little loss, which is what puts one on a laptop."
+      "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed."
     }
   ]
 }

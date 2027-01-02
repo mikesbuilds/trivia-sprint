@@ -1,0 +1,98 @@
+{
+  "date": "2027-02-01",
+  "categories": [
+    "History",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Geography",
+    "Literature",
+    "Technology"
+  ],
+  "questions": [
+    {
+      "category": "History",
+      "prompt": "Which Mongol ruler's invasions of Japan were wrecked by storms in 1274 and 1281?",
+      "options": [
+        "Kublai Khan",
+        "Ogedei Khan",
+        "Mongke Khan",
+        "Genghis Khan"
+      ],
+      "answerIndex": 0,
+      "fact": "The Japanese called the storms kamikaze, the divine wind, a name revived for suicide pilots in 1944."
+    },
+    {
+      "category": "Science",
+      "prompt": "Whose 1925 thesis showed that stars are made mostly of hydrogen and helium?",
+      "options": [
+        "Cecilia Payne",
+        "Vera Rubin",
+        "Jocelyn Bell Burnell",
+        "Henrietta Leavitt"
+      ],
+      "answerIndex": 0,
+      "fact": "A senior astronomer persuaded her to call the result almost certainly not real. He reached the same conclusion himself four years later."
+    },
+    {
+      "category": "Sports",
+      "prompt": "Which racehorse won the 1973 Belmont Stakes by 31 lengths to take the US Triple Crown?",
+      "options": [
+        "Seattle Slew",
+        "Man o' War",
+        "Secretariat",
+        "Affirmed"
+      ],
+      "answerIndex": 2,
+      "fact": "His time remains the race record, and an autopsy later found his heart roughly twice the normal size."
+    },
+    {
+      "category": "Pop Culture",
+      "prompt": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
+      "options": [
+        "Hiroshige",
+        "Kuniyoshi",
+        "Hokusai",
+        "Utamaro"
+      ],
+      "answerIndex": 2,
+      "fact": "He made it in his early seventies, and signed some of his late work as an old man mad about painting."
+    },
+    {
+      "category": "Geography",
+      "prompt": "Most of the Pamir Mountains lie in which country?",
+      "options": [
+        "Pakistan",
+        "Tajikistan",
+        "Afghanistan",
+        "Kyrgyzstan"
+      ],
+      "answerIndex": 1,
+      "fact": "Called the roof of the world, the range is a knot where several of Asia's great mountain systems meet."
+    },
+    {
+      "category": "Literature",
+      "prompt": "Which Shakespeare play contains the stage direction Exit, pursued by a bear?",
+      "options": [
+        "The Tempest",
+        "Cymbeline",
+        "Pericles",
+        "The Winter's Tale"
+      ],
+      "answerIndex": 3,
+      "fact": "Whether the first bear was an actor in costume or a real animal from a nearby bear-baiting pit is still argued over."
+    },
+    {
+      "category": "Technology",
+      "prompt": "Which company's engineers proposed the packet-switching idea underlying modern networks, independently of a British counterpart?",
+      "options": [
+        "MIT",
+        "The RAND Corporation",
+        "IBM",
+        "Bell Labs"
+      ],
+      "answerIndex": 1,
+      "fact": "Splitting a message into independently routed packets was designed to keep a network working after parts of it were destroyed."
+    }
+  ]
+}
